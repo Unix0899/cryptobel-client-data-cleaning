@@ -1,0 +1,1156 @@
+client_id,first_name,last_name,email,phone,postcode,city,language,signup_date,source,interest,newsletter_consent,last_contact_date
+CL-0001,Manon,hermans, manon.hermans@courrier.example ,499551344,4000,Liège,FR,10/05/2024,Webinaire,Security,Oui,
+CL-0002,CHLOÉ,Claes,chloe.claes@courrier.example,0499/55.97.31,1348,Louvain-la-Neuve,EN,2023-11-28,Web-conf,Security,Y,17-07-2024
+CL-0003,Léa,Carlier,lea.carlier@inbox.example,+32499550380,1348,Louvain-la-Neuve,francais,11/06/2022,Evenement,Beginner guide,non,08/11/2022
+CL-0004,CHARLOTTE,VERMEULEN, charlotte.vermeulen@courrier.example ,,1000,bruxelles,francais,27/06/2022,Website,Investissement,,
+CL-0005, Julien  ,Nguyen ,julien.nguyen@inbox.example,0499/55.80.46,1180,uccle,NL,2025-03-05,Evenement,investing,oui,2025-03-22
+CL-0006,Yassine,EL AMRANI,yassine.elamrani@mail.example,0499554497,1080,MOLENBEEK-SAINT-JEAN,Anglais,12/08/2022,Evenement,securite,,2023-06-27
+CL-0007,Manon,Dubois,manon.dubois@mail.example,0032 499 55 29 48,1180,Uccle,Anglais,18/09/2022,WEBINAR,Sécurité,,
+CL-0008,Marie,Lemaire,marie.lemaire@courrier.example,0499 55 89 12,1000,brussel,French,03/09/2024,Website,investing,Yes,07/10/2024
+CL-0009,FEMKE,Hubert,femke.hubert@mail.example,0499 55 72 10,9300,Aalst,English,13/12/2023,Lettre d'info,Beginner guide,OK,
+CL-0010,Kevin,François,kevin.francois@post.example,0499-55-74-41,B-1040,etterbeek,nl,25/01/2023,NL sign-up,Getting started,OK,2024-03-22
+CL-0011,Wout ,noël,wout.noel@inbox.example,0499 55 51 41,1800,VILVOORDE,NL,27/07/2022,Event,Security,,24/04/2024
+CL-0012,Eva,Martin,eva.martin@webmail.example,0499550839,6000,Charleroi,francais,14/01/2025,Web-conf,fiscalite,0,2025/03/31
+CL-0013,Test2,test,,,,,,,site,,,
+CL-0014,david,Dupont, david.dupont@mail.example ,0499-55-66-90,1070,Anderlecht,Français,20-12-2023,Webinar,fiscalite,1,
+CL-0015,Lies,yilmaz,lies.yilmaz@mail.example,0032 499 55 45 62,3500,Hasselt,Dutch,19/01/2025,Formulaire,Investir,Yes,2025/03/21
+CL-0016,Nicolas,Benali,nicolas.benali@post.example,0499 55 09 15,1200,Woluwe-Saint-Lambert,English,2024-12-04,Newsletter,Scams,,2025-02-18
+CL-0017,Marie,Bertrand,marie.bertrandpost.example,+32 (0)499 55 34 96,1030,Schaerbeek,Fr,21/12/2024,Web form,Beginner guide,Yes,2025/02/28
+CL-0018,Mehdi,LEJEUNE,MEHDI.LEJEUNE@POST.EXAMPLE,0499 55 39 88,1180,ukkel,,20/06/2024,Event,Débuter,Y,
+CL-0019,Emma,bertrand,emma.bertrand@webmail.example,0499554036,1000,bruxelles,Dutch,09-11-2023,Évènement,Sécurité,No,
+CL-0020, Charlotte  ,evrard,,+32 (0)499 55 82 88,,Etterbeek,fr,2023-12-21,Evenement,Getting started,yes,2023-12-24
+CL-0021,Aline ,GÉRARD,aline.gerard@webmail.example,0499553354,2800,Mechelen,nl,05-06-2022,NL sign-up,Fiscalité,Oui,
+CL-0022,MEHDI,wouters,mehdi.wouters@post.example,,1070,Anderlecht ,francais,2023-04-20,Phone,debuter,OK,2023/07/24
+CL-0023,lucas,LEJEUNE,lucas.lejeune@post.example,+32499555301,4800,VERVIERS,francais,2023-10-24,Newsletter,,non,2024/06/19
+CL-0024,Charlotte,LEJEUNE, charlotte.lejeune@post.example ,0499 55 88 32,1200,,Dutch,2023-03-12,Site web,,Yes,
+CL-0025,Léa ,Jadot,lea.jadot@post.example,0499 55 09 19,2000,Antwerp,Néerlandais,2024-09-16,Web-conf,Security,oui,31/12/2024
+CL-0026,Jef ,Dubois,jef.dubois@webmail.example,0499 55 12 42,B-1060,Saint-Gilles,fr,2024/08/09,Évènement,Getting started,,2024-09-08
+CL-0027,Jonas,Van Damme,jonas.vandamme@inbox.example,,6700,Arlon,FR,2023-11-29,phone line,investing,OK,01-03-2025
+CL-0028,Elise,carlier,elise.carlier@inbox.example,,9000,Ghent,Dutch,2023-11-14,Newsletter,Investir,oui,
+CL-0029,eva,Dubois,eva.dubois@post.example,0499/55.23.63,1190,Forest,FR,07/03/2024,Event,investing,,25/06/2024
+CL-0030,Tom, Gérard  ,tom.gerard@post.example,,1060,Saint-Gilles,,2023-06-26,phone line,Beginner guide,Y,
+CL-0031, Wout  ,de smet,wout.desmet2@post.example,+32499554217,1000,Brussels,FR,19/06/2024,WEBINAR,Bases,,
+CL-0032,Manon, Lambert  ,manon.lambert@mail,0499559187,4000,LIÈGE,FR,22-01-2023,Formulaire,Security,Yes,2023-04-23
+CL-0033, Emma  ,Jadot,emma.jadot@courrier.example,0499 55 28 34,1080,Molenbeek,nl,12/07/2023,WEBINAR,Bases,Oui,2023-07-31
+CL-0034,Thomas,Delvaux,thomas.delvaux@inbox.example,+32499556243,1300,wavre,French,05-12-2022,Web-conf,investing,1,2023-09-01
+CL-0035,Aline,COLLIN,"aline.collin@post,example",0499 55 42 34,7500, Tournai  ,Français,16-10-2023,Ligne téléphonique,Arnaques,No,
+CL-0036,ESSAI,test,,,,,,,site,,,
+CL-0037,Julien,Janssens,julien.janssens@post.example,0499 55 74 35,9000,gand,Néerlandais,14/12/2022,Phone,investing,1,2022-12-17
+CL-0038,Mathieu,Lecomte,mathieu.lecomte@post.example,0499554187,1080,Molenbeek-Saint-Jean,Français,2023-08-30,phone line,Security,1,2023-10-06
+CL-0039,HUGO,Lambert,hugo.lambert@post.example,,1400, Nivelles  ,FR,2024-08-01,Web-conf,Getting started,,2024-09-30
+CL-0040,koen,renard,koen.renard@mail.example,0499 55 07 95,1040,Etterbeek,Fr,2023-01-07,Site web,investing,Yes,2024-02-22
+CL-0041,Louis,MAES,louis.maes@courrier.example,0499 55 45 46,5000,Namur,francais,2024-11-14,Webinaire,Security,Yes,
+CL-0042,céline,Nguyen,Celine.nguyen@post.example,0499557140,7500,tournai,Fr,19/01/2022,Webinar,investing,1,2025-02-15
+CL-0043,Femke,nguyen,femke.nguyen@post.example,,B-1300,Wavre,FR,2024-02-17,Webinaire,Investir,1,
+CL-0044,kevin,Dubois,kevin.dubois2@webmail.example,0499 55 34 92,1180, Uccle  ,Nederlands,2022-11-28,NL sign-up,Beginner guide,,27/05/2024
+CL-0045,Mathieu,Michiels,Mathieu.michiels@courrier.example,+32499555310,1180,UCCLE,francais,2024-03-01,Website,Tax,Y,16-03-2024
+CL-0046,Koen,adam,KOEN.ADAM@WEBMAIL.EXAMPLE,0032 499 55 35 45,8000,Brugge,Nederlands,02/04/2023,site,,Non,2025-01-12
+CL-0047,NOOR,Martin,noor.martin@courrier.example,0499555433,3000,Leuven,Fr,2023-02-03,Évènement,Investir,,24/04/2023
+CL-0048,Inès,Evrard,ines.evrard@mail.example,+32499555027,9300,Alost,Dutch,22-01-2022,Website,Investir,,14/07/2024
+CL-0049,Simon,Gérard,simon.gerard@inbox.example,+32499551791,1348,Louvain-la-Neuve,FR,2024-06-21,Ligne téléphonique,Investissement,OK,2024-08-29
+CL-0050, Mehdi  ,Charlier,mehdi.charlier@courrier.example,0499-55-18-97,,Antwerpen ,nl,2023-11-23,Webinaire,Arnaques,,27/07/2024
+CL-0051,Ines,Goossens,Ines.goossens2@courrier.example,0499-55-21-17,2000,ANTWERPEN,Néerlandais,22/11/2023,Lettre d'info,Beginner guide,Y,2024-02-24
+CL-0052,Wout,SIMON,wout.simon@mail.example,+32499550964,1030,Schaerbeek,,20-02-2023,WEBINAR,Beginner guide,,2023/02/20
+CL-0053,Bram,Aerts,bram.aerts@courrier.example,0499 55 73 75,5000,Namur,French,03-11-2024,Site web,Investir,OK,
+CL-0054,Camille ,Haddad,,0499/55.16.61,1060,Saint-Gilles,Fr,2024-04-04,Newsletter,investing,,
+CL-0055,laura,Hermans,laura.hermans@mail.example,0499 55 68 06,1060,,,2023-12-27,Ligne téléphonique,Beginner guide,1,
+CL-0056,lotte,AERTS,Lotte.aerts@courrier.example,0499 55 74 42,B-1080,Molenbeek-Saint-Jean,francais,2024-01-22,Lettre d'info,fiscalite,N,05/02/2024
+CL-0057,David, Renard  ,David.renard@courrier.example,0032 499 55 93 84,1080,Molenbeek,,19/01/2025,webinar,Arnaques,Oui,2025-02-16
+CL-0058,Hugo,Desmet,hugo.desmet@post.example,+32499552609,1000,Bruxelles,nl,19/09/2024,Newsletter,Bases,Oui,2025-01-31
+CL-0059,david,Thiry,david.thiry@webmail.example,+32499554228,1030,Schaerbeek,Fr,12-10-2022,NL sign-up,Investissement,OK,
+CL-0060,jef,Carlier,jef.carlier@courrier.example,+32 (0)499 55 60 40,1050,Elsene,EN,2024-07-04,Site web,,yes,2024-12-08
+CL-0061,Pauline,wouters,,0499550518,1190,Forest,,11-04-2024,Évènement,,Y,26/09/2024
+CL-0062,Nora,Willems, nora.willems@courrier.example ,0499551844,1300,Wavre,fr,2024-10-01,Newsletter,debuter,Oui,
+CL-0063,Tom,Henry,,0499551895,2000,anvers,,2022-07-26,Webinaire,Security,Oui,
+CL-0064,Chloé,Lambert ,chloe.lambert@mail.example,0499551554,,Arlon,fr,2024-06-15,Téléphone,Scams,N,17-01-2025
+CL-0065,tom,Lecomte,TOM.LECOMTE@POST.EXAMPLE,0499 55 55 17,9000,gand,,2024-12-25,Web-conf,Débuter,yes,13/01/2025
+CL-0066,david,Thiry,david.thiry@webmail.example,,1030,Schaerbeek,Fr,2022-10-12,newsletter,Investing,1,
+CL-0067,Wout,Renard,wout.renard@courrier.example,+32 (0)499 55 76 96,9300,Aalst,NL,30/08/2023,Newsletter,Arnaques,,
+CL-0068,ANTOINE,Simon,antoine.simon@post.example,,1190,Forest,NL,2024-03-19,Website,Sécurité,N,11/01/2025
+CL-0069,JULIEN,Massart,julien.massart@mail.example,0499/55.07.54,1190,Forest,en,2025/02/23,webinar,Beginner guide,Y,2025/02/25
+CL-0070,Amélie,Haddad,amelie.haddad@courrier.example,,1300,Wavre,French,2024-07-31,Web-conf,Taxes,,2025-01-31
+CL-0071,Olivier,Lambert,olivier.lambert@post.example,0032 499 55 97 59,4000,Liège,Français,31-10-2022,event,debuter,1,
+CL-0072,Laura,Pauwels,laura.pauwels@courrier.example,0499/55.60.61,8000,Bruges,nl,2023-02-27,WEBINAR,Tax,oui,2024-10-29
+CL-0073, Camille  ,Jadot,camille.jadot@webmail.example,499551452,6000,Charleroi,Fr,2024-04-13,Evenement,debuter,,2024-10-16
+CL-0074,Wout,AERTS, wout.aerts2@courrier.example ,,1080,Molenbeek-Saint-Jean,Fr,2024-09-03,NL sign-up,Security,Yes,2025-01-22
+CL-0075,emma,Kaya,Emma.kaya@mail.example,0499 55 47 75,1060,saint-gilles,FR,22-10-2023,Lettre d'info,Security,,
+CL-0076,nicolas,Collin,nicolas.collin@courrier.example,0499558032,B-1348,Louvain-la-Neuve,Français,2024-09-03,Website,Débuter,non,
+CL-0077,Tom,Petit,tom.petit@inbox.example,0499/55.98.37,1400,Nivelles,,25/03/2024,WEBINAR,Getting started,yes,2024/07/15
+CL-0078,Fatima,pauwels,fatima.pauwels@mail.example,0499554986,9300,Aalst,FR,2023-10-30,Website,Sécurité,1,2025/01/27
+CL-0079,olivier,Lambert,olivier.lambert@inbox.example,+32499559455,1050,IXELLES,Dutch,2024-02-08,Site web,Bases,Yes,
+CL-0080,eva,Lecomte, eva.lecomte@webmail.example ,0499555544,4000,Liège,Fr,2022-05-14,Webinaire,Getting started,Oui,2024-12-06
+CL-0081,Léa,Jadot,Lea.jadot@post.example,0499 55 09 19,,Antwerp,Dutch,2024-09-16,WEBINAR,Sécurité,Y,2024-12-31
+CL-0082,Charlotte,Vermeulen ,Charlotte.vermeulen@courrier.example,,1000,Bruxelles,francais,27/06/2022,Website,investing,oui,
+CL-0083,romain,Desmet,ROMAIN.DESMET@COURRIER.EXAMPLE,0499550306,9000,GENT,Nederlands,2023-09-19,Event,fiscalite,Oui,
+CL-0084,Elise,Lejeune,elise.lejeune@inbox.example,0499553055,7500,Doornik,Français,16/04/2024,Lettre d'info,Débuter,Oui,15-03-2025
+CL-0085,Nora,Haddad,NORA.HADDAD@INBOX.EXAMPLE,0499/55.88.15,1070,Anderlecht,EN,2023-05-16,Évènement,Investissement,Non,
+CL-0086,SANNE,Lemaire,Sanne.lemaire@post.example,0499558359,1200,woluwe-saint-lambert,EN,26-12-2023,webinar,Scams,,06/09/2024
+CL-0087,TOM,collin,tom.collin@webmail.example,0499 55 54 26,3000,LEUVEN,nl,01-06-2024,newsletter,Getting started,Oui,2025-02-03
+CL-0088,AYA,de smet,,0499552839,1500,HALLE,English,14/03/2023,Website,Débuter,Non,
+CL-0089,Karim,GOOSSENS,Karim.goossens@mail.example,0499/55.51.11,8000,Brugge ,Néerlandais,02/03/2023,Web-conf,investing,no,28-02-2025
+CL-0090,Quentin,ADAM,quentin.adam@webmail.example,+32499556956,B-7500,Doornik,Français,2023-03-29,event,Sécurité,1,2023-11-17
+CL-0091,Fatima,bertrand,fatima.bertrand@courrier.example,0499550444,,namur,Fr,2024-01-16,webinar,Security,Oui,
+CL-0092,Wout,Yilmaz,wout.yilmaz@inbox.example,0499558289,5000,NAMEN,FR,2023-09-06,Web-conf,debuter,,2024-01-08
+CL-0093,JULIE,Marchal,JULIE.MARCHAL@INBOX.EXAMPLE,0499 55 01 09,1200,Woluwe-Saint-Lambert,francais,15-11-2024,Newsletter,Beginner guide,OK,12/02/2025
+CL-0094,Tom,Henry,,0032 499 55 18 95,2000,Antwerpen,Nederlands,26-07-2022,Webinar,Sécurité,Y,24-09-2022
+CL-0095,an,Wouters,An.wouters@mail.example,+32499559018,9300,Aalst,Néerlandais,06-02-2023,site,Beginner guide,Y,24-12-2023
+CL-0096,Pauline,Yilmaz,pauline.yilmaz@inbox.example,+32 (0)499 55 34 17,2800, Mechelen  ,,30/08/2023,Webinaire,Bases,no,2024/11/28
+CL-0097,Chloé,Laurent,chloe.laurent@mail.example,0499559,1200,WOLUWE-SAINT-LAMBERT,Français,2024-01-11,NL sign-up,Sécurité,Y,14/02/2025
+CL-0098,Wout,Desmet, wout.desmet@courrier.example ,0499558528,1050,Ixelles,Français,12-10-2024,Webinar,Arnaques,1,10/11/2024
+CL-0099,WOUT,Desmet ,wout.desmet@mail.example,0499553755,5000,NAMUR,francais,21/09/2024,Évènement,Investissement,Yes,2024-12-06
+CL-0100,Julien,Hubert,julien.hubert@webmail.example,0499555075,B-1060,SAINT-GILLES,English,2024-01-07,site,Fiscalité,,2024-06-19
+CL-0101,YASSINE,Leroy,yassine.leroy@courrier.example,,1070, Anderlecht  ,fr,2025-03-03,Évènement,Arnaques,oui,2025/03/31
+CL-0102, Eva  ,Adam,eva.adam@inbox.example,0499 55 38 00,6000,Charleroi,FR,08-04-2024,Webinaire,debuter,1,2025-03-19
+CL-0103, Aya  ,HERMANS,aya.hermans@inbox.example,0032 499 55 16 38,1050,Ixelles ,FR,2024-04-28,Webinaire,Investing,Yes,20-06-2024
+CL-0104,CAMILLE,Wouters,Camille.wouters@inbox.example,0032 499 55 72 65,7000,Mons,francais,2024/06/17,newsletter,Investing,,16/10/2024
+CL-0105,Léa,peeters,lea.peeters@webmail.example,,1060,SINT-GILLIS,en,2023/11/17,Évènement,Arnaques,yes,2023-12-21
+CL-0106,Lies,Goossens,Lies.goossens@inbox.example,0032 499 55 65 93,9000,Gent,Nederlands,30/08/2024,Web form,fiscalite,,2025-03-14
+CL-0107,Jonas,DUMONT,jonas.dumont2@mail,0499552,1000,Bruxelles,Fr,22-12-2022,WEBINAR,Investir,yes,07/05/2024
+CL-0108,Aya,Aerts, aya.aerts@courrier.example ,,1348,,French,2023-04-15,NL sign-up,Arnaques,Yes,
+CL-0109,noor,Smets,,0499/55.07.36,1080,Molenbeek-Saint-Jean ,Nederlands,26/12/2024,Event,debuter,,24/03/2025
+CL-0110,Emma,haddad,EMMA.HADDAD@COURRIER.EXAMPLE,0499557300,5000,Namur,Fr,04-02-2023,site,Investir,Y,
+CL-0111,kevin,willems,kevin.willems@mail,0499 55 19 00,1040,ETTERBEEK,fr,2023-12-22,Event,Bases,Yes,2024/07/06
+CL-0112,Noor,Segers,Noor.segers@post.example,+32499558444,1070,Anderlecht,English,08/05/2024,Tel,Getting started,oui,25-10-2024
+CL-0113,nathan,Claes,nathan.claes@post.example,0499-55-61-54,1040,etterbeek,French,01/04/2023,newsletter,Investir,non,08/03/2025
+CL-0114,Mathieu ,Gilson, mathieu.gilson@post.example ,0499550087,1080,Molenbeek,Français,2031-03-13,site,fiscalite,Oui,
+CL-0115,Louis,Goossens,louis.goossens@webmail.example,0499559867,4800,Verviers,EN,2023-03-08,Téléphone,Taxes,,2023-12-29
+CL-0116,Sanne,El Amrani,sanne.elamrani2@mail.example,0032 499 55 22 20,7000,Bergen,English,01/11/2024,NL sign-up,Arnaques,,
+CL-0117,camille,CLAES,camille.claes@inbox.example,0499/55.35.09,1190,Forest,Nederlands,30-05-2022,Salon,Sécurité,,2023/03/16
+CL-0118,CHARLOTTE,Hubert,charlotte.hubert@post.example,0499-55-36-94,1030,schaerbeek,French,2022-04-27,Tel,Tax,Y,2024-10-05
+CL-0119,lotte,Dupont,lotte.dupont@mail.example,,7000,,Français,15-07-2024,newsletter,Security,Yes,2024/12/25
+CL-0120,Quentin,Segers,quentin.segers@post.example,0499 55 82 07,2000,antwerpen,Néerlandais,13-12-2023,phone line,Scams,,2024-04-28
+CL-0121,Laura,lejeune,Laura.lejeune@inbox.example,+32499556513,1000,bruxelles,Dutch,31/03/2023,webinar,Arnaques,non,
+CL-0122,test,demo,,,,,,,Website,,,
+CL-0123,Noor,Yilmaz,noor.yilmaz@webmail.example,0499/55.60.10,9000,Gent,Nederlands,01/05/2024,Web-conf,fiscalite,,
+CL-0124,Yassine,Lemaire,YASSINE.LEMAIRE@COURRIER.EXAMPLE,0499557287,1040,Etterbeek,fr,17/12/2024,Webinar,,Yes,
+CL-0125,Céline,Marchal,celine.marchal@post.example,0499 55 58 07,1070, Anderlecht  ,francais,2022-05-17,phone line,debuter,,2025-02-08
+CL-0126,Koen,Maes,koen.maes@mail.example,,1000,,English,2023-03-17,Website,Investir,,31/12/2024
+CL-0127,Nicolas,Maes,nicolas.maes@post.example,0499554249,4000,Liège,Fr,02/08/2024,Website,Débuter,oui,29/11/2024
+CL-0128,JULIE,Renard ,Julie.renard@inbox.example,,1190,Vorst,English,14/03/2025,Site web,Getting started,,
+CL-0129,Chloé,Haddad,chloe.haddad@mail.example,499553165,2800,malines,Dutch,2023-11-09,Web-conf,Fiscalité,,
+CL-0130,NATHAN,Hubert,nathan.hubert@mail.example,+32499551812,1000, Brussels  ,,24/12/2023,Web-conf,Security,,24/03/2024
+CL-0131,AN,Benali,an.benali@courrier.example,0499557792,1040,ETTERBEEK,francais,01-01-2025,Phone,Investing,1,2025-01-09
+CL-0132,Chloé,Haddad ,chloe.haddad@post.example,,1060,Saint-Gilles ,francais,22/07/2023,Evenement,Investir,No,2024-04-23
+CL-0133,Nicolas,benali,Nicolas.benali@post.example,,B-1200,woluwe-saint-lambert,Anglais,04-12-2024,Newsletter,Arnaques,,
+CL-0134,AMÉLIE,adam,amelie.adam@post.example,0499/55.52.90,1190,Forest ,fr,19/04/2023,Formulaire,securite,OK,
+CL-0135,romain,WILLEMS,romain.willemswebmail.example,0499-55-24-45,8500,kortrijk,Néerlandais,21/06/2031,Site web,Scams,1,
+CL-0136,Nicolas,AERTS,nicolas.aerts@post.example,0499551464,5000,Namur,FR,2022-10-02,Formulaire,Scams,yes,18/11/2024
+CL-0137,EVA,KAYA,eva.kaya@mail.example,+32499552236,6700,,Anglais,2024/06/01,Lettre d'info,Sécurité,yes,18/02/2025
+CL-0138,Emma,Haddad,EMMA.HADDAD@MAIL.EXAMPLE,0499553193,7500,TOURNAI,francais,2023-08-11,Site web,Tax,1,2024-07-25
+CL-0139,julie,El Amrani,Julie.elamrani@post.example,0499/55.02.81,1030,schaerbeek,French,2024-02-21,Phone,Getting started,Yes,
+CL-0140,EMMA,Adam,emma.adam@webmail.example,0499550940,1060,Saint-Gilles,,2024-09-24,Phone,Getting started,non,2024-12-13
+CL-0141,Fatima,Kaya ,fatima.kaya2@inbox.example,,1060,Saint-Gilles,en,2024-03-22,Site web,fiscalite,Yes,
+CL-0142,Thomas,Desmet,thomas.desmet@post.example,+32499555976,1200,WOLUWE-SAINT-LAMBERT,EN,2022-07-28,WEBINAR,securite,1,2023-03-22
+CL-0143,Wout, Jacobs  ,wout.jacobs@courrier.example,499557682,1030,SCHAERBEEK,Anglais,03/12/2023,Evenement,Sécurité,,2024-11-08
+CL-0144,Pierre,Van Damme,pierre.vandamme2@webmail.example,0032 499 55 06 59,,CHARLEROI,EN,16-06-2024,Event,securite,Y,20/07/2024
+CL-0145,Pauline,Dubois,pauline.dubois@webmail.example,0499 55 60 98,1060,Saint-Gilles,francais,,Webinar,Beginner guide,,
+CL-0146,Nicolas,Adam,nicolas.adam@webmail.example,0499 55 27 37,1080,Molenbeek-Saint-Jean,en,2024-06-20,Formulaire,Scams,Non,
+CL-0147,Lotte ,Dumont,lotte.dumont@post.example,0032 499 55 21 85,1050,Ixelles,French,18-10-2024,Web-conf,Sécurité,Yes,
+CL-0148,Nora, Adam  ,nora.adam@inbox.example,,1070,Anderlecht,Fr,11/02/2025,Salon,fiscalite,,
+CL-0149,EVA,Hubert,eva.hubert@mail.example,0032 499 55 26 96,8000,Brugge,,2024-08-18,Web-conf,Débuter,,
+CL-0150,Léa,pauwels,lea.pauwels@webmail.example,0499 55 17 59,1040,Etterbeek,fr,15/02/2023,Tel,Security,Oui,
+CL-0151,David,De Clercq,david.declercq@inbox.example,0499 55 90 72,1050,Ixelles,nl,02/07/2022,Évènement,Getting started,Oui,
+CL-0152,Pierre,Adam,pierre.adam@mail.example,0499 55 11 93,1190,Forest,FR,22/02/2023,Tel,Tax,N,
+CL-0153,Wout,PAUWELS,wout.pauwels@post.example,0499557906,1030, Schaerbeek  ,FR,30-05-2024,Salon,Scams,,2024-06-29
+CL-0154,eva,Willems,eva.willems@mail.example,499552514,1500,Halle,NL,13/04/2023,Web-conf,Beginner guide,Oui,
+CL-0155,CÉLINE,charlier,,0032 499 55 41 07,1080,molenbeek,EN,07/12/2022,site,Investing,No,2024-10-11
+CL-0156,KARIM,DESMET,Karim.desmet@inbox.example,0499 55 40 90,1080,Molenbeek-Saint-Jean,French,2023-04-20,WEBINAR,Bases,Oui,2024-09-19
+CL-0157,Marie,Smets,marie.smets@courrier.example,+32499559395,1180,Uccle,NL,2022/12/29,newsletter,Scams,Oui,2024-08-16
+CL-0158, Fatima  ,adam,fatima.adam@mail,499557575,1500,,en,2024-09-12,Lettre d'info,Getting started,Oui,
+CL-0159,Benoît ,Peeters,benoit.peeters@mail.example,0499 55 24 18,B-1190,Forest,French,2023-01-10,newsletter,Fiscalité,,2024-12-27
+CL-0160,INES,Pauwels, ines.pauwels@inbox.example ,,1060,Saint-Gilles,FR,31-01-2025,phone line,Security,1,2025-02-22
+CL-0161,Fatima,Thiry,fatima.thiry@mail.example,0499 55 07 70,1080,Molenbeek-Saint-Jean,Fr,2024-04-27,Évènement,Débuter,Oui,08-11-2024
+CL-0162,sarah,Haddad,sarah.haddad@webmail.example,,1190,Forest,Dutch,26/12/2022,newsletter,debuter,0,
+CL-0163,Aya,Desmet,AYA.DESMET@POST.EXAMPLE,0499553761,1040,Etterbeek,FR,2025-02-15,Newsletter,securite,Oui,2025-03-03
+CL-0164,Kevin,MARCHAL,kevin.marchal@webmail.example,0499554151,1400,Nivelles,French,21-03-2024,WEBINAR,Getting started,Y,2025-03-26
+CL-0165,léa,KAYA,,+32499550324,1180,uccle,FR,2022-03-18,Webinar,Investissement,,2024-07-24
+CL-0166,Olivier ,Jacobs,OLIVIER.JACOBS@INBOX.EXAMPLE,+32499555640,B-1190,Forest,French,19/03/2024,Website,securite,1,2025-01-09
+CL-0167,Camille,DE CLERCQ,,0499551330,4800,Verviers ,Français,2024/02/03,NL sign-up,Sécurité,,
+CL-0168,Jef,Wouters,jef.wouters@courrier.example,0499 55 31 57,4800,Verviers,Français,2023/10/14,Tel,debuter,oui,28/01/2025
+CL-0169,ELISE,massart, elise.massart@mail.example ,0499550099,B-1190, Forest  ,Néerlandais,30/05/2023,Ligne téléphonique,Bases,no,
+CL-0170,KOEN,Desmet,KOEN.DESMET@INBOX.EXAMPLE,0499 55 90 26,1080,molenbeek-saint-jean,fr,2024/07/15,newsletter,Arnaques,Yes,
+CL-0171, Olivier  ,Gérard,olivier.gerard@webmail.example,,1190,Forest,fr,04-10-2024,Ligne téléphonique,Scams,oui,2024-11-03
+CL-0172,Pierre,Dupont,pierre.dupont@mail.example,,1080,Molenbeek-Saint-Jean,Français,2025-02-25,Site web,Débuter,Y,
+CL-0173, Julien  ,Claes,julien.claes@post.example,,1200,Woluwe-Saint-Lambert,Français,2022-07-31,site,Security,oui,2022-12-09
+CL-0174,Thomas,HENRY,thomas.henry@inbox.example,0499555748,1300,Wavre,Français,29/11/2022,NL sign-up,Beginner guide,non,18/09/2024
+CL-0175,tom,Martin,tom.martin@post.example,+32 (0)499 55 24 76,8000,Brugge,francais,2024-01-09,Formulaire,Security,,25-06-2024
+CL-0176,Pieter,DE CLERCQ,"pieter.declercq@courrier,example",0499/55.16.34,1200,Woluwe-Saint-Lambert,Français,2022-11-19,Web-conf,Investir,,
+CL-0177,Wout,Delvaux,wout.delvaux@inbox.example,,1040,etterbeek,FR,05/05/2024,Webinaire,,Non,2024-11-22
+CL-0178,Romain,Charlier,"romain.charlier@courrier,example",0499-55-60-90,1180,Uccle,nl,01/08/2022,Web form,debuter,yes,21/10/2022
+CL-0179,charlotte,fontaine,charlotte.fontaine@webmail.example,+32499555561,1500,halle,FR,23/11/2023,Newsletter,Sécurité,,
+CL-0180,Antoine,GOOSSENS,antoine.goossens@post.example,0499 55 79 82,,SAINT-GILLES,fr,2024/09/10,NL sign-up,Arnaques,Yes,2024-10-27
+CL-0181,Mathieu,Bertrand,mathieu.bertrand@inbox.example,0499556473,1400,Nivelles,fr,2023-02-07,Webinaire,Sécurité,OK,
+CL-0182,Emma,Vermeulen,emma.vermeulenpost.example,0499 55 89 03,1400,NIVELLES,francais,2023-10-20,site,fiscalite,1,
+CL-0183,Sanne,bertrand,sanne.bertrand@inbox.example,,1180,Uccle,fr,2022-04-08,Webinaire,Fiscalité,Y,02/08/2024
+CL-0184,yassine,El Amrani,yassine.elamrani@webmail.example,0499 55 89 74,1348,Louvain-la-Neuve,,,Téléphone,,OK,14-01-2025
+CL-0185,AMÉLIE,Pauwels,amelie.pauwels@mail.example,0499 55 06 47,1180,uccle,Fr,2024-12-29,phone line,Getting started,yes,24/02/2025
+CL-0186,PIERRE,BOGAERT,pierre.bogaert@mail.example,,B-4800,Verviers,Français,14/04/2023,Webinaire,Investir,OK,07-08-2023
+CL-0187,ALINE,Charlier ,aline.charlier@courrier.example,0499552392,1180,Uccle,Français,2024-08-28,Tel,Getting started,,13-03-2025
+CL-0188,Lucas,Dumont,Lucas.dumont@inbox.example,0499 55 00 41,1040,Etterbeek,Anglais,2024-10-17,event,Investir,Oui,24/01/2025
+CL-0189,JULIEN,FONTAINE, julien.fontaine@courrier.example ,0499551205,4800, Verviers  ,Fr,2024-09-26,Web-conf,Getting started,,
+CL-0190,Louis,Evrard,Louis.evrard@courrier.example,+32 (0)499 55 00 93,1200,woluwe-saint-lambert,French,2025-01-01,Téléphone,Arnaques,oui,20/02/2025
+CL-0191,Inès,maes,ines.maes@courrier.example,0499/55.44.19,1180,UCCLE,fr,2022-07-17,Event,Investir,,
+CL-0192,Sanne,adam,sanne.adam@courrier.example,0499/55.23.33,5000,Namur,French,14/04/2022,newsletter,Investir,Oui,22/11/2024
+CL-0193,TOM,Lecomte,tom.lecomte@post.example,0499/55.55.17,9000,ghent,francais,25/12/2024,Webinaire,Beginner guide,Y,2025-01-13
+CL-0194, Pierre  ,Dupont,pierre.dupont@webmail.example,+32499555645,1040,ETTERBEEK,Français,05/12/2024,newsletter,securite,Yes,22-12-2024
+CL-0195,An,Laurent,an.laurent@mail.example,0499552030,6700,arlon,en,2024/11/21,Web-conf,Investir,,2025-03-31
+CL-0196,Thomas,Delvaux,thomas.delvaux@post.example,0499 55 45 16,3000,LEUVEN,FR,2023-04-15,Webinaire,Débuter,0,2024-11-17
+CL-0197,Mathieu,Dubois,mathieu.dubois@mail.example,0499/55.01.77,5000,Namur,fr,25-07-2023,Web-conf,Bases,OK,
+CL-0198, Jonas  ,Gilson,jonas.gilson@post.example,0499559010,1200,Woluwe,Anglais,2024-05-25,WEBINAR,Scams,,
+CL-0199,Jonas,Leroy,Jonas.leroy@inbox.example,,1050,IXELLES,Anglais,2024-04-14,WEBINAR,Investir,OK,2024-12-31
+CL-0200,KEVIN,De Smet, kevin.desmet@mail.example ,0499/55.20.10,5000,Namur,,03-04-2022,Ligne téléphonique,Arnaques,OK,01/01/2024
+CL-0201,inès,Michiels ,"ines.michiels@post,example",0499/55.49.49,1180,Uccle,Français,27/04/2023,Newsletter,,,08-11-2023
+CL-0202,CHLOÉ,lecomte,chloe.lecomte@mail.example,+32499554624,1000,Bruxelles,francais,2023-11-08,Website,Investissement,,2023-12-04
+CL-0203,Quentin,Hubert,quentin.hubert@post.example,0499-55-25-66,1190,Forest,Fr,05/09/2022,Lettre d'info,Débuter,1,
+CL-0204,Noor ,bogaert,noor.bogaert@inbox.example,0032 499 55 27 36,1060,Saint-Gilles,FR,2024/08/30,Website,Investir,Y,2025-02-05
+CL-0205,Chloé,Charlier, chloe.charlier@courrier.example ,+32499558700,1080,molenbeek,Anglais,2022-06-24,WEBINAR,fiscalite,Yes,
+CL-0206,Jonas ,Haddad,jonas.haddad@courrier.example,,8500,Courtrai,Dutch,2023-04-12,Webinar,Débuter,,2025-01-09
+CL-0207,Fatima,Goossens,fatima.goossens@inbox.example,,1180,UKKEL,Néerlandais,2024-11-24,Lettre d'info,Getting started,,
+CL-0208,KEVIN,DUBOIS,kevin.dubois@webmail.example,+32499555760,1070,Anderlecht,French,18/01/2023,Formulaire,fiscalite,,2024-05-20
+CL-0209,manon,François,manon.francois@mail.example,+32499559568,1800,Vilvoorde,Français,2025-01-03,Newsletter,Scams,Yes,22/02/2025
+CL-0210,An,Janssens,an.janssens@webmail.example,,9000,gent,Néerlandais,2025/01/23,Téléphone,Bases,,2025-03-17
+CL-0211,benoît,bertrand,benoit.bertrand@webmail.example,,1080,Molenbeek-Saint-Jean,Français,2025-01-03,webinar,Getting started,1,2025/02/13
+CL-0212,Pierre,dupont,pierre.dupont@webmail.example,0032 499 55 56 45,1040,Etterbeek,Fr,2024-12-05,NL sign-up,Scams,oui,2024/12/22
+CL-0213,Nathan,hubert,Nathan.hubert@mail.example,0499551812,1000,Bruxelles,French,24/12/2023,webinar,Arnaques,1,24/03/2024
+CL-0214,Charlotte,Kaya,charlotte.kaya@inbox.example,0499552982,6000,Charleroi,francais,28/06/2022,Webinar,Investir,oui,
+CL-0215,Tom,Petit,tom.petit@inbox.example,0499 55 98 37,1400,Nivelles ,Fr,2024-03-25,Web-conf,Getting started,yes,
+CL-0216,Daan,PETIT,daan.petit@post.example,0499556539,7500,TOURNAI,Français,2024-10-06,Web-conf,Investir,0,2025-02-13
+CL-0217,David,Thiry,david.thiry@webmail.example,,1030,schaerbeek,French,12/10/2022,Lettre d'info,Investing,yes,
+CL-0218,Kevin,goossens,kevin.goossens@courrier.example,,4800,Verviers,French,2022-08-11,Lettre d'info,securite,0,
+CL-0219,chloé,Carlier,chloe.carlier@inbox.example,0499 55 26 37,B-1060,ST-GILLES,FR,2022-02-15,Web form,Arnaques,Yes,2022-12-05
+CL-0220,Emma, Petit  ,EMMA.PETIT@INBOX.EXAMPLE,0499 55 34 47,7000,Bergen,Fr,2023-05-17,Webinar,debuter,1,2023-12-08
+CL-0221,Emma,Pauwels,emma.pauwels@inbox.example,0499/55.84.22,1060,Saint-Gilles,French,2024-02-10,Site web,Bases,,
+CL-0222,FATIMA,Fontaine,fatima.fontaine@mail.example,0499554273,1070,ANDERLECHT,en,19/07/2024,Webinaire,Getting started,Oui,16/10/2024
+CL-0223,Simon,Goossens,simon.goossens@webmail.example,0499550157,9000,Gand,Néerlandais,2022-01-19,Site web,Investir,OK,2023-03-18
+CL-0224,SOPHIE,Charlier,"sophie.charlier@mail,example",,B-2000,Antwerpen,nl,2023-05-10,Web form,debuter,Non,07/12/2023
+CL-0225,Julien,bogaert,julien.bogaert@courrier.example,0499557720,B-1000,Brussel,Dutch,17/03/2023,webinar,Débuter,no,2023/10/15
+CL-0226,Nora,de smet,nora.desmet@inbox.example,0499 55 52 02,2000, Antwerp  ,Français,2023-01-31,Webinar,Security,yes,
+CL-0227,Nathan,De Clercq,nathan.declercq@mail.example,0499 55 01 52,6700,Arlon,fr,27/02/2024,WEBINAR,Investissement,1,2024-05-06
+CL-0228,Benoît,ADAM,benoit.adam@mail.example,0499553373,1180,Ukkel,Fr,2023-06-05,webinar,Bases,Yes,01-02-2025
+CL-0229,pieter,Denis,Pieter.denis@inbox.example,+32 (0)499 55 01 36,1040,Etterbeek,,15/03/2024,webinar,Beginner guide,N,
+CL-0230,Romain,WILLEMS,romain.willems@post.example,0499559430,1000,Brussels,francais,06-06-2023,Téléphone,Débuter,,
+CL-0231,sarah,Goossens,sarah.goossens@webmail.example,0499 55 28 81,1030,schaerbeek,FR,2024-09-30,Event,Taxes,,2024-11-10
+CL-0232,julien,Hubert,julien.hubert2@webmail.example,0499 55 80 02,1800,Vilvoorde,,07/12/2024,Évènement,securite,1,
+CL-0233,charlotte,Mertens, charlotte.mertens@post.example ,0499 55 58 09,1080,molenbeek,fr,17/03/2024,site,Beginner guide,N,2024-05-12
+CL-0234,David,De Smet,david.desmet@inbox.example,0499 55 10 31,1180,Uccle,Dutch,19/11/2023,Phone,Fiscalité,yes,14/02/2025
+CL-0235,Camille,Peeters,camille.peeters@mail.example,0499552614,4000,LIÈGE,Fr,03-02-2024,Web form,investing,,25-07-2024
+CL-0236,Pieter,Fontaine,,0499/55.06.11,1050,Ixelles,,2023/10/27,Event,Getting started,,21/03/2025
+CL-0237,Léa,Carlier,lea.carlier@post.example,0032 499 55 72 11,2000,Antwerpen,FR,23/11/2024,Website,securite,oui,08/12/2024
+CL-0238,Sophie,dupont,sophie.dupont@inbox.example,0499552060,6000,Charleroi,FR,2024-11-15,Formulaire,securite,Yes,2025-01-31
+CL-0239,Quentin,DE SMET,,0499 55 57 26,1080,Molenbeek,,2023-06-14,Event,Débuter,Yes,2023-08-06
+CL-0240,Antoine,Petit ,antoine.petit@inbox.example,+32 (0)499 55 37 34,8500, Kortrijk  ,Néerlandais,09-06-2022,webinar,investing,,
+CL-0241,Olivier,DENIS,olivier.denis@courrier.example,0499550052,3000,Leuven,Néerlandais,14/07/2022,Évènement,Security,,
+CL-0242,JEF, Maes  ,jef.maes@webmail.example,0499/55.32.49,1060,St-Gilles,fr,31/12/2023,Newsletter,debuter,,
+CL-0243,Camille,Haddad ,"camille.haddad@mail,example",0499 55 16 61,1060,Saint-Gilles,Français,04/04/2024,NL sign-up,Investir,,20/12/2024
+CL-0244,AYA,aerts,aya.aerts@post.example,0499 55 11 85,2000,ANTWERPEN,Dutch,2024-04-20,Web-conf,Débuter,,
+CL-0245,BRAM,Van Damme,bram.vandamme@webmail.example,0499 55 42 57,2800,Mechelen,Néerlandais,2024-12-29,Tel,Tax,oui,
+CL-0246,Benoît,Denis,benoit.denis@courrier.example,,1500,HALLE,Nederlands,30/09/2022,site,Arnaques,,
+CL-0247,charlotte,noël, charlotte.noel@inbox.example ,0499 55 76 72,6000,Charleroi,Français,2023-08-24,newsletter,Scams,OK,03/05/2024
+CL-0248,Clara ,Maes,clara.maes@courrier.example,0499/55.50.87,4000,,Fr,29/02/2024,Website,Sécurité,1,
+CL-0249,JONAS,Hubert,jonas.hubert@inbox.example,+32499554502,1180,Uccle,FR,2023-06-12,Tel,Arnaques,1,2024/07/15
+CL-0250,Aya,Willems,aya.willems@webmail.example,,6000,Charleroi,Français,15/02/2023,site,fiscalite,1,
+CL-0251,lotte,martin,lotte.martin@courrier.example,0499/55.31.94,3000,Leuven,Dutch,2023-11-05,site,Bases,Y,07/01/2024
+CL-0252,Ines,BENALI,ines.benali2@courrier.example,0499551410,9300,Aalst,,2024-04-30,Site web,securite,OK,
+CL-0253,Céline,Yilmaz,celine.yilmaz@mail.example,0499/55.50.12,1050,ixelles,FR,2023-11-17,Évènement,Investir,OK,
+CL-0254,Emma,Van Damme,,0499-55-99-63,1200,Woluwe,NL,27/07/2024,Téléphone,Investissement,oui,01/03/2025
+CL-0255,Hugo,gérard,hugo.gerard@post.example,,6700,ARLON,French,19/06/2023,Évènement,Tax,Oui,01/07/2024
+CL-0256,Maxime,Petit,maxime.petit@inbox.example,0499/55.98.98,7000,mons,Français,15/10/2024,Téléphone,Bases,0,15/02/2025
+CL-0257,Céline,De Smet,celine.desmet@inbox.example,,B-2800, Mechelen  ,NL,2023-10-02,newsletter,Investing,,
+CL-0258,pierre,Goossens,pierre.goossens@webmail.example,0499 55 57 31,,Aalst,Néerlandais,2022-09-02,Téléphone,Beginner guide,Yes,2023-02-20
+CL-0259,Pieter,Hubert,Pieter.hubert@post.example,0499 55 01 63,6700,arlon,francais,04-10-2023,site,Sécurité,,
+CL-0260,MEHDI,Dupont,mehdi.dupont@inbox.example,499555858,1200,Woluwe,Nederlands,03/01/2025,Tel,Tax,,
+CL-0261,THOMAS,Leroy,THOMAS.LEROY@WEBMAIL.EXAMPLE,+32499554633,4800,VERVIERS,Fr,2024-05-14,Évènement,Getting started,oui,
+CL-0262,Aya,Benali,Aya.benali@webmail.example,0499 55 97 84,1180,Uccle,nl,2025-01-16,event,fiscalite,oui,07/03/2025
+CL-0263,Daan, Jacobs  ,daan.jacobs@mail.example,0499 55 48 78,4000,Liège,FR,06/05/2024,Website,Arnaques,,2024-08-27
+CL-0264,Hugo,Henry,hugo.henry@webmail.example,,1070,anderlecht,Dutch,24/08/2024,Webinar,Arnaques,Yes,
+CL-0265,CHARLOTTE,Vermeulen,charlotte.vermeulen@courrier.example,,1000,Bruxelles ,French,2022-06-27,Web form,investing,1,
+CL-0266,Chloé,Martin,CHLOE.MARTIN@COURRIER.EXAMPLE,0499 55 00 18,1180,uccle,nl,2024-09-07,Newsletter,Investing,Oui,
+CL-0267,Camille,HUBERT,camille.hubert@inbox.example,0499 55 30 84,4000,Liège,Fr,05-10-2024,NL sign-up,,oui,2024-10-12
+CL-0268,Pierre ,Renard,pierre.renard@mail.example,0499/55.78.25,1060,saint-gilles,Fr,2023-01-02,Web form,Bases,OK,2023-01-21
+CL-0269,Camille,François ,,0499 55 34 33,4000,Liège,francais,10/07/2024,phone line,,OK,2024-07-12
+CL-0270,Nathan,de clercq,nathan.declercq@inbox.example,0499 55 82 97,1050,Ixelles,fr,21-04-2023,Salon,debuter,Yes,24/06/2023
+CL-0271,Lucas ,Lejeune,lucas.lejeune@post.example,0499555301,B-4800, Verviers  ,Fr,2023/10/24,newsletter,Débuter,No,19-06-2024
+CL-0272,,,,,,,,,Tel,,,
+CL-0273,,,,,,,,,Salon,,,
+CL-0274,Jef,Dubois,Jef.dubois@webmail.example,0032 499 55 12 42,1060,St-Gilles,francais,09/08/2024,Évènement,Bases,,
+CL-0275,LOUIS,Hubert,louis.hubert@webmail.example,0499/55.28.95,1000,Bruxelles,FR,29/04/2023,WEBINAR,debuter,,29/10/2023
+CL-0276,Céline,jacobs,Celine.jacobs@courrier.example,0499 55 74 29,5000, Namen  ,Fr,2024/05/04,Web-conf,Fiscalité,OK,2024-08-14
+CL-0277,Pieter,Kaya,Pieter.kaya@mail.example,0499/55.83.56,9300,aalst,English,24/04/2023,Newsletter,Arnaques,,2024-08-29
+CL-0278,Emma,Gérard,,0499 55 65 37,3000,LEUVEN,Fr,12-12-2022,Event,Sécurité,Y,
+CL-0279,Thomas,Gilson,Thomas.gilson@post.example,0499-55-65-50,1500,Halle,Nederlands,2023-04-23,Web-conf,Investir,,03/12/2024
+CL-0280,David, Willems  ,david.willems@courrier.example,0499/55.64.77,1500,Halle,en,20/05/2022,Évènement,Security,Oui,07/07/2022
+CL-0281,DAAN,Delvaux ,daan.delvaux@inbox.example,0499 55 82 15,5000,Namen,Fr,2024-04-25,WEBINAR,Bases,Yes,08/06/2024
+CL-0282,Marie,NOËL,MARIE.NOEL@MAIL.EXAMPLE,+32499553391,7000,BERGEN,Fr,2023-07-01,Salon,Investing,,02-06-2024
+CL-0283,Lies,Nguyen,LIES.NGUYEN@COURRIER.EXAMPLE,+32499550470,4800,Verviers,francais,2022-06-26,Evenement,Débuter,Non,01/10/2024
+CL-0284,Quentin,Jadot,quentin.jadot@courrier.example,+32499550691,2800,Mechelen,Néerlandais,,Newsletter,securite,Oui,07/12/2022
+CL-0285,Laura,Leroy,laura.leroy@webmail.example,0499 55 01 48,4800,,Français,2023-10-30,Tel,Fiscalité,1,23-08-2024
+CL-0286,simon,Lecomte,Simon.lecomte@webmail.example,+32499556567,1080,Molenbeek-Saint-Jean,French,29/06/2024,newsletter,debuter,Oui,24/01/2025
+CL-0287,Léa,Henry,lea.henry@inbox.example,,1800,Vilvoorde,NL,13/06/2022,webinar,Scams,Oui,2024-07-19
+CL-0288,ANTOINE,Bogaert,antoine.bogaert@post.example,0032 499 55 54 64,1190,Vorst,English,15/01/2024,Web form,Security,,2025/03/17
+CL-0289,Inès,Denis,INES.DENIS@MAIL.EXAMPLE,0499/55.21.27,1190,Forest ,francais,04/11/2024,Ligne téléphonique,securite,no,25/02/2025
+CL-0290,Amélie,Adam,amelie.adam@@courrier.example,0499555998,2000,Antwerpen,NL,2024-08-15,WEBINAR,fiscalite,,2025-03-04
+CL-0291,lies,De Clercq,lies.declercq@mail.example,+32499551492,6700,ARLON,Fr,2023/07/04,NL sign-up,Taxes,non,2023/12/23
+CL-0292,Maxime ,Collin,maxime.collin@inbox.example,0499558929,1030,Schaerbeek,Français,,Phone,fiscalite,oui,2024-10-29
+CL-0293, Emma  ,Marchal,emma.marchal2@webmail.example,0499 55 85 75,2000,anvers,NL,15-02-2025,Formulaire,investing,no,24/03/2025
+CL-0294,ALINE,HENRY,ALINE.HENRY@INBOX.EXAMPLE,0499559909,7500,Tournai,fr,29/09/2023,Web-conf,Beginner guide,Yes,2024-02-23
+CL-0295,manon,GÉRARD,manon.gerard@post.example,+32499558640,4000, Liège  ,Anglais,08/06/2023,Lettre d'info,Débuter,Oui,06/07/2024
+CL-0296,Aya,Willems,aya.willems@courrier.example,0499554153,1030,schaerbeek,fr,2023-09-13,Event,Arnaques,,
+CL-0297,EMMA,Aerts,Emma.aerts2@post.example,+32499554389,1190,Forest,Anglais,21/01/2023,Site web,Bases,,2024-07-25
+CL-0298, Fatima  ,Haddad,fatima.haddad@post.example,0499-55-34-69,7000,Mons,Français,24/06/2022,Website,Sécurité,Y,2022-11-08
+CL-0299,Ines,Benali, ines.benali@courrier.example ,+32 (0)499 55 70 71,1040,Etterbeek,French,15/06/2023,Site web,,N,
+CL-0300,David,Kaya,david.kaya@mail.example,,1060,Saint-Gilles,Dutch,2025-02-27,NL sign-up,Scams,oui,
+CL-0301,benoît,Janssens, benoit.janssens@courrier.example ,0499 55 19 81,B-5000,Namur ,fr,26/10/2024,Salon,Security,,
+CL-0302, Chloé  ,Janssens,chloe.janssens@inbox.example,0499 55 13 02,1348,,Fr,2023-12-25,Site web,Scams,,
+CL-0303,romain,Janssens,romain.janssens@mail.example,0499 55 09 04,B-4000,Liege,francais,2024-05-01,phone line,Investir,,2024-09-22
+CL-0304,Noor, Yilmaz  ,Noor.yilmaz@mail.example,0499555162,3500,Hasselt,nl,2023-08-25,site,Bases,,
+CL-0305, Amélie  ,pauwels,amelie.pauwels@mail.example,,1180,UCCLE,Français,29/12/2024,Tel,Bases,Yes,24/02/2025
+CL-0306,Nicolas,Jacobs,nicolas.jacobs@mail.example,0499557621,B-1080,Molenbeek-Saint-Jean,Fr,2023-07-15,Site web,Taxes,oui,2023-11-03
+CL-0307,Bram,VAN DAMME,bram.vandamme@webmail.example,0499 55 42 57,2800,,Néerlandais,29/12/2024,Phone,Tax,Oui,13/02/2025
+CL-0308,Amélie,massart,AMELIE.MASSART@WEBMAIL.EXAMPLE,,1300,Wavre,FR,19/10/2024,Webinar,Beginner guide,1,2025-03-22
+CL-0309,Lies,Mertens,lies.mertens@courrier.example,0499 55 41 02,1040,Etterbeek,fr,2023-09-06,Evenement,Bases,,2023-09-19
+CL-0310,Sophie,De Clercq,,0499 55 78 16,4000,Liège,Français,2024-10-12,NL sign-up,debuter,non,2025-01-31
+CL-0311,TOM,SMETS,tom.smets@courrier.example,,6000,Charleroi,Français,01/12/2023,newsletter,Scams,,08/03/2025
+CL-0312,Emma,Gilson,EMMA.GILSON@MAIL.EXAMPLE,0499/55.57.97,1060,Saint-Gilles,FR,10/04/2023,webinar,Débuter,,
+CL-0313,Louis,wouters,louis.wouters@courrier.example,0499-55-03-83,2800,MECHELEN,Néerlandais,2023-05-18,Webinar,Tax,,
+CL-0314,INÈS,Segers,ines.segers@inbox.example,0499554521,1400,Nivelles,Fr,16-05-2023,site,Débuter,,2023-09-28
+CL-0315,Manon,FONTAINE,manon.fontaine@webmail.example,0499 55 21 78,1348,Louvain-la-Neuve,FR,2022-02-05,Évènement,Taxes,yes,08/06/2022
+CL-0316,Julien,Hubert, julien.hubert@inbox.example ,0499558703,1030,SCHAERBEEK,Anglais,2023-12-07,Website,Bases,Y,
+CL-0317,Inès,Renard,ines.renard@mail.example,,1050,ixelles,Nederlands,11/01/2025,phone line,Security,no,2025/01/14
+CL-0318, Manon  ,Lecomte,manon.lecomte@mail.example,0032 499 55 69 16,1070,Anderlecht,Fr,2024-09-30,Site web,Investing,yes,26-10-2024
+CL-0319,Fatima,Lecomte,fatima.lecomte@courrier.example,0499/55.07.13,B-1190,Forest ,fr,,Newsletter,Taxes,,
+CL-0320,Daan, Vermeulen  ,daan.vermeulen@webmail.example,+32499558070,1060,Saint-Gilles,,2025-01-31,Formulaire,Investir,yes,17/03/2025
+CL-0321,mathieu,Gérard,mathieu.gerard@inbox.example,0499559564,6000,charleroi,fr,19/02/2024,Formulaire,securite,,
+CL-0322, Aya  ,Claes,aya.claes@webmail.example,0499552694,1800,Vilvoorde,Nederlands,2022-02-08,Evenement,investing,1,
+CL-0323,Nicolas,Collin,nicolas.collin@courrier.example,0499 55 80 32,1348,louvain-la-neuve,FR,03-09-2024,site,Bases,,
+CL-0324,Lotte,SIMON,lotte.simon@post.example,0499555160,1080,Molenbeek-Saint-Jean,fr,20/04/2023,Web form,Investing,Yes,2025-03-13
+CL-0325,Inès,Wouters,INES.WOUTERS@WEBMAIL.EXAMPLE,,1300,WAVRE,Français,2023-09-24,Phone,Bases,,2024-03-22
+CL-0326,Jonas,Henry,jonas.henry@post.example,0499558883,3500,,Dutch,2024-09-20,Salon,Getting started,no,2024/10/03
+CL-0327,sarah,Jacobs,sarah.jacobs@mail.example,0499551052,1200,Woluwe-Saint-Lambert,fr,2024/12/27,Event,Débuter,1,31-01-2025
+CL-0328,asdf,xxx,,,,,,,site,,,
+CL-0329,Romain,Lejeune,romain.lejeune@inbox.example,0499559167,,Halle,NL,,Site web,,Y,20/11/2023
+CL-0330,Lotte ,NOËL,,+32 (0)499 55 05 88,1190,Forest,,2024-09-25,WEBINAR,Investing,0,
+CL-0331, An  ,Van Damme,an.vandamme@post.example,499552281,7000,Mons,francais,08/06/2024,Newsletter,Beginner guide,OK,14-06-2024
+CL-0332,THOMAS, Bertrand  ,,+32499554793,4000,LIÈGE,Français,2024-12-13,Lettre d'info,Investing,oui,2025-03-03
+CL-0333,Louis,JACOBS,louis.jacobsmail.example,0499/55.48.08,1500,Halle,NL,22-04-2023,WEBINAR,debuter,Y,2024-03-06
+CL-0334,Charlotte,Hubert,charlotte.hubert@mail.example,0499/55.66.51,6700,Arlon,Fr,12-10-2024,newsletter,securite,,2025-01-09
+CL-0335,JEF,Lemaire,jef.lemaire@courrier.example,,,Tournai,Français,2023-04-25,Ligne téléphonique,Fiscalité,Yes,2025/02/07
+CL-0336,Clara ,Denis,clara.denis@webmail.example,0499556514,,SCHAERBEEK,EN,2024-02-10,Event,Tax,N,29/11/2024
+CL-0337,Karim,Segers,karim.segers@post.example,0499553268,8500,KORTRIJK,Néerlandais,14/07/2024,site,Bases,Y,
+CL-0338,Amélie,Adam,amelie.adam@post.example,+32 (0)499 55 52 90,,Forest,Français,19-04-2023,site,Security,1,
+CL-0339,Bram,Peeters,bram.peeters@webmail.example,0499/55.91.38,1190,Forest,NL,2024-04-04,Website,Scams,Yes,26/10/2024
+CL-0340,Manon,Renard,manon.renard@webmail.example,+32499550074,1200,woluwe-saint-lambert,FR,11/01/2023,Website,debuter,1,30/01/2025
+CL-0341,ROMAIN,Renard,romain.renard@webmail.example,0499 55 85 72,B-1200,Woluwe-Saint-Lambert,Anglais,19-10-2023,Evenement,Sécurité,OK,2024-11-20
+CL-0342,Aya,François,aya.francois@mail.example,+32499555556,1000,BRUXELLES,fr,2023-06-02,site,Investissement,Non,
+CL-0343,Sarah,MAES,sarah.maes@inbox.example,0032 499 55 76 42,1000,Brussels,NL,2023-04-16,phone line,fiscalite,Oui,
+CL-0344,xxx,,test@test.example,,,,,,site,,,
+CL-0345,Laura,Pauwels,LAURA.PAUWELS@COURRIER.EXAMPLE,0499 55 60 61,8000,BRUGGE,Dutch,27/02/2023,Web-conf,Fiscalité,,
+CL-0346,Jef,Dumont,jef.dumont@post.example,499556599,1080, Molenbeek  ,EN,2023-04-10,Lettre d'info,Security,,2023-08-10
+CL-0347,Daan,Thiry,daan.thiry@inbox.example,0499/55.66.32,4000, Liège  ,Fr,27/11/2022,webinar,fiscalite,,2023-10-11
+CL-0348,Emma, Evrard  ,emma.evrard@inbox.example,,8500,Kortrijk,NL,2022-10-19,WEBINAR,fiscalite,,
+CL-0349,Lies, Laurent  ,lies.laurent@mail.example,,7000,mons,Fr,2023-08-01,Évènement,Tax,no,26/06/2024
+CL-0350,Nora,marchal,nora.marchal@mail.example,0499556396,1070,anderlecht,Français,23/09/2022,Webinar,Beginner guide,Non,31/08/2024
+CL-0351,Emma, Thiry  ,emma.thiry@courrier.example,0499553801,3500,Hasselt,nl,25-11-2023,Web form,Tax,Y,24/11/2024
+CL-0352,camille,Claes,camille.claes@inbox.example,+32 (0)499 55 35 09,1190,vorst,Nederlands,,Evenement,Security,,16/03/2023
+CL-0353,Thomas,Adam,thomas.adam@courrier.example,0499 55 97 10,1040, Etterbeek  ,Français,2022-11-18,newsletter,Scams,,
+CL-0354,Jonas,François,jonas.francois@post.example,+32499558719,B-1800,vilvoorde,nl,2024-01-11,phone line,fiscalite,oui,
+CL-0355,Aline,Smets,Aline.smets@post.example,0499550782,1070,anderlecht,fr,03-01-2025,Web form,Taxes,,20-03-2025
+CL-0356,kevin,Claes,Kevin.claes@inbox.example,+32499557135,1000,,Nederlands,17-05-2023,Salon,securite,N,2024/11/24
+CL-0357,Olivier,Lambert,olivier.lambert@post.example,0032 499 55 97 59,4000,Liège,fr,2022-10-31,Event,Bases,,
+CL-0358,Arthur,Segers,arthur.segers@post.example,,1060,st-gilles,FR,11/05/2024,webinar,Fiscalité,,
+CL-0359,Koen, Dupont  ,koen.dupont@post.example,+32499552238,2000,Antwerpen,Néerlandais,2024-10-16,Formulaire,Investissement,OK,04-03-2025
+CL-0360,Kevin,segers,Kevin.segers@webmail.example,0032 499 55 42 20,1400,Nivelles,EN,2024-06-16,NL sign-up,debuter,Y,2024-07-27
+CL-0361,Antoine,marchal,,0499558679,1040,Etterbeek,Français,2022-08-07,WEBINAR,Sécurité,Yes,
+CL-0362,aline,Henry,Aline.henry@mail.example,0499-55-20-42,8500,kortrijk,Dutch,11/09/2023,WEBINAR,Arnaques,Oui,18/10/2024
+CL-0363,Mathieu,Collin, mathieu.collin@webmail.example ,499557254,1060,Saint-Gilles,Français,2023-03-16,Lettre d'info,Investing,yes,02-09-2023
+CL-0364,chloé,petit,chloe.petit@mail.example,0499 55 59 53,B-1000,Bruxelles,,03/04/2024,NL sign-up,Investir,OK,2024-06-19
+CL-0365,daan,SMETS,Daan.smets@post.example,0499 55 28 88,2000,Antwerp,,30/10/2024,Website,Investissement,yes,03-01-2025
+CL-0366,Léa,Pauwels,lea.pauwels@post.example,499552991,3500,Hasselt,nl,01/09/2022,event,Tax,1,
+CL-0367, Céline  ,Laurent,,0499-55-90-78,1050,Ixelles,francais,2024-04-24,Newsletter,Scams,Yes,
+CL-0368,Mehdi,MERTENS,mehdi.mertens@webmail.example,,7000,MONS,francais,12/02/2023,Salon,investing,oui,2024/09/14
+CL-0369,Thomas ,Delvaux, thomas.delvaux@inbox.example ,0499/55.62.43,1300,wavre,francais,2022-12-05,Web-conf,Investing,,
+CL-0370,Lotte,Lecomte,lotte.lecomte@courrier.example,,B-1190,Vorst,Français,05/01/2025,Lettre d'info,Bases,,01/02/2025
+CL-0371,Maxime,mertens,maxime.mertens@inbox.example,0499 55 68 43,3000,Leuven,Néerlandais,2023-03-07,Ligne téléphonique,Investissement,,18/10/2023
+CL-0372, Arthur  ,segers,arthur.segers@post.example,,1060,Saint-Gilles,fr,2024-05-11,webinar,Tax,OK,
+CL-0373,Tom,Smets,tom.smets@courrier.example,,6000,Charleroi,Français,01/12/2023,NL sign-up,Arnaques,yes,08/03/2025
+CL-0374,Mehdi,Bogaert,mehdi.bogaert@webmail.example,,1180,UCCLE,Fr,2023-07-24,Webinaire,investing,Oui,2023/10/14
+CL-0375,thomas,claes,,,B-1000,Bruxelles,en,30-05-2023,phone line,investing,oui,
+CL-0376,DAAN,Carlier,daan.carlier@courrier.example,,1050,ixelles,FR,2023-07-02,Webinar,Fiscalité,oui,
+CL-0377,Sophie,collin,sophie.collin@courrier.example,499556680,1060,,French,2023-10-10,Formulaire,debuter,OK,
+CL-0378,julien,Jadot,,+32499552641,1300,Wavre,French,2022/04/23,Web form,Investir,,
+CL-0379,Léa,Lemaire,lea.lemaire2@webmail.example,,1800,Vilvorde,Nederlands,2024-03-19,event,Bases,,2025-02-22
+CL-0380,EMMA,Evrard,emma.evrard@webmail.example,0499/55.88.29,5000,Namen,Fr,15/10/2024,Web form,Taxes,yes,2025-01-09
+CL-0381,AN,Massart,an.massart@inbox.example,0499 55 35 10,1060,St-Gilles,EN,2022-12-26,Évènement,Sécurité,0,17/02/2025
+CL-0382,Aya,Lambert,aya.lambert@webmail.example,0499 55 33 43,8000,Brugge,nl,15/04/2024,Web-conf,Scams,OK,2025-03-20
+CL-0383,Bram,Goossens,bram.goossens@post.example,0499/55.37.17,1400,Nivelles,French,2025-02-25,Évènement,investing,,16-03-2025
+CL-0384,MANON,evrard,"manon.evrard@inbox,example",0499 55 21 05,1040,Etterbeek,Français,26/02/2024,Ligne téléphonique,Fiscalité,Y,
+CL-0385,Romain,Hermans,romain.hermans@inbox.example,0499557558,1500,Halle,NL,25/02/2025,Event,securite,OK,
+CL-0386,AN,Goossens,an.goossens@post.example,0499559195,B-9000,Gent,NL,26-05-2023,Webinaire,Scams,,2024-04-22
+CL-0387,Yassine,PETIT,yassine.petit@webmail.example,0499 55 45 09,6000,charleroi,fr,01/03/2022,Ligne téléphonique,debuter,Yes,
+CL-0388,tom,Jadot ,,0499555007,1050,Elsene,Français,2025-01-31,Newsletter,Débuter,,2025-02-13
+CL-0389,Ines,françois,ines.francois@mail.example,+32 (0)499 55 67 97,1060,SINT-GILLIS,NL,2022-12-29,newsletter,Débuter,,2023-02-05
+CL-0390,Elise,Claes,elise.claes@mail.example,0499 55 94 16,4000,Liège,francais,2023-09-18,newsletter,Débuter,Y,
+CL-0391,noor,el amrani,noor.elamrani@post.example,0499/55.90.62,1300,Wavre,French,26/05/2022,Web-conf,investing,Yes,
+CL-0392,wout,Aerts,wout.aerts@post.example,0499 55 58 94,1060,SAINT-GILLES,English,29/07/2024,Évènement,Investir,,03-11-2024
+CL-0393,Hugo,NOËL,hugo.noel@inbox.example,0499 55 93 98,1040,etterbeek,Néerlandais,06/12/2022,Salon,Bases,Yes,2023-07-06
+CL-0394,JULIE,thiry,,0499 55 70 46,B-6700,,,2024-08-17,Lettre d'info,fiscalite,oui,2025-03-02
+CL-0395,lies,Lambert,lies.lambert@courrier.example,+32499550304,B-7500,TOURNAI,fr,2024-12-16,Formulaire,Security,,2025/03/29
+CL-0396,Eva,Massart,eva.massart@mail.example,+32 (0)499 55 45 32,1200,WOLUWE-SAINT-LAMBERT,Français,23/12/2024,Lettre d'info,Investing,,2025-02-07
+CL-0397,Pauline,Vermeulen,pauline.vermeulen@mail.example,0499559933,1190,Forest,Français,17/03/2022,Webinar,Sécurité,Oui,2024-04-07
+CL-0398,Wout,Jacobs,wout.jacobs@courrier.example,0499/55.76.82,1030,Schaerbeek,English,03/12/2023,Event,Arnaques,,2024-11-08
+CL-0399,AN,DENIS,an.denis@@webmail.example,,4000,Liège,FR,12/09/2023,Formulaire,Investir,,2024-10-06
+CL-0400,Julie,RENARD,julie.renard@inbox.example,0499 55 32 11,1190,Vorst ,en,14/03/2025,Site web,debuter,,2025-03-31
+CL-0401,Nathan,Gilson,nathan.gilson@courrier.example,0032 499 55 93 34,2000,antwerp,Dutch,2023-09-13,Event,Fiscalité,1,
+CL-0402,Mathieu,Noël,mathieu.noel@webmail.example,0032 499 55 02 20,1190,Vorst,Anglais,2025-02-12,phone line,debuter,,30/03/2025
+CL-0403,Léa,Yilmaz,lea.yilmaz@courrier.example,0499/55.59.20,1050,Ixelles,francais,2022/08/27,Web form,Débuter,N,14/12/2023
+CL-0404,Kevin,hubert,kevin.hubert@webmail.example,0499 55 42 88,1800, Vilvoorde  ,Nederlands,02/12/2023,Evenement,debuter,Y,2023-12-22
+CL-0405,chloé,Carlier,CHLOE.CARLIER@COURRIER.EXAMPLE,0499559303,B-1070,anderlecht,FR,2024-05-30,Lettre d'info,Security,no,2024-12-29
+CL-0406,antoine, Gilson  ,antoine.gilson@post.example,+32499551502,1040,Etterbeek,FR,26/01/2023,Website,Débuter,Oui,14/09/2023
+CL-0407, Louis  ,MAES,louis.maes@courrier.example,0499554546,5000,Namur,francais,2024-11-14,Webinar,securite,Oui,17/02/2025
+CL-0408,Aline,Hermans,aline.hermans@inbox.example,0499/55.53.92,1800,Vilvoorde,,2025-02-16,Formulaire,Débuter,,
+CL-0409,Arthur,MERTENS,arthur.mertens@post.example,0499 55 85 03,1800,vilvoorde,francais,2024-07-17,Formulaire,Débuter,,05-10-2024
+CL-0410, Kevin  ,Vermeulen,kevin.vermeulen@webmail.example,0032 499 55 05 25,6700,Arlon,Fr,15/10/2023,Ligne téléphonique,Bases,,2024-11-10
+CL-0411,Chloé,Lecomte,Chloe.lecomte@webmail.example,0499/55.89.67,3500,Hasselt,Dutch,2023-01-15,Webinar,Tax,,16/06/2023
+CL-0412,Pierre,CLAES,pierre.claes@inbox.example,0499551,1200,Woluwe-Saint-Lambert,FR,2024-09-16,webinar,Investir,,2025-02-06
+CL-0413,Chloé,Marchal,chloe.marchal@webmail.example,+32499554756,8500,Kortrijk,,07-10-2023,Formulaire,,oui,2024-07-30
+CL-0414,PIERRE,DUBOIS,,0499 55 20 26,4800,Verviers,,2022-04-13,Website,Débuter,,2024-07-09
+CL-0415,fatima,Gérard, fatima.gerard@mail.example ,0499/55.89.06,1060,Saint-Gilles,Nederlands,2024-12-16,Web-conf,Bases,,2024-12-18
+CL-0416,Louis,Haddad ,louis.haddad@courrier.example,0499-55-30-57,1080,Molenbeek-Saint-Jean,Anglais,2024-03-23,event,Investing,,
+CL-0417,Thomas,Vermeulen,thomas.vermeulen@mail.example,+32499552359,1000,BRUXELLES,fr,02/05/2023,Web form,securite,yes,06/11/2024
+CL-0418,JULIEN,Collin,julien.collin@inbox.example,+32499550190,1180,Ukkel ,fr,2024-02-22,Web form,Scams,1,2024-02-22
+CL-0419,Nicolas,Henry,nicolas.henry@post.example,0499557968,1070,,francais,19-02-2025,Ligne téléphonique,Débuter,,2025-03-24
+CL-0420,Léa,Lemaire,lea.lemaire@webmail.example,+32499558446,1190,Forest,Français,2024-04-28,Évènement,Tax,,2025/02/08
+CL-0421,NOOR,Fontaine,noor.fontaine@mail.example,0499 55 54 21,8500,Kortrijk,NL,2025/02/25,Lettre d'info,Tax,,
+CL-0422,Eva,el amrani,EVA.ELAMRANI@WEBMAIL.EXAMPLE,,1190,forest,English,02/01/2025,Tel,Sécurité,,15/02/2025
+CL-0423,Mathieu,aerts, mathieu.aerts@courrier.example ,0499/55.84.65,8500,Kortrijk,Nederlands,20/06/2023,Web-conf,Bases,Yes,2024-05-16
+CL-0424,Céline,DE CLERCQ,celine.declercq@webmail.example,0032 499 55 12 51,1400,Nivelles,Français,2023-07-03,Lettre d'info,debuter,,2024/03/30
+CL-0425,Pauline ,LECOMTE,pauline.lecomte@webmail.example,0499-55-54-24,1400,Nivelles,French,2023-07-30,Webinaire,Security,yes,
+CL-0426,EVA,Gilson,Eva.gilson@inbox.example,0032 499 55 96 40,1348,Louvain-la-Neuve,FR,2024-02-10,Website,Arnaques,yes,
+CL-0427,léa,Aerts,lea.aerts@inbox.example,0499 55 84 58,7000,mons,Français,08-04-2024,Webinaire,Taxes,1,
+CL-0428,Koen,MERTENS,koen.mertens@webmail.example,0499/55.97.71,,Wavre,Fr,2024-09-20,site,Security,0,2025/01/14
+CL-0429,Antoine,YILMAZ,antoine.yilmaz@webmail.example,0499559100,1200,Woluwe-Saint-Lambert,,13/11/2023,Évènement,Getting started,,
+CL-0430,kevin,Peeters,kevin.peeters@mail.example,0499558689,4800,verviers,francais,10/08/2023,Webinaire,Investir,Oui,
+CL-0431, Emma  ,Nguyen,emma.nguyen@courrier.example,0499 55 49 16,1190,Forest,,2024-11-08,NL sign-up,,Yes,22/12/2024
+CL-0432,Nathan,Noël,nathan.noelinbox.example,0499-55-31-50,1180,Ukkel,French,21/04/2023,Webinar,Bases,OK,
+CL-0433,KOEN,Simon,koen.simon@courrier.example,,1070,Anderlecht,Fr,2023-04-10,site,Investing,1,22-09-2023
+CL-0434,inès, Delvaux  ,INES.DELVAUX@COURRIER.EXAMPLE,0499 55 22 69,1050,Elsene,EN,27/02/2025,NL sign-up,Sécurité,Oui,03/03/2025
+CL-0435,Jonas ,Smets,jonas.smets@courrier.example,,3500,Hasselt,,14/12/2023,Webinaire,Sécurité,,17/03/2025
+CL-0436,ARTHUR,Collin,arthur.collin@courrier.example,+32499559566,1030,SCHAARBEEK,Dutch,2024-01-30,Web form,Bases,oui,
+CL-0437,EVA,Gérard,eva.gerard@inbox.example,0499 55 07 10,7000,bergen,FR,24/08/2023,Website,Arnaques,Yes,2024-05-10
+CL-0438, Lies  ,Van Damme,lies.vandamme@webmail.example,0499 55 59 79,1060,st-gilles,FR,17-12-2024,Ligne téléphonique,investing,yes,2025-01-10
+CL-0439,Emma,DUBOIS,emma.dubois@inbox.example,0032 499 55 95 79,5000,Namur,fr,2022-01-22,event,Débuter,,
+CL-0440,Pierre,Carlier,pierre.carlier@inbox.example,0499556953,1348,Louvain-la-Neuve,English,20/10/2024,WEBINAR,securite,OK,
+CL-0441,Nora,Martin,Nora.martin@courrier.example,0499550,1200, Woluwe-Saint-Lambert  ,Néerlandais,2022-07-31,site,debuter,Oui,2023-02-15
+CL-0442,Olivier,Benali,OLIVIER.BENALI@POST.EXAMPLE,0499/55.20.52,1030,SCHAERBEEK,French,18-04-2022,Téléphone,Sécurité,1,
+CL-0443,Emma,DENIS,emma.denis@post.example,+32499555857,1040,Etterbeek,fr,2024-05-21,Formulaire,,1,
+CL-0444,femke,SMETS,,0499 55 70 94,1348,louvain-la-neuve,francais,2022-03-20,Webinar,Beginner guide,,11/01/2024
+CL-0445,Louis,Peeters, louis.peeters@webmail.example ,+32499552657,1300,Wavre,FR,19/03/2024,event,debuter,,
+CL-0446,Pieter,gilson,PIETER.GILSON@POST.EXAMPLE,,6700,ARLON,fr,14/07/2023,NL sign-up,Débuter,,
+CL-0447,daan,GOOSSENS,daan.goossens@courrier.example,0499557510,5000,Namur ,FR,2022-03-22,Évènement,securite,N,17-11-2023
+CL-0448,Lotte,Lecomte,lotte.lecomte@courrier.example,0499/55.70.01,1190,Vorst,fr,05/01/2025,Newsletter,Getting started,,01/02/2025
+CL-0449,Lotte,Laurent,lotte.laurent@webmail.example,0499 55 18 87,7500,Tournai,fr,2024-07-28,Webinaire,Arnaques,,09-09-2024
+CL-0450,Bram,Dumont,bram.dumont@post.example,499558752,1080,Molenbeek-Saint-Jean,Anglais,04-09-2023,Évènement,investing,1,2025/02/23
+CL-0451,Ines ,Lambert,ines.lambert@mail.example,+32 (0)499 55 40 98,1180,Uccle,Fr,2025-02-01,webinar,debuter,Y,
+CL-0452,Yassine,leroy,yassine.leroy@inbox.example,0499/55.63.52,4800,VERVIERS,Français,2024-01-12,Webinar,debuter,yes,
+CL-0453,Sarah,kaya,SARAH.KAYA@COURRIER.EXAMPLE,,1050,Ixelles,NL,07/12/2022,Téléphone,Security,no,24/11/2024
+CL-0454, Koen  ,Vermeulen,koen.vermeulen@webmail.example,+32499554498,1190,Forest,FR,24/12/2023,Formulaire,Taxes,,
+CL-0455,Koen,Goossens,koen.goossens@inbox.example,0499-55-94-81,1030,schaarbeek,francais,15/05/2024,Salon,Taxes,OK,2024-09-13
+CL-0456,Olivier,El Amrani,olivier.elamrani@courrier.example,+32499554586,7000,,Fr,01-03-2025,newsletter,Beginner guide,,28/03/2025
+CL-0457,Nicolas,HADDAD,nicolas.haddad@post.example,0499/55.53.40,1200,Woluwe,French,,Webinaire,Arnaques,OK,06/03/2024
+CL-0458,jonas,Lemaire,jonas.lemaire@inbox.example,+32 (0)499 55 62 53,,Louvain-la-Neuve,Fr,12/02/2024,WEBINAR,Taxes,,23/04/2024
+CL-0459, Hugo  ,Delvaux, hugo.delvaux@post.example ,0499/55.15.71,1030,schaerbeek,en,2023-06-03,phone line,Investissement,1,16/01/2024
+CL-0460,bram,DUBOIS,BRAM.DUBOIS@INBOX.EXAMPLE,+32 (0)499 55 02 07,1030,schaerbeek,Anglais,14/04/2031,event,Investissement,,22/03/2025
+CL-0461,Julie,Aerts, julie.aerts@mail.example ,499555240,1180,Uccle,francais,2023/05/06,Webinar,investing,,2025-03-04
+CL-0462,Lucas ,Hubert,lucas.hubert@post.example,+32 (0)499 55 94 59,1040,Etterbeek,Français,2024/06/06,Evenement,Getting started,yes,
+CL-0463,Inès,adam,ines.adam@post.example,0499 55 05 82,1050,Elsene,francais,04/03/2024,WEBINAR,Getting started,Non,2024-11-06
+CL-0464,Nicolas,Thiry,nicolas.thiry@webmail.example,+32499554210,8500,kortrijk,Dutch,2023-12-08,Website,fiscalite,,
+CL-0465,Chloé,Haddad,chloe.haddad@post.example,,1060,saint-gilles,fr,22/07/2023,Evenement,Investissement,No,
+CL-0466,Manon,Maes,manon.maes@post.example,0499 55 01 58,1348,LOUVAIN-LA-NEUVE,fr,2024-09-27,Evenement,Investissement,Yes,2024-10-30
+CL-0467,Pierre,adam,PIERRE.ADAM@MAIL.EXAMPLE,0499551193,1190,Vorst,francais,2023-02-22,Ligne téléphonique,Taxes,no,
+CL-0468, Simon  ,hermans,,,9000,Gent,Nederlands,05-09-2024,Ligne téléphonique,Beginner guide,,
+CL-0469,Pauline,DUBOIS,pauline.dubois@webmail.example,0499-55-60-98,1060,SAINT-GILLES,FR,2023-08-10,Web-conf,debuter,,
+CL-0470,Jonas, Bertrand  ,jonas.bertrand@mail.example,0499556499,1030,Schaerbeek,French,2024-07-03,site,Getting started,Yes,31/08/2024
+CL-0471,Yassine,Charlier,yassine.charlier@webmail.example,+32 (0)499 55 33 62,1348,Louvain-la-Neuve,French,2023-01-08,Formulaire,Sécurité,,27/06/2024
+CL-0472,NICOLAS,De Clercq,nicolas.declercq@@webmail.example,0499 55 51 87,1080,,NL,16/01/2024,Website,investing,,30/03/2025
+CL-0473,bram,Maes,bram.maes@inbox.example,0499 55 45 55,,Woluwe-Saint-Lambert,French,,Salon,debuter,OK,2022-08-20
+CL-0474,BENOÎT,El Amrani,benoit.elamrani@post.example,0499551167,3500,Hasselt,nl,14-07-2023,site,securite,,2024-08-06
+CL-0475,xxx,xxx,test@test.example,,,,,,site,,,
+CL-0476,Bram,Kaya,bram.kaya@post.example,0499552,6700,ARLON,francais,2022-09-03,webinar,Getting started,Oui,2023-02-23
+CL-0477,MANON,Evrard,Manon.evrard@mail.example,+32499557918,1080,Molenbeek-Saint-Jean,Anglais,2022-08-05,Event,Security,0,2022-11-27
+CL-0478,Sanne,hermans,sanne.hermans@post.example,0499554341,1190,forest,Français,2023-05-02,Formulaire,Security,yes,
+CL-0479,Pierre,PEETERS,pierre.peeters@mail.example,,1050,Elsene,Français,08-11-2023,webinar,debuter,,2024-06-30
+CL-0480,Lucas ,Aerts,"lucas.aerts@inbox,example",0499559586,5000,namur,Fr,21/02/2024,Event,Investissement,,14/09/2024
+CL-0481,Charlotte,Hubert,CHARLOTTE.HUBERT@MAIL.EXAMPLE,0499/55.66.51,6700,arlon,Fr,12/10/2024,newsletter,Scams,,
+CL-0482,NORA,MERTENS,NORA.MERTENS@MAIL.EXAMPLE,0499 55 25 08,1200,Woluwe-Saint-Lambert,Fr,2023-07-22,Event,,1,2024-08-04
+CL-0483,mehdi,Hermans,mehdi.hermans@webmail.example,0499 55 00 67,1080,Molenbeek-Saint-Jean,Français,16/07/2024,site,Getting started,,2025-02-20
+CL-0484,Inès,BENALI,ines.benali@inbox.example,+32 (0)499 55 18 58,8500,Courtrai,Néerlandais,28-11-2023,Ligne téléphonique,securite,Y,12/10/2024
+CL-0485,MANON,CLAES,MANON.CLAES@COURRIER.EXAMPLE,+32499557319,1190,Forest,francais,2023-06-26,Web-conf,,Yes,
+CL-0486,Quentin,jacobs,quentin.jacobs@courrier.example,0499 55 11 26,1200,WOLUWE-SAINT-LAMBERT,English,2023-11-25,Web-conf,Bases,Yes,
+CL-0487,Lotte, Dupont  ,lotte.dupont@mail.example,0499552995,7000,MONS,francais,2024-07-15,Newsletter,Arnaques,1,2024/12/25
+CL-0488,David,GOOSSENS,david.goossens@mail,+32499558005,1800,Vilvorde,Dutch,11-11-2022,Web form,,N,21/04/2024
+CL-0489,Pieter,François,Pieter.francois@webmail.example,0499/55.71.55,1200,WOLUWE-SAINT-LAMBERT,Français,2023/07/30,Evenement,Débuter,yes,2024-08-18
+CL-0490,Daan ,DUPONT,daan.dupont@post.example,,3500,Hasselt,EN,2024-10-29,Newsletter,debuter,yes,2025-03-14
+CL-0491,Koen,HERMANS,koen.hermans@webmail.example,0032 499 55 06 41,1000,Bxl,FR,2025-03-13,Phone,debuter,No,
+CL-0492,sophie,PEETERS,sophie.peeters@courrier.example,0032 499 55 99 05,2800,MECHELEN,nl,2025-03-16,newsletter,Bases,1,
+CL-0493,An,Marchal,an.marchal@webmail.example,0499553457,1000,Bruxelles,Fr,2022-07-02,site,debuter,,12-07-2024
+CL-0494,KEVIN,dupont,,+32499558220,1500,,French,2024-04-01,site,Bases,,2024-06-05
+CL-0495,Maxime,Jadot,Maxime.jadot@webmail.example,0499 55 30 04,1040,ETTERBEEK,francais,19/04/2022,Lettre d'info,Sécurité,0,
+CL-0496,BRAM,Charlier,bram.charlier@inbox.example,0032 499 55 60 28,1080,Molenbeek-Saint-Jean,fr,16/09/2022,event,Security,,
+CL-0497,BRAM,Peeters,bram.peeters@webmail.example,0499 55 91 38,1190,Forest ,NL,2024-04-04,Web form,Scams,oui,2024-10-26
+CL-0498,Aline,Wouters,aline.wouters@post.example,,1060,saint-gilles,FR,,Newsletter,Tax,,
+CL-0499,Koen,Goossens,koen.goossens@inbox.example,,1030,Schaerbeek,Français,2024-05-15,Salon,fiscalite,,
+CL-0500,Femke,El Amrani,FEMKE.ELAMRANI@COURRIER.EXAMPLE,,1060,Sint-Gillis,fr,2023/07/07,Phone,Getting started,yes,
+CL-0501,Emma,noël,emma.noel@courrier.example,0032 499 55 04 66,1000,Bruxelles,French,2024-02-18,NL sign-up,Getting started,Oui,18-11-2024
+CL-0502,aline,François,Aline.francois@courrier.example,0499/55.27.31,,Namen,Fr,06/12/2024,NL sign-up,Sécurité,oui,20/03/2025
+CL-0503,Mathieu,Lecomte ,mathieu.lecomte@courrier.example,+32499550133,1180,uccle,French,2022-08-24,Formulaire,Investir,,
+CL-0504,Tom,Laurent,tom.laurent@inbox.example,,B-5000,Namen,FR,10/01/2024,Téléphone,debuter,OK,
+CL-0505,demo,test,,,,,,,Website,,,
+CL-0506,LUCAS,GÉRARD,lucas.gerard@mail.example,0499550890,1040,Etterbeek,Dutch,2023-01-09,newsletter,Getting started,no,
+CL-0507,Test,test,a@a.example,,,,,,Website,,,
+CL-0508,Koen,Nguyen,koen.nguyen@mail.example,+32499559240,4000,LIÈGE,Français,14/03/2025,Web form,investing,yes,24/03/2025
+CL-0509,EMMA,Michiels,emma.michiels@webmail.example,0499550543,1030,Schaerbeek,en,2023-11-20,Webinar,Getting started,Non,20/10/2024
+CL-0510,Lucas,Massart,lucas.massart@mail.example,0032 499 55 94 57,1000,Bruxelles,Fr,2025/01/11,newsletter,Arnaques,,2025-03-19
+CL-0511,Amélie,Henry,,,1050,Ixelles,,28/03/2023,Webinaire,Investissement,Yes,07/02/2025
+CL-0512,EMMA,Massart,emma.massart@inbox.example,+32499558165,1050,Ixelles,NL,04/04/2024,Website,Getting started,yes,10/10/2024
+CL-0513,EVA,mertens,eva.mertens@webmail.example,0032 499 55 23 62,8500,Kortrijk ,Nederlands,27-11-2024,NL sign-up,Tax,Yes,2025-01-25
+CL-0514,Jef,petit,jef.petit@webmail.example,+32499552456,6700,Arlon,FR,08-02-2023,Website,investing,Yes,2024-12-17
+CL-0515,Thomas, Mertens  ,thomas.mertens@post.example,+32499559883,1400,Nivelles,Fr,31/10/2022,Newsletter,Investissement,,2024-06-22
+CL-0516,arthur,delvaux,arthur.delvaux@inbox.example,0499 55 75 41,1300,WAVRE,Français,01/04/2023,Evenement,debuter,N,08/06/2024
+CL-0517,Benoît,Yilmaz,benoit.yilmaz@courrier.example,0499 55 15 52,1060,SINT-GILLIS,fr,08/09/2024,Web form,debuter,OK,2024-09-12
+CL-0518, Amélie  ,HADDAD,amelie.haddad@mail.example,+32499555915,1200,Woluwe-Saint-Lambert,EN,22-08-2022,Website,Beginner guide,Y,
+CL-0519,Léa, Massart  , lea.massart@mail.example ,0499 55 52 65,1060,Saint-Gilles,fr,2024-10-21,Newsletter,securite,,06-01-2025
+CL-0520,Pieter,Noël,pieter.noel@post.example,0499/55.25.24,B-1080,Molenbeek-Saint-Jean,French,2023-08-20,Webinar,Beginner guide,OK,2024-10-05
+CL-0521,Tom,goossens,tom.goossens@mail.example,0499 55 62 66,B-9300,aalst,Fr,2024-01-01,webinar,Scams,Yes,2024-05-22
+CL-0522,Simon,Lambert,Simon.lambert@courrier.example,+32 (0)499 55 12 33,1080,Molenbeek-Saint-Jean,French,,newsletter,debuter,,
+CL-0523,Nicolas,MICHIELS,nicolas.michiels@inbox.example,0499 55 18 73,1070,Anderlecht,NL,2024/08/29,WEBINAR,fiscalite,,
+CL-0524,Daan,Mertens,daan.mertens@courrier.example,0499550,1190,Forest ,,2024-04-03,Webinaire,Security,,
+CL-0525,pierre,Aerts,pierre.aerts@inbox.example,0499/55.27.39,1060,Sint-Gillis,nl,,Evenement,Beginner guide,,2024-04-05
+CL-0526,Sarah,Vermeulen,sarah.vermeulen@inbox.example,0032 499 55 33 48,1190,FOREST,French,2024-04-09,Évènement,debuter,,2025-01-26
+CL-0527,QUENTIN,De Clercq,quentin.declercq@inbox.example,0499552821,1400,Nivelles,en,2024-12-27,Formulaire,debuter,N,2025-01-30
+CL-0528,Sanne,Massart,sanne.massart@mail.example,0032 499 55 92 83,1050,Ixelles,nl,2023-05-09,NL sign-up,debuter,OK,
+CL-0529,sophie,Simon,sophie.simon@webmail.example,,,saint-gilles,Français,2024/04/27,WEBINAR,Taxes,oui,08-05-2024
+CL-0530,Lotte,Van Damme,lotte.vandamme@inbox.example,+32499557448,,Aalst,Dutch,03/07/2023,Newsletter,Fiscalité,1,2024-04-11
+CL-0531,Karim,Lambert,karim.lambert@mail.example,0499 55 00 23,1500,Halle,NL,2022-04-12,Lettre d'info,Débuter,,
+CL-0532,Lucas,Hermans,lucas.hermans@inbox.example,0499555039,1050,Ixelles,FR,05-04-2022,Lettre d'info,Investir,Y,2025-01-28
+CL-0533,Camille,Maes,camille.maes@post.example,0499554002,6700,ARLON,fr,2023-11-23,Ligne téléphonique,Investir,Oui,2024/03/12
+CL-0534,THOMAS, Aerts  ,thomas.aerts@post.example,0499 55 50 32,8500,COURTRAI,Néerlandais,2023-09-01,Salon,Sécurité,yes,14/01/2024
+CL-0535,Romain,Massart,romain.massart@mail.example,,7000,Mons,French,22/06/2024,Web-conf,Débuter,No,2024-06-29
+CL-0536,Yassine,Van Damme,Yassine.vandamme@courrier.example,,1500,Halle,French,2022-09-28,Webinaire,Arnaques,Oui,2022-12-04
+CL-0537,Eva,Wouters,eva.wouters@courrier.example,0499 55 10 47,1190,forest,French,2023/05/19,Website,Bases,Oui,2024-07-24
+CL-0538, Nora  ,SEGERS,nora.segers@webmail.example,0499/55.60.06,1050,ELSENE,,2023-04-21,NL sign-up,Beginner guide,Oui,05/06/2023
+CL-0539,David,kaya,david.kaya@mail.example,0499553234,1060,St-Gilles,NL,27/02/2025,Lettre d'info,Security,1,
+CL-0540,Nora,Gérard,nora.gerard@post.example,+32499552225,6700,Arlon,French,2023/07/29,Lettre d'info,Getting started,Yes,2024-08-19
+CL-0541,Julie,Van Damme,julie.vandamme@post.example,+32 (0)499 55 48 69,1200,WOLUWE-SAINT-LAMBERT,Dutch,2024-02-05,Webinaire,Security,No,02/05/2024
+CL-0542,Camille,petit,camille.petit@courrier.example,0499 55 96 22,1030,Schaerbeek,FR,06/09/2023,Webinar,Scams,,
+CL-0543,Benoît,Collin,benoit.collin@inbox.example,0499 55 32 01,1190,Forest,francais,23-10-2022,Site web,Investing,,10/12/2022
+CL-0544,Daan,WOUTERS,daan.wouters@inbox.example,0499 55 73 98,4800,Verviers ,francais,2025-01-05,Webinaire,Tax,,
+CL-0545,emma,Dubois,emma.dubois@inbox.example,,5000,namur,FR,,Event,Bases,,
+CL-0546,ROMAIN,DUMONT,romain.dumont@courrier.example,+32499559660,1030,Schaerbeek,FR,12-10-2024,Website,Bases,,2025-03-30
+CL-0547,CHARLOTTE,Lambert,charlotte.lambert@webmail.example,0499553771,1180,Ukkel,French,04/05/2024,Lettre d'info,debuter,,2025-03-11
+CL-0548,Thomas,delvaux,thomas.delvaux@webmail.example,,1000,Bxl,en,04/09/2022,Event,Investing,OK,2022-09-27
+CL-0549,KEVIN,michiels,kevin.michiels@inbox.example,,6000, Charleroi  ,francais,2023-09-12,Webinaire,Arnaques,oui,
+CL-0550,Sanne,WILLEMS,sanne.willems@courrier.example,0032 499 55 19 04,B-1070,Anderlecht,en,2024-05-03,Web-conf,Scams,,
+CL-0551,Koen,Desmet,KOEN.DESMET@COURRIER.EXAMPLE,0499 55 19 12,1300,Wavre,Français,2024-02-15,Webinaire,Getting started,Yes,
+CL-0552,Marie,Goossens,Marie.goossens@webmail.example,,1348,louvain-la-neuve,FR,02/12/2024,Web form,Sécurité,,09-12-2024
+CL-0553,Emma,El Amrani,,0499552053,1200,Woluwe-Saint-Lambert,francais,17/06/2023,Webinaire,Scams,oui,
+CL-0554,Sanne,DE CLERCQ,sanne.declercq@courrier.example,+32499552726,1000,Bruxelles,NL,2024-05-25,Webinaire,investing,,2024-06-15
+CL-0555,Julien,Segers,julien.segers@post.example,0499554044,1190,FOREST,FR,2024-02-27,Webinar,securite,,2024-12-13
+CL-0556, Lotte  ,Simon,lotte.simon@inbox.example,,1400,nivelles,French,08/01/2024,WEBINAR,Investing,,2024-01-20
+CL-0557,Pauline,De Clercq,pauline.declercq@mail.example,0499556783,1500,Halle,NL,2023-05-21,Lettre d'info,Arnaques,OK,
+CL-0558,FATIMA,Kaya,fatima.kaya@webmail.example,,B-1300,wavre,francais,2022-06-30,WEBINAR,Sécurité,yes,27/09/2024
+CL-0559,Femke,Smets,,0032 499 55 70 94,1348,Louvain-la-Neuve,Fr,2022-03-20,Webinar,Débuter,,2024-01-11
+CL-0560,Amélie,Claes, amelie.claes@webmail.example ,0032 499 55 32 43,1500,Halle,Néerlandais,06-11-2023,Formulaire,Sécurité,OK,
+CL-0561,Ines,Pauwels,ines.pauwels@webmail.example,+32499559557,1070,ANDERLECHT,en,10/08/2022,Tel,Débuter,oui,07-04-2024
+CL-0562,Koen,JACOBS,koen.jacobs@post.example,0032 499 55 19 93,,SAINT-GILLES,Français,2024/07/13,Formulaire,Arnaques,Y,
+CL-0563, Mathieu  ,Lecomte ,mathieu.lecomte@mail.example,,1200, Woluwe-Saint-Lambert  ,francais,2024-02-07,Website,Investir,1,2025-02-15
+CL-0564,Nora,SIMON,nora.simon@inbox.example,0499559794,1070, Anderlecht  ,NL,2025-02-07,Évènement,Beginner guide,Yes,07-02-2025
+CL-0565,Nicolas,yilmaz,nicolas.yilmaz@inbox.example,0499-55-31-48,1180,Uccle,Nederlands,2024/07/08,newsletter,Scams,,2024-09-09
+CL-0566,clara,Charlier,clara.charlier@post.example,0499 55 42 46,1040,Etterbeek,francais,2022-10-17,Phone,Débuter,yes,2023-10-04
+CL-0567,Julien,Collin, julien.collin@webmail.example ,0499555125,1200,Woluwe,,2023-02-15,phone line,Débuter,OK,11/12/2024
+CL-0568, Sophie  ,COLLIN,sophie.collin@courrier.example,,B-1060,Saint-Gilles,Fr,2023-10-10,Web form,Débuter,,
+CL-0569,Sophie,COLLIN,sophie.collin@courrier.example,,1060,Sint-Gillis,French,10/10/2023,Site web,Beginner guide,Yes,
+CL-0570,Sophie,Noël,sophie.noel@mail.example,0499 55 14 39,6700,Arlon,francais,2023-07-09,phone line,Arnaques,0,
+CL-0571,Laura ,Bertrand,laura.bertrand@courrier.example,0499/55.76.94,1190,Forest,Français,2022-05-10,WEBINAR,Arnaques,,
+CL-0572,ROMAIN,Fontaine,romain.fontaine@inbox.example,+32499550765,7500,TOURNAI,French,15/06/2024,webinar,Scams,OK,2024-10-03
+CL-0573,aya,Yilmaz,aya.yilmaz@inbox.example,,B-1030,SCHAERBEEK,EN,2024-04-01,WEBINAR,debuter,,2025-02-10
+CL-0574,Aya,DUPONT, aya.dupont@post.example ,0499558478,B-8000,Brugge,en,2022-08-21,Ligne téléphonique,investing,,
+CL-0575,Aya,Desmet,Aya.desmet2@mail.example,0499 55 50 49,1190,Vorst,francais,2022-11-27,phone line,Tax,Oui,14/01/2024
+CL-0576,LIES,Pauwels,lies.pauwels@courrier.example,0032 499 55 16 25,1190,forest,French,20/06/2023,Evenement,,Yes,2023/10/07
+CL-0577,YASSINE,Dubois,yassine.dubois@webmail.example,+32499559681,B-1060,saint-gilles,English,20/01/2024,Webinaire,Investissement,OK,18/04/2024
+CL-0578,aya,Carlier,AYA.CARLIER@INBOX.EXAMPLE,0499551491,1050,Ixelles,FR,2023-03-21,Newsletter,fiscalite,Oui,2023-04-15
+CL-0579,Quentin,Thiry,Quentin.thiry@inbox.example,0499-55-39-28,1060,Saint-Gilles,NL,2025-02-26,WEBINAR,Fiscalité,1,17/03/2025
+CL-0580,Karim,GOOSSENS,karim.goossens@mail.example,0499555111,8000, Brugge  ,Néerlandais,02-03-2023,Web-conf,investing,N,28/02/2025
+CL-0581,Chloé,de smet,chloe.desmet@webmail.example,0499 55 84 39,4800,Verviers,Fr,12/03/2023,Webinaire,Bases,oui,
+CL-0582,LAURA,CHARLIER,laura.charlier@mail,0499-55-04-36,,Arlon,fr,28/09/2023,Site web,Débuter,1,
+CL-0583,Lotte,Michiels,lotte.michiels@courrier.example,+32 (0)499 55 77 71,1060,Sint-Gillis,French,2022-08-18,Formulaire,Beginner guide,no,04-06-2024
+CL-0584,Arthur,Goossens, arthur.goossens@post.example ,0499 55 60 25,9300,Aalst,Néerlandais,29-03-2024,Newsletter,Tax,no,2024-10-07
+CL-0585,benoît,Delvaux,benoit.delvaux@inbox.example,,1060,Saint-Gilles,Anglais,05/08/2023,Webinar,debuter,0,2025-02-17
+CL-0586,An,Simon,AN.SIMON@INBOX.EXAMPLE,,7500,TOURNAI,fr,2023-07-19,site,debuter,yes,
+CL-0587,clara,Michiels,clara.michiels@inbox.example,0499/55.03.95,1060,St-Gilles,French,,Lettre d'info,Security,,17-01-2025
+CL-0588,Céline,Leroy , celine.leroy@mail.example ,0499 55 65 74,1060,Saint-Gilles,FR,10/01/2025,WEBINAR,Investing,oui,21-03-2025
+CL-0589,Olivier ,Peeters,Olivier.peeters@courrier.example,0499550186,1180,Uccle,Français,15/11/2024,Tel,Bases,,27/01/2025
+CL-0590,Laura,Goossens,laura.goossens@webmail.example,0499559538,1180,Uccle,French,18/09/2024,webinar,Taxes,,2025/01/23
+CL-0591,Céline,Smets,celine.smets@webmail.example,0499 55 84 92,1060,Saint-Gilles,francais,05/03/2024,Web-conf,Beginner guide,oui,08/01/2025
+CL-0592,Amélie, Dumont  ,amelie.dumont@courrier.example,0032 499 55 80 54,1180,uccle,Français,2024-03-28,Newsletter,investing,Oui,27/12/2024
+CL-0593,LÉA,Gérard,lea.gerard@post.example,0499551094,9300,Alost,,25/06/2022,Event,Investir,OK,2023-08-19
+CL-0594,arthur,Smets,Arthur.smets@mail.example,,B-8000,Brugge,,02/02/2023,Newsletter,Sécurité,,2025-02-16
+CL-0595,Noor,mertens,noor.mertens@mail.example,0499 55 56 25,1080,Molenbeek,fr,2022-10-10,Salon,Investing,yes,
+CL-0596,Aline ,jadot,aline.jadot@inbox.example,0499/55.96.70,6700,Arlon,French,2023/05/21,Evenement,Débuter,0,
+CL-0597,Amélie,segers,Amelie.segers@courrier.example,0499 55 85 76,5000, Namur  ,FR,21/01/2025,Event,Investir,1,
+CL-0598,Emma,Michiels ,emma.michiels@inbox.example,0499558116,5000,namur,Fr,23/05/2024,Évènement,Scams,,07/03/2025
+CL-0599,céline,MASSART,celine.massart@mail.example,0499 55 93 72,7000,Mons,,2023-10-22,Website,,N,14/12/2023
+CL-0600,Arthur,LAURENT,arthur.laurent@post.example,0499 55 69 93,,louvain-la-neuve,,18-10-2023,site,investing,oui,
+CL-0601,bram,lambert,bram.lambert@mail.example,,1070,Anderlecht,French,2025-02-24,NL sign-up,Scams,1,17/03/2025
+CL-0602,Aya, Wouters  ,aya.wouters@inbox.example,,2000, Antwerp  ,Nederlands,2024-12-05,Web form,Sécurité,yes,25/12/2024
+CL-0603,Céline ,De Smet,celine.desmet@inbox.example,0499-55-57-94,2800,MECHELEN,NL,2023-10-02,NL sign-up,investing,yes,
+CL-0604,Emma,Charlier,EMMA.CHARLIER@INBOX.EXAMPLE,0499559950,1000,Brussels,FR,2023-03-28,Lettre d'info,Scams,,2024-07-07
+CL-0605, Inès  ,dubois,ines.dubois@webmail.example,,1070,Anderlecht,English,2024-11-26,site,Sécurité,1,14/12/2024
+CL-0606,pierre,Smets,pierre.smets@webmail.example,+32 (0)499 55 31 78,1050,Ixelles,francais,24-06-2023,Web-conf,Débuter,,2024-09-09
+CL-0607,Sanne,Janssens,sanne.janssens@post.example,+32499556837,1000,BXL,NL,,Téléphone,Investissement,oui,2024-12-08
+CL-0608,Clara ,Dupont,clara.dupont@webmail.example,+32499551767,B-1070,Anderlecht,Français,17-11-2024,Salon,Bases,no,
+CL-0609,Arthur,denis,arthur.denis@post.example,+32499558175,1500,halle,en,2023/02/03,Webinar,Scams,Oui,2024-01-27
+CL-0610, Antoine  ,FRANÇOIS,ANTOINE.FRANCOIS@WEBMAIL.EXAMPLE,+32 (0)499 55 24 66,,UCCLE,Dutch,2024-03-30,Salon,securite,,
+CL-0611,Simon,LEROY,,,1800,Vilvoorde,Néerlandais,2024-04-04,Téléphone,debuter,no,29/04/2024
+CL-0612, Lucas  ,dupont, lucas.dupont@webmail.example ,0032 499 55 30 86,1400,Nivelles,fr,17/12/2023,Formulaire,Fiscalité,N,12/03/2024
+CL-0613,Thomas,Segers,thomas.segers@mail.example,0499/55.64.19,1200,woluwe,Français,20/03/2024,Webinaire,Security,oui,
+CL-0614,chloé,noël,chloe.noel@webmail.example,0499550845,1080,MOLENBEEK-SAINT-JEAN,Néerlandais,28/08/2022,Lettre d'info,Beginner guide,Oui,
+CL-0615,SARAH,François ,,499557247,B-9300,Aalst,Néerlandais,2024/05/21,Webinar,debuter,1,2024-10-12
+CL-0616,Aya,HADDAD,AYA.HADDAD@INBOX.EXAMPLE,0499553047,6000,Charleroi,Fr,2022/05/03,Salon,Bases,oui,
+CL-0617,Jonas,Hubert,jonas.hubert@webmail.example,+32499558543,1800,Vilvoorde,NL,2023-06-03,Lettre d'info,Tax,Yes,2025-02-21
+CL-0618,Sarah,DUBOIS,sarah.dubois@post.example,,7000,Mons,,2023-12-24,Ligne téléphonique,Investir,Non,06/03/2024
+CL-0619,Noor ,DE CLERCQ,noor.declercq@mail.example,0499 55 68 66,1180,Ukkel,fr,2024-08-02,Web-conf,Débuter,Y,2024-08-20
+CL-0620,Benoît,charlier,benoit.charlier2@courrier.example,499553454,7500,Tournai,en,2024-11-21,Salon,Getting started,OK,02-01-2025
+CL-0621,Laura,LECOMTE, laura.lecomte@courrier.example ,0499 55 32 94,2000,Antwerp,Dutch,05-05-2024,Lettre d'info,Débuter,OK,
+CL-0622,Pierre,Kaya,pierre.kaya@inbox.example,0499557634,1080,Molenbeek-Saint-Jean,francais,2024/08/09,phone line,investing,1,
+CL-0623,Daan,KAYA,daan.kaya2@webmail.example,0499/55.99.07,9000,gent,NL,2025-02-06,webinar,Scams,Yes,2025-03-08
+CL-0624,Benoît,Vermeulen,benoit.vermeulen@webmail.example,0499 55 21 13,1030,SCHAERBEEK,fr,2024-11-08,webinar,securite,Non,29/01/2025
+CL-0625,Arthur,Janssens ,arthur.janssens@courrier.example,0499 55 50 29,1030,Schaerbeek,FR,17-06-2024,Webinar,Taxes,,31/03/2025
+CL-0626,Simon,Jacobs,simon.jacobs@inbox.example,0499/55.36.50,1000,bxl,francais,2023-04-28,NL sign-up,Scams,yes,07/08/2023
+CL-0627,amélie,Delvaux,amelie.delvaux@mail.example,+32499558355,1500,halle,Français,2024-02-16,Tel,investing,yes,2024-09-16
+CL-0628,QUENTIN,Petit,quentin.petit@inbox.example,+32 (0)499 55 54 62,1500,Halle,,2024-03-08,Ligne téléphonique,Beginner guide,OK,
+CL-0629,Jonas,Thiry,jonas.thiry@courrier.example,0499 55 22 30,5000,Namur,Fr,2022-12-21,newsletter,Beginner guide,Y,2024-08-28
+CL-0630,MATHIEU,Yilmaz,mathieu.yilmaz@webmail.example,0499-55-02-51,1030,SCHAERBEEK,francais,15/08/2023,Web-conf,Fiscalité,Oui,31/12/2024
+CL-0631,Lies,Michiels,lies.michiels@courrier.example,+32499552336,1300,Wavre,fr,,Website,Bases,Oui,
+CL-0632,Marie,Charlier,marie.charlier@courrier.example,0499/55.88.65,5000,NAMUR,Fr,2024-11-07,Website,Bases,Oui,
+CL-0633,lies,Nguyen,lies.nguyen@inbox.example,0499-55-36-79,4800,Verviers,francais,2022/05/19,NL sign-up,Security,1,
+CL-0634,Koen,Lemaire,koen.lemaire@inbox.example,,,Elsene,EN,,Site web,Sécurité,Y,
+CL-0635,Léa, Dupont  ,lea.dupont@courrier.example,0499 55 55 19,3000,Louvain,fr,2025-02-13,Tel,securite,Yes,2025/03/23
+CL-0636,CLARA,Mertens,CLARA.MERTENS@WEBMAIL.EXAMPLE,0499557193,1400,Nivelles,French,2023-11-01,Web-conf,,0,2024/01/04
+CL-0637,Léa,COLLIN,lea.collin@inbox.example,0499/55.02.63,8500, Kortrijk  ,Néerlandais,08/01/2024,Phone,debuter,,
+CL-0638,Sarah,nguyen,sarah.nguyen@courrier.example,+32 (0)499 55 43 56,1190,Vorst,Néerlandais,15-07-2022,Web-conf,securite,OK,08/11/2023
+CL-0639,test,,a@a.example,,,,,,site,,,
+CL-0640,Céline, Nguyen  ,celine.nguyen@post.example,0499557140,7500,DOORNIK,French,19/01/2022,Webinaire,investing,yes,2025-02-15
+CL-0641,Maxime,Petit,maxime.petit@inbox.example,0499559898,7000,Bergen,French,2024/10/15,phone line,Débuter,,2025-02-15
+CL-0642,Sanne,Fontaine,sanne.fontaine@post.example,+32499558911,1060,Saint-Gilles,Néerlandais,17/10/2023,NL sign-up,Bases,yes,
+CL-0643,Inès,Henry,Ines.henry@post.example,0032 499 55 41 48,1040,Etterbeek,French,,Event,investing,,11-07-2024
+CL-0644,Mathieu,Maes,mathieu.maes@post.example,0499 55 97 23,,Arlon,French,2022-05-16,Salon,securite,1,
+CL-0645,Karim,Laurent, karim.laurent@inbox.example ,0499555919,,Wavre,fr,2024-02-22,NL sign-up,Débuter,yes,
+CL-0646,Thomas ,Marchal,thomas.marchal@webmail.example,0499/55.54.23,6000,Charleroi,FR,2023-12-25,NL sign-up,debuter,,19/09/2024
+CL-0647,Koen,Delvaux,koen.delvaux@webmail.example,,1030,Schaarbeek,Anglais,29/07/2023,Webinar,Investir,Y,28/10/2024
+CL-0648,David,Smets,david.smets@courrier.example,+32499554954,1200,Woluwe-Saint-Lambert,francais,15/04/2023,phone line,Security,,
+CL-0649,Clara,HADDAD,clara.haddad@mail.example,+32499558792,6000,Charleroi,Français,20/05/2024,Webinaire,Bases,oui,2024-11-19
+CL-0650,Julie ,HUBERT,,0499 55 19 56,1050,,en,13/12/2024,Ligne téléphonique,fiscalite,,2025-01-05
+CL-0651,Laura,Mertens,laura.mertens@webmail.example,0499556885,1040, Etterbeek  ,fr,2023-03-18,Lettre d'info,fiscalite,,
+CL-0652,Inès,Evrard,ines.evrard@mail.example,0499 55 50 27,9300,aalst,NL,22/01/2031,Site web,Investing,,14/07/2024
+CL-0653,NORA,FONTAINE,nora.fontaine@webmail.example,0499 55 14 54,4800,verviers,Français,20-07-2022,Site web,Fiscalité,,2023-03-03
+CL-0654,Kevin,Thiry,kevin.thiry@post.example,0499 55 75 30,1080,Molenbeek-Saint-Jean,French,20/12/2024,phone line,Bases,,11/03/2025
+CL-0655,THOMAS,DESMET,Thomas.desmet@mail.example,,1800,vilvoorde,nl,2022-02-06,Webinaire,Getting started,Oui,2025-02-02
+CL-0656,Kevin,Lambert,kevin.lambert@inbox.example,+32 (0)499 55 18 60,,Wavre,EN,14/01/2024,WEBINAR,Investir,Yes,2024-06-11
+CL-0657,Pieter,Delvaux,Pieter.delvaux@courrier.example,0499553740,1080,Molenbeek-Saint-Jean ,NL,2022-09-05,webinar,Investissement,Oui,
+CL-0658,Marie,nguyen,"marie.nguyen@mail,example",0499 55 72 07,1050,Ixelles,FR,2024-09-17,Evenement,debuter,,2025-03-17
+CL-0659,Fatima,Simon,fatima.simon@inbox.example,+32499552636,1400,Nivelles,FR,04/08/2023,Lettre d'info,Tax,,
+CL-0660,JONAS,Lambert,jonas.lambert@webmail.example,+32499552197,1190,Forest,Fr,,Webinar,,Y,
+CL-0661,Pieter,CHARLIER,pieter.charlier@webmail.example,0499 55 24 39,B-6000,charleroi,Français,2023-12-06,Event,Taxes,Y,2024/05/11
+CL-0662,ines,Pauwels,ines.pauwels@inbox.example,+32499559651,1060,Saint-Gilles,fr,2025-01-31,Téléphone,Arnaques,oui,22/02/2025
+CL-0663,Charlotte,RENARD,charlotte.renard@inbox.example,+32499559925,6700,ARLON,FR,11/05/2024,Webinar,Beginner guide,Oui,23/05/2024
+CL-0664,Inès,De Smet,ines.desmet@mail.example,0499 55 69 62,1050,Ixelles,English,2023-09-19,Formulaire,Getting started,OK,
+CL-0665,MATHIEU,Lecomte ,mathieu.lecomte2@inbox.example,0499 55 19 41,1190,FOREST,Anglais,2022-09-22,event,Débuter,,2024-05-03
+CL-0666,Daan, El Amrani  ,daan.elamrani@inbox.example,,1080,MOLENBEEK-SAINT-JEAN,Fr,2023-06-15,Salon,fiscalite,oui,2023-09-20
+CL-0667,Sanne,Haddad,sanne.haddad@courrier.example,499554547,1060,Saint-Gilles,Français,2022-08-08,Event,Beginner guide,,
+CL-0668,emma,Gérard,emma.gerard@inbox.example,+32499551905,,uccle,NL,2024-10-01,Salon,securite,Y,2025/02/01
+CL-0669,laura,Dubois,laura.dubois@mail.example,0499 55 05 46,1040,Etterbeek,en,12/09/2022,newsletter,Tax,,2024-02-03
+CL-0670,Sarah,Yilmaz,sarah.yilmaz@courrier.example,0499558427,,Schaerbeek,Fr,16-12-2023,Web form,Security,yes,
+CL-0671, Lies  ,Lemaire,lies.lemaire@webmail.example,,1060,St-Gilles ,Fr,10-07-2023,Webinaire,investing,,
+CL-0672,Femke,lemaire,femke.lemaire@post.example,,9000,Ghent,nl,2025-02-20,site,Getting started,,
+CL-0673,Thomas,Dumont,Thomas.dumont@courrier.example,0499 55 26 21,1070,Anderlecht,FR,,Web-conf,Getting started,1,2024-08-10
+CL-0674,Julie,Aerts,julie.aerts2@webmail.example,0499 55 61 07,1190,Forest,Nederlands,15-11-2024,Évènement,Getting started,Y,23/11/2024
+CL-0675,SANNE,Benali,Sanne.benali@webmail.example,0499555,1000,Bruxelles ,French,2023-04-11,Ligne téléphonique,investing,OK,22/08/2023
+CL-0676,Ines,Renard,ines.renard@post.example,+32499553804,6700,ARLON,FR,2022-12-20,Téléphone,fiscalite,1,2024-03-04
+CL-0677,Benoît,peeters,benoit.peeters@courrier.example,0499/55.90.58,1030,Schaarbeek,Anglais,24/07/2024,NL sign-up,Investissement,,10/03/2025
+CL-0678,EMMA,Charlier,emma.charlier@post.example,+32499558058,1180,,Français,07/03/2023,WEBINAR,,Oui,2024-12-12
+CL-0679,JULIEN,JADOT,julien.jadot@mail.example,0499-55-32-07,7500,Tournai,Fr,2025-03-07,phone line,Bases,,
+CL-0680,Marie,haddad,marie.haddadinbox.example,0499/55.86.71,8000,Brugge,NL,11-06-2023,site,Beginner guide,,2025-02-04
+CL-0681,Léa,adam,lea.adam@inbox.example,0499 55 43 85,2800,MECHELEN,Nederlands,13/10/2023,WEBINAR,,Non,11/12/2024
+CL-0682,Lucas,Kaya,lucas.kaya@inbox.example,0499554431,6700,Arlon,French,23-04-2023,Website,Bases,Yes,2024-12-18
+CL-0683,Thomas,Desmet ,Thomas.desmet@mail.example,0499/55.52.75,1800,vilvoorde,Dutch,06-02-2022,Webinar,Beginner guide,OK,2025-02-02
+CL-0684,MARIE,Laurent,marie.laurent@inbox.example,0499550893,3000,Leuven,nl,01/05/2024,Site web,Tax,,2024-06-14
+CL-0685,Sarah,Janssens,sarah.janssens@inbox.example,0499 55 12 37,B-1400,Nivelles,francais,2023-07-29,NL sign-up,securite,,
+CL-0686,Jonas,Dubois,jonas.dubois@post.example,+32499557822,1190,Forest,francais,,Website,debuter,Oui,2023/07/19
+CL-0687, Quentin  ,lambert,quentin.lambert@post.example,0499 55 33 71,2000,Antwerp,Nederlands,2022-07-25,newsletter,Investissement,,
+CL-0688,Emma,Segers,"emma.segers@inbox,example",,1060,Sint-Gillis,Français,11/01/2024,newsletter,investing,no,2024-06-11
+CL-0689,Benoît,Haddad,Benoit.haddad@post.example,0499555,1080,Molenbeek-Saint-Jean,Français,2025-02-19,Webinaire,debuter,yes,2025-03-27
+CL-0690,Léa ,WOUTERS,lea.wouters@webmail.example,0499/55.42.51,8500,Kortrijk,Nederlands,15/06/2024,Site web,securite,Non,
+CL-0691,LOTTE,Maes,lotte.maes@webmail.example,0499554334,1070,Anderlecht,fr,2024-10-11,Évènement,investing,Yes,
+CL-0692,Emma,Bogaert,emma.bogaert@inbox.example,,4800,Verviers,Fr,2023-02-16,Salon,Investir,0,22/12/2023
+CL-0693,pauline,peeters,pauline.peeters@courrier.example,+32499553518,1190,forest,Français,16/07/2023,Salon,Beginner guide,oui,11/01/2024
+CL-0694,Jonas,evrard,jonas.evrard@webmail.example,0499/55.64.07,4800,VERVIERS,FR,2022-12-30,site,Scams,OK,14/10/2023
+CL-0695,céline,Dupont,CELINE.DUPONT@WEBMAIL.EXAMPLE,,1050,IXELLES,FR,2023-04-01,Webinar,Sécurité,,13-08-2023
+CL-0696,Marie,Gérard,Marie.gerard@mail.example,0032 499 55 27 96,1200,Woluwe-Saint-Lambert,Français,19/03/2022,Website,Taxes,,05/06/2023
+CL-0697,MEHDI,Massart ,mehdi.massart2@webmail.example,0499 55 94 08,1348,Louvain-la-Neuve,fr,2022-03-15,Site web,debuter,,
+CL-0698, Charlotte  ,Vermeulen,charlotte.vermeulen@post.example,0032 499 55 34 60,7500,Doornik,French,2024-08-17,Téléphone,Beginner guide,1,
+CL-0699,CHARLOTTE,Evrard,charlotte.evrard@courrier.example,0499-55-26-22,B-1030,Schaerbeek,nl,2022-05-29,Event,Investir,0,31/07/2023
+CL-0700,Antoine,MICHIELS,antoine.michiels@courrier.example,+32499557566,8500,Kortrijk,Anglais,2022-04-18,Webinar,,yes,19/09/2022
+CL-0701,maxime,Adam, maxime.adam@mail.example ,0499 55 05 30,1030,Schaerbeek ,francais,24/01/2024,Website,Tax,oui,2024-08-05
+CL-0702,Antoine,Lemaire,ANTOINE.LEMAIRE@INBOX.EXAMPLE,0499 55 28 24,B-1080,molenbeek-saint-jean,FR,,Évènement,Taxes,Yes,
+CL-0703,QUENTIN,Adam,quentin.adam@courrier.example,0499 55 54 56,7500,Tournai,francais,11-05-2022,Website,securite,Y,20/04/2023
+CL-0704,Camille,Carlier,camille.carlier@courrier.example,0499/55.51.19,1400,NIVELLES,,01/05/2023,Formulaire,Bases,Yes,2024-07-02
+CL-0705,Maxime,Wouters,maxime.wouters@mail.example,499558420,7000,Mons,French,2024/02/05,Phone,Beginner guide,,27/11/2024
+CL-0706,CHLOÉ,Renard,CHLOE.RENARD@POST.EXAMPLE,0499550450,3500,,Néerlandais,2022-05-08,Webinar,Investir,OK,06/08/2024
+CL-0707,charlotte,Wouters,charlotte.wouters@post.example,0499/55.10.40,1070,Anderlecht,Fr,06/09/2024,Phone,Beginner guide,Oui,31/12/2024
+CL-0708,pauline,Vermeulen,PAULINE.VERMEULEN@MAIL.EXAMPLE,499559933,1190,Forest,FR,2022-03-17,webinar,Security,OK,2024-04-07
+CL-0709,Camille,Jacobs,camille.jacobs@@courrier.example,+32 (0)499 55 33 46,1080,molenbeek-saint-jean,FR,2024-05-11,Evenement,Investissement,Yes,
+CL-0710,Romain,Delvaux, romain.delvaux@courrier.example ,0499554300,1190,,French,2023-12-22,Formulaire,investing,,2024-12-12
+CL-0711,An,Wouters,an.wouters@post.example,0499 55 17 17,9300,Aalst,Néerlandais,2024-11-20,newsletter,Bases,oui,2024-12-10
+CL-0712,Noor,Fontaine,noor.fontaine@mail.example,+32499555421,,Kortrijk,Néerlandais,2025-02-25,NL sign-up,Fiscalité,non,2025-03-04
+CL-0713,NORA,Lambert,nora.lambert@inbox.example,0499552232,1070,Anderlecht,Fr,2023-03-15,Webinaire,Sécurité,Non,
+CL-0714,Pieter,Claes,pieter.claes@post.example,+32499553247,2000,Antwerpen,NL,02/12/2022,WEBINAR,Security,,
+CL-0715,laura,Evrard,laura.evrard@webmail.example,+32 (0)499 55 46 51,7500,Tournai,fr,19/01/2023,Lettre d'info,Arnaques,Yes,2024-09-20
+CL-0716,Fatima,Henry,fatima.henry@post.example,0499556910,1180,Uccle,nl,2022-02-10,Lettre d'info,Bases,,
+CL-0717,elise,henry,elise.henry@courrier.example,0499-55-96-49,1040,ETTERBEEK,Fr,13-03-2031,Web form,investing,Yes,
+CL-0718, Bram  ,Lejeune,Bram.lejeune@mail.example,0032 499 55 57 28,6000,,FR,2023-11-04,Webinaire,Security,OK,15/11/2023
+CL-0719,Aya,Willems ,aya.willems@webmail.example,,6000,Charleroi,francais,15-02-2023,Formulaire,fiscalite,Y,
+CL-0720,nora,bogaert,Nora.bogaert@post.example,+32499552366,1180,Uccle,Fr,2024/12/07,Lettre d'info,Getting started,,2024-12-14
+CL-0721,Benoît,Smets,benoit.smets@webmail.example,,7500,Tournai,FR,18-12-2023,Formulaire,Tax,Oui,
+CL-0722,Mathieu,BENALI,mathieu.benali@courrier.example,0499551600,1000, Bruxelles  ,Néerlandais,2023/07/19,Webinar,Scams,,27-03-2024
+CL-0723,ANTOINE,Evrard, antoine.evrard@post.example ,0499/55.83.78,8000,Brugge,Nederlands,2022-01-27,Site web,Scams,,
+CL-0724, Chloé  ,Segers ,chloe.segers@post.example,0499556622,3000,Leuven,Néerlandais,2024-07-18,NL sign-up,Taxes,Y,
+CL-0725,NOOR,Charlier,noor.charlier@mail.example,,4000,liège,FR,2024/07/08,WEBINAR,Security,1,
+CL-0726,Amélie,Collin,amelie.collin@mail.example,0499 55 85 52,1348,Louvain-la-Neuve,Fr,2024-09-04,Lettre d'info,Investissement,0,
+CL-0727,Daan,Lambert,daan.lambert@mail.example,499550721,8500,Kortrijk,NL,05/03/2022,Website,Investir,oui,01/11/2024
+CL-0728,WOUT,François,wout.francois@inbox.example,,,Antwerpen,Néerlandais,29/08/2024,Webinar,Investir,yes,2025-02-18
+CL-0729,nathan,Michiels,NATHAN.MICHIELS@INBOX.EXAMPLE,0499/55.89.52,4800,Verviers,English,2024-07-17,Webinar,debuter,N,2024-12-23
+CL-0730,Fatima,De Clercq,fatima.declercq@courrier.example,0499 55 28 20,1300,Wavre,Anglais,26/02/2022,webinar,Scams,OK,22-10-2024
+CL-0731,arthur,Henry ,arthur.henry@webmail.example,0499-55-40-77,1190,Forest,Français,27/05/2022,Tel,Fiscalité,No,2023-03-20
+CL-0732,DAVID,Fontaine,david.fontaine@post.example,0499555751,1180,Uccle,French,2024-07-21,newsletter,Sécurité,,25/07/2024
+CL-0733,LAURA,leroy,laura.leroy@mail.example,0499 55 81 31,1300,Wavre,francais,19-11-2024,Phone,Sécurité,oui,
+CL-0734, Aya  ,Benali,aya.benali@courrier.example,0499-55-10-92,1348,LOUVAIN-LA-NEUVE,French,,Formulaire,Investir,,
+CL-0735,Nathan, Smets  ,Nathan.smets@webmail.example,+32 (0)499 55 49 91,2800,,Nederlands,22/01/2024,site,Investir,1,27/03/2024
+CL-0736,aline,Wouters,aline.wouters@post.example,+32 (0)499 55 64 09,1060,Saint-Gilles,French,11-07-2023,Lettre d'info,Fiscalité,,2024-09-23
+CL-0737,Romain,Henry,romain.henry@mail.example,0032 499 55 55 11,,Forest,FR,2024-09-21,Webinar,fiscalite,Oui,24/03/2025
+CL-0738,Thomas,Lemaire,Thomas.lemaire@inbox.example,+32 (0)499 55 93 58,1300,WAVRE,French,2024-05-31,Website,Sécurité,,2024-06-28
+CL-0739,Laura,Haddad,laura.haddad@inbox.example,,1050,ELSENE,,02-11-2023,Event,Arnaques,,
+CL-0740,Arthur,evrard, arthur.evrard@mail.example ,0499 55 73 18,7500,Tournai,Fr,2023-06-15,Newsletter,Débuter,1,
+CL-0741,Elise,Bertrand,"elise.bertrand@inbox,example",0032 499 55 30 27,1080,Molenbeek-Saint-Jean,French,2022-10-29,phone line,Getting started,Oui,2023/06/11
+CL-0742,Camille,SMETS,camille.smets@mail.example,0499 55 19 49,7000,MONS,francais,2024/02/09,NL sign-up,Investing,,19/06/2024
+CL-0743,Inès, De Smet  ,ines.desmet@mail.example,0499556962,1050,ELSENE,,19/09/2023,site,Débuter,Y,
+CL-0744,Emma,Hubert,emma.hubert@webmail.example,,1000,bruxelles,Fr,2023-12-03,webinar,debuter,yes,2024/12/31
+CL-0745,Amélie,NOËL,amelie.noel@courrier.example,+32499554414,5000,namur,fr,16/08/2023,phone line,Bases,,
+CL-0746,Camille,Martin,camille.martin@webmail.example,0032 499 55 24 46,9000,,NL,2023-08-13,Event,investing,non,
+CL-0747,Femke,Nguyen,femke.nguyen@post.example,0032 499 55 74 82,1300,Wavre,francais,17/02/2024,webinar,Investir,Y,
+CL-0748,test,demo,a@a.example,,,,,,Website,,,
+CL-0749,Benoît,PETIT,benoit.petit@webmail.example,0499-55-84-61,1348,Louvain-la-Neuve,FR,,Web form,Getting started,,
+CL-0750,Charlotte,JADOT,charlotte.jadot@post.example,0499 55 97 46,1070,Anderlecht,Français,2023-08-16,site,debuter,,2024-05-26
+CL-0751,EVA,NOËL,eva.noel@inbox.example,0499-55-05-26,3000,Leuven,NL,02/10/2022,webinar,,Oui,
+CL-0752,Marie,Benali,marie.benali@inbox.example,0499 55 83 83,9300,AALST,Néerlandais,2023-04-25,Lettre d'info,Bases,oui,2024-12-31
+CL-0753,LUCAS,Peeters,lucas.peeters2@mail.example,0032 499 55 51 42,1180,Uccle,Français,2023-01-12,Lettre d'info,Bases,,
+CL-0754,Aya,Aerts,aya.aerts@courrier.example,0499552823,1348,louvain-la-neuve,Français,2031-04-15,newsletter,securite,Y,16-10-2024
+CL-0755,Nora,Dubois,nora.dubois@post.example,+32499556036,B-1190,forest,FR,2023/03/12,WEBINAR,Security,,
+CL-0756,emma,HADDAD,EMMA.HADDAD@POST.EXAMPLE,,2000,Antwerpen,NL,11/03/2025,Webinar,Tax,Y,
+CL-0757,LÉA,peeters,lea.peeters@courrier.example,+32499559948,7000,Bergen,FR,2023-07-19,WEBINAR,Getting started,,
+CL-0758,Emma,denis,emma.denis@mail.example,0499-55-98-85,,Halle,NL,2022-02-28,Webinar,Taxes,1,05/10/2023
+CL-0759,Manon,NOËL,manon.noel@inbox.example,0032 499 55 17 84,1200,Woluwe-Saint-Lambert,nl,22/11/2023,NL sign-up,securite,,11-03-2024
+CL-0760,Camille,Lemaire,camille.lemaire@post.example,+32499552951,1200,Woluwe-Saint-Lambert,FR,2024-08-18,NL sign-up,Scams,yes,2024-09-23
+CL-0761,Pieter,Marchal,pieter.marchal@courrier.example,,1000,Brussels,Anglais,07-01-2025,newsletter,Débuter,Yes,09-02-2025
+CL-0762,Karim,Michiels,,0499559621,6700,ARLON,French,14-02-2022,Téléphone,Tax,,
+CL-0763,Emma,Denis,emma.denis@mail.example,0499 55 98 85,1500,HALLE,Nederlands,2022-02-28,WEBINAR,Fiscalité,1,2023-10-05
+CL-0764,laura,GOOSSENS,,0032 499 55 72 97,1348,Louvain-la-Neuve,Fr,2023-12-20,newsletter,Bases,Oui,2025-03-10
+CL-0765,emma,DUMONT,emma.dumont@courrier.example,0499 55 38 81,1800,Vilvorde,Néerlandais,15-10-2023,phone line,Taxes,,21/08/2024
+CL-0766,Simon,nguyen,simon.nguyen@inbox.example,+32499550986,2000,antwerpen,Néerlandais,2024/03/17,Site web,Security,,2024-12-16
+CL-0767,Mathieu,Michiels, mathieu.michiels@courrier.example ,499555310,1180,UCCLE,Fr,2024-03-01,site,Fiscalité,Oui,2024-03-16
+CL-0768,Thomas,Delvaux,thomas.delvaux2@mail.example,0499555034,1800, Vilvoorde  ,Néerlandais,09/01/2024,Website,securite,1,13/02/2025
+CL-0769,Antoine,Janssens,antoine.janssens@post.example,,,Etterbeek,English,2025-02-22,Web form,Beginner guide,1,
+CL-0770,LAURA,haddad,laura.haddad@inbox.example,0499-55-06-72,1050,,FR,2023-11-02,Event,securite,oui,
+CL-0771,Chloé,Fontaine,,0499558229,1300, Wavre  ,French,15/11/2023,Web form,Investir,,18/02/2024
+CL-0772,Benoît,Evrard,benoit.evrard@mail.example,,1300,WAVRE,fr,28/12/2022,site,Getting started,Yes,
+CL-0773,Tom,Henry,,0499-55-18-95,2000,,nl,2022-07-26,Webinaire,,Y,2022/09/24
+CL-0774,Pierre,van damme,Pierre.vandamme@inbox.example,,5000,NAMUR,fr,2025-01-17,phone line,investing,Y,2025-02-14
+CL-0775,Karim,DENIS,karim.denis@webmail.example,+32499551332,B-1300,Wavre,Fr,2023-05-09,Webinar,fiscalite,oui,2024-02-13
+CL-0776,Julie,ADAM,JULIE.ADAM@INBOX.EXAMPLE,0499/55.44.37,7000,Mons,fr,26/08/2023,Lettre d'info,Security,Yes,2025-01-02
+CL-0777,julien,NOËL,julien.noel@webmail.example,0499557347,8500,KORTRIJK,Néerlandais,2024-12-21,site,fiscalite,,2025-02-25
+CL-0778,Koen,gilson,koen.gilson@mail.example,0499552832,1060,ST-GILLES,English,,Web form,Sécurité,yes,
+CL-0779,Wout, Mertens  ,wout.mertens@courrier.example,0499 55 77 28,1070,anderlecht,NL,31/08/2022,Webinar,debuter,oui,
+CL-0780,JULIEN,denis, julien.denis@post.example ,+32499554008,1080,,Fr,19/06/2024,Site web,Scams,,2024-06-24
+CL-0781,Nathan ,fontaine,nathan.fontaine@webmail.example,0499557384,1030,SCHAERBEEK,English,2023-09-28,Webinar,securite,N,2023/11/11
+CL-0782,Eva,El Amrani, eva.elamrani@webmail.example ,,1190,Forest,EN,02-01-2025,phone line,Scams,yes,2025/02/15
+CL-0783,Marie,Benali,marie.benali@inbox.example,0499 55 83 83,B-9300, Alost  ,NL,2023-04-25,NL sign-up,Getting started,Oui,2024/12/31
+CL-0784,JULIE, Kaya  ,julie.kaya@mail.example,0499 55 55 94,4000,Liege,Français,2023-11-11,Site web,debuter,Oui,2024-06-04
+CL-0785,Sarah,Dubois,sarah.dubois@webmail.example,0499556,1080,Molenbeek-Saint-Jean,French,08/03/2024,Webinaire,,oui,
+CL-0786,,,,,,,,,Salon,,,
+CL-0787,Lies,Carlier ,lies.carlier@mail.example,0499 55 00 85,2000,antwerpen,NL,08/05/2024,Webinar,debuter,No,15/08/2024
+CL-0788,Laura,PAUWELS,laura.pauwels@courrier.example,,8000,Bruges,Néerlandais,27/02/2023,WEBINAR,Taxes,1,29/10/2024
+CL-0789,CHLOÉ,Petit , chloe.petit@courrier.example ,,1300,WAVRE,French,19/04/2024,Tel,Fiscalité,yes,2025-02-24
+CL-0790,sanne,Lejeune,sanne.lejeune@mail.example,+32499551776,1190,FOREST,francais,29-02-2024,Tel,securite,Yes,
+CL-0791,Femke,mertens,femke.mertens@webmail.example,+32499558084,9000,Gand,Néerlandais,05/09/2024,webinar,Bases,oui,
+CL-0792,Benoît ,CHARLIER,benoit.charlier@webmail.example,0499 55 78 05,4000,Liège,francais,2023-10-17,Newsletter,debuter,Oui,
+CL-0793,Jef,Thiry,Jef.thiry@post.example,0499/55.26.55,1180,Uccle,FR,2024/08/04,Évènement,Bases,,11/02/2025
+CL-0794,Chloé,Jacobs, chloe.jacobs@mail.example ,0499557972,B-1800,VILVOORDE,NL,2023-06-17,Salon,Bases,Y,13-10-2023
+CL-0795,tom,Marchal,,0499/55.62.70,1050,Ixelles,EN,2024/08/03,Evenement,,No,
+CL-0796,Koen,Maes,koen.maes@mail.example,,1000,Bruxelles,Anglais,17/03/2023,Web form,investing,,2024-12-31
+CL-0797,BRAM,Martin,bram.martin@inbox.example,0499 55 48 70,1030,schaerbeek,Néerlandais,28-11-2022,Newsletter,Fiscalité,,28/07/2023
+CL-0798,mathieu,MAES,mathieu.maes@post.example,,6700,Arlon,Fr,2022-05-16,Event,,Y,
+CL-0799,PIETER,Massart,pieter.massart@inbox.example,+32499555479,1300,wavre,Fr,,WEBINAR,Beginner guide,yes,
+CL-0800,Yassine,Lecomte,yassine.lecomte@mail.example,+32 (0)499 55 45 99,1348,Louvain-la-Neuve,Fr,2023-12-25,Site web,Investissement,yes,
+CL-0801,karim,wouters,karim.wouters@post.example,0499552114,2800,Mechelen,Dutch,25/10/2024,Site web,Getting started,yes,2025-02-09
+CL-0802,Jef,leroy,jef.leroy@webmail.example,0499552003,1348,Louvain-la-Neuve,fr,09-08-2022,Web form,Investir,non,
+CL-0803,Eva,Jacobs,EVA.JACOBS@WEBMAIL.EXAMPLE,0499 55 57 83,3000,Leuven,Français,2022-09-12,site,investing,OK,
+CL-0804,Julie, Lecomte  ,julie.lecomte@courrier.example,0499 55 31 42,6000,Charleroi,FR,2022-07-17,Évènement,Beginner guide,,
+CL-0805,Nicolas,Yilmaz,nicolas.yilmaz@inbox.example,0499 55 31 48,1180,Uccle,nl,08/07/2024,NL sign-up,Scams,,
+CL-0806,Femke,Dumont,femke.dumont@post.example,0499554754,2000,Antwerpen,Néerlandais,18/12/2023,newsletter,Investir,,2024-08-05
+CL-0807,Olivier,ADAM,Olivier.adam@mail.example,0499 55 19 44,1080,Molenbeek-Saint-Jean,Français,28-03-2023,Formulaire,Sécurité,yes,28/03/2025
+CL-0808,Léa,Lemaire,lea.lemaire2@webmail.example,,1800,VILVORDE,Dutch,19-03-2024,Salon,Débuter,,2025/02/22
+CL-0809,Manon,denis,,,,FOREST,Français,2024-09-09,Webinaire,Investing,N,01/03/2025
+CL-0810,Nathan,Leroy,nathan.leroy@post.example,+32499554903,1070,ANDERLECHT,fr,2024-08-22,site,Beginner guide,,27/09/2024
+CL-0811,Manon,DELVAUX,manon.delvaux@post.example,0499 55 46 54,8500,Courtrai,nl,21/03/2024,newsletter,securite,,2024/12/11
+CL-0812,Nathan,De Smet,nathan.desmet@post.example,0499-55-27-51,8000,Brugge,Nederlands,20-12-2024,Phone,Investing,,2025-02-22
+CL-0813,léa,Lemaire,LEA.LEMAIRE@POST.EXAMPLE,,6000,Charleroi,,2024/07/27,WEBINAR,Tax,No,
+CL-0814,Olivier,Renard,olivier.renard@webmail.example,+32 (0)499 55 61 46,1070,Anderlecht,fr,2025-02-27,WEBINAR,securite,Y,
+CL-0815,SIMON, Martin  ,simon.martin@inbox.example,0499559561,1050,Elsene,fr,2024-05-05,Lettre d'info,Investing,non,2024-07-12
+CL-0816,Clara,Peeters,clara.peeters@post.example,0499557190,1050,Ixelles,French,30-03-2023,Ligne téléphonique,Getting started,,
+CL-0817,Aya,Lambert,aya.lambert@inbox.example,,1080,MOLENBEEK-SAINT-JEAN,Français,2023-11-15,NL sign-up,debuter,yes,13-12-2023
+CL-0818,Eva,Bertrand,eva.bertrand@mail.example,0499556466,1030,Schaerbeek,FR,25/11/2023,Évènement,Sécurité,,
+CL-0819,pieter,DENIS,pieter.denis@courrier.example,0499 55 49 69,1060,Sint-Gillis,French,2022-07-23,Téléphone,Getting started,,31-01-2025
+CL-0820,Julie,HUBERT,,0499551956,1050,ixelles,English,13-12-2024,Ligne téléphonique,Fiscalité,Oui,05-01-2025
+CL-0821,Simon,Lambert,simon.lambert@courrier.example,499551233,1080,Molenbeek-Saint-Jean,FR,05/05/2024,NL sign-up,Beginner guide,,
+CL-0822,jef,Smets , jef.smets@post.example ,,1080,,English,2024-03-24,Website,Investissement,,19/06/2024
+CL-0823,Laura,Pauwels,LAURA.PAUWELS@INBOX.EXAMPLE,+32 (0)499 55 06 18,B-9000,Gent,fr,09/01/2024,WEBINAR,Investir,Oui,
+CL-0824,HUGO,Yilmaz,hugo.yilmaz@courrier.example,0499 55 79 42,1300,wavre,Fr,19/10/2023,Web-conf,securite,,2024-11-07
+CL-0825,Pieter,Aerts,pieter.aerts@courrier.example,0499/55.24.14,6700,Arlon,Français,2023/06/13,Formulaire,Arnaques,Non,31/12/2023
+CL-0826,Aya ,Pauwels,Aya.pauwels@post.example,0499 55 88 12,7500,Tournai,Français,21-06-2022,Webinaire,securite,yes,
+CL-0827,Yassine,Evrard,yassine.evrard@post.example,0499555324,1030,schaerbeek,Français,2024-12-29,Web form,Investissement,no,
+CL-0828,Pieter, Fontaine  ,pieter.fontaine@post.example,+32499550200,1050,Ixelles,Français,22-01-2025,newsletter,Getting started,Y,
+CL-0829,Camille ,Pauwels,camille.pauwels@post.example,0499558707,1000,Brussels,Dutch,2024-06-12,Évènement,debuter,,2025-01-10
+CL-0830,Charlotte,Evrard,,0499 55 82 88,1040,ETTERBEEK,fr,2023-12-21,Evenement,Débuter,Yes,2023-12-24
+CL-0831,Léa,LECOMTE,lea.lecomte@inbox.example,+32499552100,1030,Schaerbeek,fr,16/03/2025,Web-conf,debuter,Yes,
+CL-0832,marie,Yilmaz,marie.yilmaz@mail.example,0499554607,2000,antwerpen,English,08/03/2025,NL sign-up,debuter,oui,
+CL-0833,Noor,Gérard ,noor.gerard@inbox.example,+32499551386,8000,Brugge,Nederlands,2024-05-03,Event,Getting started,,
+CL-0834,Mehdi,Haddad,mehdi.haddad@inbox.example,0499552141,6700,Arlon,French,2022-02-18,Web form,securite,,2022-05-10
+CL-0835,Manon,DENIS, manon.denis@inbox.example ,0499/55.61.52,7500, Tournai  ,en,14/10/2024,NL sign-up,Scams,OK,
+CL-0836,Eva,Dumont,eva.dumont@inbox.example,+32 (0)499 55 24 32,1060,ST-GILLES,francais,20-02-2024,Webinaire,Sécurité,yes,07/06/2024
+CL-0837,Ines,Benali ,ines.benali2@post.example,0499558598,B-6700, Arlon  ,fr,03/12/2023,Web-conf,Getting started,yes,2024/08/03
+CL-0838,Inès,Hubert,ines.hubert@post.example,+32499558118,B-1180,UKKEL,nl,2023-01-03,Event,securite,,20-03-2023
+CL-0839,JEF,vermeulen,jef.vermeulen@inbox.example,+32 (0)499 55 34 23,6000,Charleroi ,EN,26/11/2022,Web-conf,Security,OK,2023/11/07
+CL-0840,,,,,,,,,Salon,,,
+CL-0841,Jef,Marchal,jef.marchal@mail,0499557,1190,Forest,francais,2022-11-18,Website,investing,Yes,
+CL-0842,Aline, Thiry  ,aline.thiry@mail.example,+32 (0)499 55 14 97,1040,etterbeek,French,29/12/2023,Web form,Investissement,,2025-01-12
+CL-0843,Fatima,El Amrani, fatima.elamrani@mail.example ,+32499555945,B-1030,Schaerbeek,en,16/12/2023,phone line,Bases,Oui,14/10/2024
+CL-0844,Julie,Collin,julie.collin@inbox.example,0499559792,4800,Verviers,EN,2023/02/04,Formulaire,debuter,Oui,08-05-2024
+CL-0845,KARIM, Jadot  ,karim.jadot@webmail.example,0499559130,1040, Etterbeek  ,francais,05/11/2024,Web form,fiscalite,Y,2025-01-27
+CL-0846,emma,Mertens,,0499555474,4000,Liège,fr,2023-02-16,newsletter,Sécurité,1,27/03/2023
+CL-0847,EVA,De Smet,eva.desmet@post.example,0499555618,1080,Molenbeek-Saint-Jean,nl,,Web-conf,Beginner guide,OK,
+CL-0848,nicolas,Benali,nicolas.benali@webmail.example,0499 55 07 17,5000,namur,French,25/06/2023,Webinar,Security,Oui,
+CL-0849,CAMILLE,Haddad,,0499 55 27 35,7000,mons,FR,2023-04-09,WEBINAR,Bases,1,2023-08-24
+CL-0850,Ines,Thiry ,ines.thiry@inbox.example,+32499557062,7500,,Français,2022-11-05,newsletter,Investir,,28-11-2024
+CL-0851,Antoine,Jacobs,Antoine.jacobs@post.example,0499555738,2800,MALINES,Néerlandais,21/02/2023,webinar,Débuter,Y,2024-12-07
+CL-0852,Lotte,LAMBERT,lotte.lambert@inbox.example,0499 55 58 27,1060,Saint-Gilles,English,13/11/2022,Évènement,Tax,Oui,2024-02-24
+CL-0853,Benoît,Segers ,Benoit.segers@mail.example,+32 (0)499 55 59 89,1300,Wavre,francais,2023-03-14,Lettre d'info,Investissement,non,17/06/2023
+CL-0854,FEMKE,Lemaire,femke.lemaire@post.example,,9000,ghent,Nederlands,2025-02-20,Web form,debuter,,
+CL-0855,Emma,Marchal,emma.marchal@webmail.example,0499-55-35-91,1190,FOREST,EN,,Lettre d'info,debuter,OK,2022/08/26
+CL-0856,LÉA,Dupont,lea.dupontinbox.example,0499 55 66 78,1030,schaerbeek,FR,2023/01/31,Web form,Investing,,2024-06-21
+CL-0857,Mehdi,Nguyen,mehdi.nguyen@post.example,0499 55 90 84,1300,Wavre,francais,03/05/2024,Newsletter,Beginner guide,Oui,2024-08-12
+CL-0858,Aline,Van Damme,aline.vandamme@webmail.example,0499 55 90 55,1070,anderlecht,Fr,16-09-2024,Tel,Arnaques,oui,
+CL-0859,Thomas,JANSSENS,thomas.janssens@mail,0499554816,2800,Mechelen,,15/10/2023,Site web,fiscalite,Oui,
+CL-0860,Nathan,Maes,nathan.maes@mail.example,0499 55 29 68,9300,Aalst,Néerlandais,03-07-2023,Web-conf,Débuter,,
+CL-0861,Clara,Dupont ,CLARA.DUPONT@COURRIER.EXAMPLE,0499 55 42 26,1060,ST-GILLES,French,2024-01-22,Téléphone,Bases,,22-04-2024
+CL-0862,PAULINE,adam,PAULINE.ADAM@MAIL.EXAMPLE,0499-55-28-84,1348,Louvain-la-Neuve,fr,,Webinaire,fiscalite,,
+CL-0863,Emma,MARCHAL,emma.marchal@mail.example,0499/55.21.81,6000,Charleroi,fr,2024-10-22,Lettre d'info,Arnaques,,
+CL-0864,Chloé,Claes,CHLOE.CLAES@COURRIER.EXAMPLE,,1348,Louvain-la-Neuve,en,2023-11-28,Webinar,Scams,,
+CL-0865,Chloé,Lecomte,chloe.lecomte@mail.example,0499 55 46 24,1000,Brussels,Français,2023/11/08,site,investing,,2023-12-04
+CL-0866,Inès ,gérard,Ines.gerard@webmail.example,0499554941,1190,forest,FR,20/09/2023,site,,Oui,
+CL-0867,Chloé ,Willems,chloe.willems@webmail.example,0499 55 07 69,1030,Schaerbeek,French,08/04/2024,Webinaire,debuter,Yes,
+CL-0868,simon,Lemaire,simon.lemaire@mail.example,+32 (0)499 55 97 79,B-7000,mons,fr,30/12/2024,Lettre d'info,Débuter,no,
+CL-0869, Marie  ,massart,marie.massart@webmail.example,0499/55.79.55,1400,Nivelles,FR,19/11/2023,NL sign-up,Investing,1,
+CL-0870,Jonas,Denis,jonas.denis@mail.example,,B-4000,Liege,Fr,2024-08-23,site,Fiscalité,,
+CL-0871,Céline,CHARLIER,,499554107,1080,,EN,2022-12-07,Website,investing,no,11/10/2024
+CL-0872,JONAS,HADDAD,JONAS.HADDAD@COURRIER.EXAMPLE,+32 (0)499 55 97 17,8500,Kortrijk ,nl,2023-04-12,Web-conf,debuter,Oui,09/01/2025
+CL-0873,Wout,Lemaire,Wout.lemaire@mail.example,0499 55 47 72,1030,Schaerbeek,Français,2023-12-15,Webinar,Investir,Y,
+CL-0874,Tom,evrard,tom.evrard@mail.example,0032 499 55 28 19,1000,BRUSSELS,fr,14-06-2022,newsletter,Getting started,N,15/06/2022
+CL-0875,Mehdi,MASSART, mehdi.massart@post.example ,0499 55 96 23,1050,elsene,Nederlands,2024-11-12,newsletter,Security,Yes,2025-02-09
+CL-0876,Lies,lambert,lies.lambert@webmail.example,0032 499 55 21 47,1348,Louvain-la-Neuve,Français,21-02-2023,Webinar,Débuter,Yes,2024-05-06
+CL-0877,Emma,lambert,EMMA.LAMBERT@POST.EXAMPLE,0499 55 41 29,7500,doornik,Français,2023-06-30,newsletter,,Yes,2023-10-31
+CL-0878,JULIE,hermans,,+32499552349,B-1190,Forest,French,11/02/2022,webinar,Getting started,Y,
+CL-0879,Sanne,El Amrani ,SANNE.ELAMRANI@WEBMAIL.EXAMPLE,+32499556406,7500,TOURNAI,French,17/11/2024,Formulaire,Investing,1,17/02/2025
+CL-0880,Chloé,HENRY,chloe.henry@mail.example,,1190,,francais,2024/05/07,phone line,Débuter,Y,29/06/2024
+CL-0881,JEF,Dubois,jef.dubois@webmail.example,0499/55.12.42,1060,St-Gilles,fr,2024-08-09,Evenement,Getting started,,08/09/2024
+CL-0882,Jef,Adam, jef.adam@inbox.example ,+32 (0)499 55 20 67,1180,UCCLE,en,24/05/2023,Web form,securite,Y,28/11/2023
+CL-0883,Pieter,HUBERT,pieter.hubert@post.example,0499/55.01.63,6700,Arlon,French,2023/10/04,Website,Scams,OK,
+CL-0884,aline,Lecomte,aline.lecomte@post.example,0499 55 06 52,9300,,Français,2024/01/14,Formulaire,Taxes,Yes,
+CL-0885, Clara  ,Dupont,clara.dupont@inbox.example,0499 55 94 74,1300,WAVRE,fr,23-12-2023,newsletter,Débuter,OK,2024-12-22
+CL-0886,Lotte,Delvaux,lotte.delvaux@post.example,+32499555984,1500,halle,Dutch,2024-04-10,Webinaire,Scams,Oui,
+CL-0887,,,,,,,,,Event,,,
+CL-0888,arthur,JACOBS,arthur.jacobs@courrier.example,+32499556114,1400,NIVELLES,French,15/01/2023,WEBINAR,Investir,,16/12/2023
+CL-0889,Benoît,Haddad,benoit.haddad@post.example,0499555427,1080,MOLENBEEK-SAINT-JEAN,French,19/02/2025,Webinaire,Bases,Oui,
+CL-0890,Eva,Hubert ,eva.hubert@inbox.example,0032 499 55 31 73,1190,Forest,FR,23/11/2023,WEBINAR,debuter,no,2024/10/27
+CL-0891, Emma  ,Goossens,emma.goossens@courrier.example,+32 (0)499 55 39 85,1050,Ixelles,nl,,NL sign-up,Sécurité,,17/03/2024
+CL-0892,Mathieu,Jadot,mathieu.jadot@webmail.example,0499554139,1000,Brussel,Français,20/04/2022,Webinaire,securite,,20/11/2023
+CL-0893,KARIM, Peeters  ,karim.peeters@post.example,0499554,B-8500,Kortrijk,Néerlandais,25/12/2023,WEBINAR,Sécurité,yes,
+CL-0894,Inès,Yilmaz,ines.yilmaz@inbox.example,0499/55.51.92,7500,Tournai,Fr,2023/04/21,webinar,securite,,2023/05/03
+CL-0895,Quentin ,Maes,"quentin.maes@post,example",,4800,verviers,fr,2023/09/22,Event,investing,Yes,03/04/2024
+CL-0896,Maxime ,Dumont,maxime.dumont@mail.example,0499/55.61.70,1000,Bruxelles,fr,13/07/2024,Salon,Investir,,
+CL-0897,Jonas,THIRY,jonas.thiry@webmail.example,,1180,uccle,francais,16-03-2025,Newsletter,Scams,,2025-03-18
+CL-0898,pierre,François,pierre.francois@inbox.example,0499552676,1190,FOREST,English,2024-06-29,Web-conf,Investing,Y,
+CL-0899,Pierre,Adam,pierre.adam@mail.example,0499 55 11 93,1190,forest,Fr,2023-02-22,Téléphone,Taxes,No,
+CL-0900,Pierre,Jacobs, pierre.jacobs@courrier.example ,0499 55 87 71,1800,Vilvoorde,nl,2024/03/25,Web form,Débuter,Y,2024-10-20
+CL-0901,Nathan,Fontaine, nathan.fontaine@post.example ,+32499552120,7500,Tournai,Fr,2025-03-01,Web-conf,Taxes,,23/03/2025
+CL-0902,manon,Noël,manon.noel@post.example,0499552404,B-1060,Saint-Gilles,Fr,29-04-2023,NL sign-up,debuter,,2024-10-17
+CL-0903,Pauline,Adam,Pauline.adam@webmail.example,0499557120,1060,Saint-Gilles,Fr,29-04-2023,webinar,Getting started,Yes,20/12/2024
+CL-0904,Sanne,Wouters,sanne.wouters@webmail.example,0499/55.90.51,1800,Vilvoorde,Néerlandais,2024/02/26,WEBINAR,Investing,,2024-03-21
+CL-0905,MEHDI,YILMAZ,MEHDI.YILMAZ@WEBMAIL.EXAMPLE,,B-1190,Forest,,2023-05-10,Lettre d'info,Bases,0,2024-10-07
+CL-0906,Sarah,Delvaux,sarah.delvaux@webmail.example,0499-55-92-19,B-1348,,FR,2024-08-30,Web-conf,Fiscalité,Non,
+CL-0907,Nicolas,fontaine,nicolas.fontaine@webmail.example,0499 55 20 77,9300,Aalst,NL,2023-11-05,Web-conf,Investir,,20-01-2025
+CL-0908,LÉA,Marchal, lea.marchal@inbox.example ,0499556495,6000,Charleroi,Fr,20-01-2025,Site web,Arnaques,oui,
+CL-0909,KARIM,Laurent,karim.laurent@inbox.example,0499555919,1300,Wavre,Fr,22-02-2024,NL sign-up,Getting started,yes,2024/12/31
+CL-0910,LOUIS,Vermeulen,Louis.vermeulen@inbox.example,0499554,5000,Namur,Français,2024-12-28,Webinar,Getting started,yes,
+CL-0911,Mehdi,Jacobs,mehdi.jacobs@webmail.example,0499556801,8000,Brugge,Dutch,2024-10-12,Lettre d'info,debuter,oui,
+CL-0912,Julien ,GÉRARD,,0499 55 77 90,1400,NIVELLES,francais,2024-12-12,phone line,Getting started,oui,2025-02-25
+CL-0913,CHARLOTTE,Jacobs,charlotte.jacobs@inbox.example,0499 55 65 42,1040,Etterbeek,Fr,2022-01-23,Web-conf,Investir,,2024-05-16
+CL-0914,SIMON,Collin,simon.collin@inbox.example,+32499559605,4800,verviers,francais,10-08-2023,NL sign-up,Investing,yes,27/03/2024
+CL-0915,Manon,Mertens,manon.mertens@mail.example,0499 55 13 96,1190,Forest,Français,11/03/2025,Lettre d'info,Fiscalité,Yes,
+CL-0916,tom,maes,tom.maes@webmail.example,,1200,WOLUWE-SAINT-LAMBERT,Fr,23/01/2024,WEBINAR,Débuter,oui,2024-07-01
+CL-0917,An,François,An.francois@post.example,,1400,NIVELLES,francais,2022-12-20,Webinar,Getting started,OK,
+CL-0918,Thomas,SIMON,thomas.simon@post.example,0499 55 29 96,1348,LOUVAIN-LA-NEUVE,Français,2023-01-17,Évènement,Investir,N,18/02/2024
+CL-0919,lucas,peeters,lucas.peeters@post.example,0499 55 98 24,1000,Brussels,fr,05/02/2025,Webinaire,debuter,Y,26/02/2025
+CL-0920,Lies,De Clercq,lies.declercq@courrier.example,499558977,1500,Halle,Néerlandais,13/06/2023,Site web,Bases,,06/11/2023
+CL-0921,Clara,Pauwels,clara.pauwels@post.example,499553837,,Charleroi,FR,12-11-2023,phone line,Bases,yes,2024-12-29
+CL-0922,Jonas,Segers,jonas.segers@inbox.example,,,Namur,fr,09-02-2025,Web-conf,Bases,Oui,2025-03-17
+CL-0923,Femke,Maes,femke.maes@inbox.example,,7500,Tournai,fr,2024/02/18,Évènement,securite,oui,29/01/2025
+CL-0924,MAXIME,DE CLERCQ,maxime.declercq@inbox.example,0499-55-25-50,1030,Schaerbeek,,2022-05-13,WEBINAR,Getting started,,31/12/2024
+CL-0925,noor,Charlier,noor.charlier@mail.example,0499 55 19 01,4000,Liège,FR,08-07-2024,webinar,Arnaques,Y,
+CL-0926, Laura  ,Lemaire ,laura.lemaire@inbox.example,0499 55 51 13,4000,Liège,,14-06-2022,Webinaire,Sécurité,Y,
+CL-0927,Lies,Claes,lies.claes@post.example,+32 (0)499 55 23 44,4800,Verviers,FR,2024/11/17,Formulaire,Débuter,oui,04/12/2024
+CL-0928, Marie  ,Van Damme ,marie.vandamme@post.example,+32499552233,,Louvain,Anglais,09/10/2023,Tel,Investing,Y,
+CL-0929,Amélie,Pauwels,amelie.pauwels@mail.example,0032 499 55 06 47,1180,Uccle,francais,29/12/2024,Téléphone,Getting started,1,2025-02-24
+CL-0930,Sanne,Haddad,SANNE.HADDAD@COURRIER.EXAMPLE,0499 55 45 47,1060,Saint-Gilles,fr,2022-08-08,Event,Bases,,2023-09-15
+CL-0931,Pauline,El Amrani,pauline.elamranicourrier.example,0499 55 90 97,1060,Saint-Gilles ,Français,2023-11-13,Web-conf,Security,1,
+CL-0932,Olivier,Nguyen,OLIVIER.NGUYEN@POST.EXAMPLE,0499550623,1200,Woluwe-Saint-Lambert,Nederlands,2023-08-15,Site web,,oui,
+CL-0933,Jef,Charlier,JEF.CHARLIER@INBOX.EXAMPLE,0032 499 55 71 49,1500,Halle,fr,2025/02/16,Formulaire,Scams,,
+CL-0934,CHLOÉ,Lambert,Chloe.lambert@webmail.example,+32499557074,1040,Etterbeek,Français,2023-03-21,Web-conf,Taxes,,
+CL-0935,QUENTIN,Gérard,quentin.gerard@webmail.example,0499 55 92 32,7000,Mons,French,2024/05/26,Téléphone,Security,1,
+CL-0936,Jef,Jacobs,jef.jacobs@mail.example,0499/55.58.04,1060,saint-gilles,francais,24-09-2024,Web form,Investir,yes,
+CL-0937,EMMA,EVRARD,EMMA.EVRARD@INBOX.EXAMPLE,0499/55.62.86,8500,Kortrijk ,Nederlands,2022-10-19,Webinar,Fiscalité,,
+CL-0938,Daan,Massart,daan.massart@post.example,0499 55 43 37,1070,Anderlecht,francais,2023/12/10,Web form,Security,1,14/03/2025
+CL-0939,Aline,Petit,aline.petit@inbox.example,+32499559692,1030,schaerbeek,Fr,27-09-2022,WEBINAR,debuter,,2025-01-25
+CL-0940,KARIM,MARCHAL,karim.marchal@courrier.example,0499/55.90.49,,saint-gilles,Fr,2023/03/10,newsletter,investing,,
+CL-0941,Pieter,maes,pieter.maes@courrier.example,0499 55 68 67,1080,Molenbeek-Saint-Jean,francais,2024/08/25,Webinaire,Investing,,2025-03-05
+CL-0942,Emma,VAN DAMME,emma.vandamme@courrier.example,0499 55 47 49,B-1070,Anderlecht,francais,30-11-2024,Webinaire,Bases,Non,2025-01-06
+CL-0943,nora,Dumont,nora.dumont@inbox.example,0499 55 30 46,1000,Bruxelles,Anglais,12/02/2025,Web-conf,Investing,yes,05/03/2025
+CL-0944,Camille,Lemaire, camille.lemaire@webmail.example ,0499 55 82 77,4800,verviers,fr,04-03-2025,Web form,Security,1,
+CL-0945,Mehdi,Simon,mehdi.simon@inbox.example,0032 499 55 67 44,1040,Etterbeek ,en,2024-09-06,phone line,Investissement,yes,
+CL-0946,Léa,Martin,lea.martin@courrier.example,0499-55-63-83,1180,Ukkel,FR,2022/09/09,Webinar,debuter,,
+CL-0947,Amélie,Lemaire, amelie.lemaire@courrier.example ,0499/55.01.18,1000,Bruxelles,French,18/11/2024,Formulaire,,No,
+CL-0948,Inès,Lambert,ines.lambert@webmail.example,0499 55 78 29,1070,Anderlecht,French,2023-04-09,Ligne téléphonique,Bases,1,
+CL-0949,JULIE,Dubois,julie.dubois@webmail.example,0499-55-12-69,6700,arlon,francais,2022-05-01,Newsletter,Sécurité,Non,2024-10-18
+CL-0950,Lucas ,FONTAINE,,,B-5000,Namen,fr,2025-03-13,Tel,debuter,1,
+CL-0951, Thomas  ,Desmet,thomas.desmet@mail.example,,1800,Vilvoorde,Nederlands,2022-02-06,webinar,debuter,,02/02/2025
+CL-0952,Aline,Dumont,ALINE.DUMONT@WEBMAIL.EXAMPLE,0032 499 55 53 74,1348,LLN,Fr,2024-04-17,Tel,Getting started,yes,16-05-2024
+CL-0953,Elise,Renard, elise.renard@courrier.example ,0499 55 18 31,1060,Saint-Gilles,,2023-02-06,Evenement,Investissement,0,15-10-2024
+CL-0954,Fatima,Henry ,fatima.henry@mail.example,0499554917,7000,Mons,fr,14/04/2023,WEBINAR,debuter,1,2024-09-04
+CL-0955,ines,Wouters,ines.wouters@mail.example,+32499558455,8500,Kortrijk,Nederlands,25/07/2024,Website,Tax,,2025-03-13
+CL-0956,Antoine,CARLIER,antoine.carlier@mail.example,+32499555429,1180,Ukkel,Fr,2024/02/17,Web form,debuter,Yes,2025-01-11
+CL-0957,Benoît,Petit,benoit.petit@post.example,+32499550842,1080,MOLENBEEK-SAINT-JEAN,Nederlands,12/03/2024,Lettre d'info,Débuter,Y,
+CL-0958,FEMKE,Nguyen,femke.nguyen@post.example,0499 55 74 82,1300,Wavre,francais,17/02/2024,Webinar,Investing,Y,
+CL-0959,pieter,gilson,pieter.gilson@post.example,0499554058,,,French,2023-07-14,NL sign-up,Débuter,OK,19/12/2024
+CL-0960,Pauline,Janssens,pauline.janssens@post.example,0499/55.90.89,1500,HALLE,nl,2023-12-14,Webinaire,Tax,,2024-09-05
+CL-0961,Amélie,Carlier ,amelie.carlier@mail.example,0499551627,2000,anvers,Dutch,08/09/2024,Lettre d'info,Sécurité,1,14-03-2025
+CL-0962,Pieter,Goossens,pieter.goossens@webmail.example,0499 55 17 26,1200,Woluwe,French,11/03/2024,WEBINAR,Beginner guide,0,
+CL-0963,INES,Willems,ines.willems@post.example,+32499557899,1070,Anderlecht,NL,09/03/2024,newsletter,Bases,1,27/07/2024
+CL-0964,Elise, Adam  ,elise.adam@inbox.example,0499 55 54 08,B-1030,Schaerbeek,fr,2022-08-10,webinar,Getting started,oui,2023-12-29
+CL-0965,Louis,Martin,louis.martin@courrier.example,0499 55 91 70,1070,Anderlecht,fr,2023-08-28,Web form,Beginner guide,,20/01/2025
+CL-0966, Koen  ,Bogaert,koen.bogaert@mail.example,+32499555017,5000,Namur,English,15/12/2024,Webinaire,Beginner guide,yes,2025-03-22
+CL-0967,Chloé,Wouters,chloe.wouters@courrier.example,0499557546,1200,Woluwe-Saint-Lambert,,05/11/2023,WEBINAR,Fiscalité,yes,
+CL-0968,Inès,Massart,ines.massart@webmail.example,0499 55 98 44,1800,vilvorde,EN,2025/03/15,Salon,Scams,oui,29/03/2025
+CL-0969,louis,JADOT,louis.jadot@mail.example,0499/55.51.12,4800,Verviers,FR,2024-11-20,webinar,Investing,,25/01/2025
+CL-0970, Noor  ,Charlier,,0499/55.83.10,1180,Uccle ,Français,14/01/2024,Website,debuter,Oui,
+CL-0971,Wout,François,wout.francois@inbox.example,+32499553521,2000,antwerpen,Nederlands,29/08/2024,Web-conf,investing,Y,2025-02-18
+CL-0972,QUENTIN,Dubois,Quentin.dubois@post.example,+32 (0)499 55 74 78,4800, Verviers  ,,2024-05-10,event,investing,oui,16/12/2024
+CL-0973,Chloé,Vermeulen,chloe.vermeulen@inbox.example,+32499553793,1400,Nivelles,francais,08-05-2024,Lettre d'info,Getting started,,2024-09-21
+CL-0974,Sarah,Willems,sarah.willems@post.example,,1200,woluwe-saint-lambert,francais,19/05/2022,Web form,Débuter,1,2023-01-13
+CL-0975,TEST,demo,a@a.example,,,,,,site,,,
+CL-0976,Simon,Lejeune,simon.lejeune@inbox.example,0499 55 22 75,8500, Courtrai  ,Néerlandais,,Webinaire,fiscalite,Y,05-10-2023
+CL-0977,SOPHIE,Gilson,sophie.gilson@inbox.example,0499 55 10 77,,Molenbeek,French,20/06/2022,Ligne téléphonique,Beginner guide,Yes,2023-01-18
+CL-0978,Lotte,Lecomte,lotte.lecomte@post.example,0499/55.60.89,,charleroi,Français,16/07/2024,Salon,Security,no,13/10/2024
+CL-0979,AYA,Aerts,aya.aerts@courrier.example,0499 55 28 23,1348,Louvain-la-Neuve,French,2023-04-15,Newsletter,Arnaques,,
+CL-0980,Pierre,MASSART,pierre.massart@post.example,0499556570,1070,ANDERLECHT,Néerlandais,2023-04-09,Evenement,securite,Y,
+CL-0981,TOM,Carlier,tom.carlier@webmail.example,+32499550917,1200,Woluwe-Saint-Lambert,FR,2025-02-14,Evenement,Tax,No,
+CL-0982,Pauline,peeters,pauline.peeters@post.example,,B-1060,Saint-Gilles,Fr,29/10/2022,site,Sécurité,N,2023/08/25
+CL-0983,Maxime,Delvaux, maxime.delvaux@inbox.example ,,5000,NAMUR,fr,11-05-2024,event,Fiscalité,Oui,
+CL-0984,AYA,Lecomte,aya.lecomte@webmail.example,0499 55 88 74,1000,bxl,fr,2023-09-05,Salon,investing,0,2024-11-26
+CL-0985,Simon, Kaya  ,simon.kaya@inbox.example,,1040,ETTERBEEK,FR,2024-01-23,Ligne téléphonique,securite,,2024-10-14
+CL-0986,Yassine,Evrard ,yassine.evrard@post.example,0499/55.53.24,1030,schaarbeek,Français,2024-12-29,Formulaire,investing,No,
+CL-0987,Chloé,Dumont,chloe.dumont@webmail.example,0499/55.34.66,7000,Bergen,FR,2023-09-04,Webinar,Getting started,,27/11/2023
+CL-0988,lies,François,lies.francois@post.example,0032 499 55 38 43,B-8500,kortrijk,Nederlands,2023-06-10,NL sign-up,debuter,,2024-09-07
+CL-0989,JULIEN,Fontaine,julien.fontaine@courrier.example,0499 55 12 05,4800, Verviers  ,Fr,26/09/2024,Webinaire,Bases,,
+CL-0990,An,CARLIER,an.carlier@inbox.example,0499 55 42 00,1190,Forest,French,2023-04-05,Evenement,Sécurité,non,10/12/2024
+CL-0991,LOUIS,maes,louis.maes@courrier.example,0499/55.45.46,5000,Namen,Fr,14/11/2024,Web-conf,Sécurité,OK,2025-02-17
+CL-0992,essai,demo,,,,,,,site,,,
+CL-0993,Manon,thiry,manon.thiry@mail.example,0499 55 30 24,1000,,French,2023/04/03,Téléphone,Bases,,30/06/2023
+CL-0994,Benoît, Petit  ,BENOIT.PETIT@WEBMAIL.EXAMPLE,0499-55-84-61,1348,Louvain-la-Neuve,French,2025-01-22,Website,Bases,,
+CL-0995,amélie,CHARLIER,,+32499553876,6000,CHARLEROI,French,18/12/2024,Salon,Tax,oui,
+CL-0996,Mathieu,Collin,MATHIEU.COLLIN@POST.EXAMPLE,0499/55.52.46,1000,Bruxelles,Français,2024-06-29,webinar,Investing,Yes,17/11/2024
+CL-0997,Femke,jadot,femke.jadot@webmail.example,0499 55 66 09,4000,Liège,Français,,Phone,Getting started,Oui,
+CL-0998,David,Massart,david.massart@webmail.example,0499 55 62 33,1080,Molenbeek-Saint-Jean,,05/04/2022,Newsletter,Fiscalité,0,17/12/2023
+CL-0999,Camille,Kaya,,,1190,Forest,Français,11/08/2024,newsletter,Investir,,2025-03-16
+CL-1000,Sanne,Pauwels,sanne.pauwels@courrier.example,0499 55 18 56,7000,Mons,fr,17/12/2024,Évènement,Débuter,yes,
+CL-1001, Chloé  ,Gérard,Chloe.gerard@webmail.example,,1348,LLN,fr,2022-11-18,Salon,Investir,1,2024-06-07
+CL-1002,Nathan,Aerts,nathan.aerts@courrier.example,0499552644,6700,arlon,FR,31-05-2024,Web form,Security,,
+CL-1003,Romain,Jadot,Romain.jadot@post.example,0499 55 84 85,1190,vorst,,2024-04-11,Web form,Arnaques,yes,2025-01-13
+CL-1004,Benoît,Janssens,benoit.janssens@post.example,+32 (0)499 55 75 98,B-1500,Halle,nl,15-08-2023,NL sign-up,Getting started,,2024-04-28
+CL-1005,Emma,Aerts,emma.aerts@webmail.example,+32 (0)499 55 04 01,4000,Luik,francais,2024-02-11,Newsletter,Investir,OK,2024-06-02
+CL-1006,yassine,Collin,yassine.collin@webmail.example,0499 55 31 82,1190,Forest,Anglais,25/02/2023,NL sign-up,Beginner guide,,
+CL-1007,AYA,Fontaine,aya.fontaine@post.example,,1500,Halle,Dutch,28/07/2024,event,Getting started,0,
+CL-1008,Noor,adam,noor.adam@mail.example,0499553956,1070,Anderlecht,nl,2023-02-04,Évènement,Taxes,1,
+CL-1009,FATIMA,Dupont,fatima.dupont@courrier.example,0499 55 97 33,4800,,fr,01/05/2024,Site web,Débuter,1,
+CL-1010,Julien,JANSSENS,julien.janssens@courrier.example,0499 55 00 73,4000,liège,Français,2023-01-27,WEBINAR,investing,No,2024-03-15
+CL-1011,Hugo,simon,hugo.simon@inbox.example,,1060,SAINT-GILLES,Français,05/04/2023,Website,Sécurité,,2024-01-27
+CL-1012,Simon,Benali,simon.benali@webmail.example,0499/55.91.22,6000,CHARLEROI,Français,03/02/2025,Salon,Security,,2025-02-07
+CL-1013,An,Adam,an.adam@mail.example,0499550245,9000,Ghent,Néerlandais,2023-01-25,site,Arnaques,Y,
+CL-1014, Ines  ,Bogaert,,+32 (0)499 55 92 81,7500,Tournai,,02-04-2022,webinar,Arnaques,,2023/05/28
+CL-1015,Charlotte,Laurent,charlotte.laurent@inbox.example,0499 55 39 80,1000,BXL,FR,21/11/2022,NL sign-up,fiscalite,No,2023-04-21
+CL-1016,Eva,El Amrani,eva.elamrani@webmail.example,,B-1190,FOREST,EN,02-01-2025,Téléphone,securite,OK,2025-02-15
+CL-1017,Sarah,Denis,sarah.denis@inbox.example,0499 55 11 73,1030,Schaerbeek,French,,site,Investissement,OK,
+CL-1018,Maxime,LECOMTE, maxime.lecomte@inbox.example ,0032 499 55 80 57,1080,MOLENBEEK-SAINT-JEAN,FR,01/11/2022,webinar,Beginner guide,Yes,07/01/2024
+CL-1019,Yassine,Petit,yassine.petit@courrier.example,,5000,Namen,French,2023-06-27,Web-conf,Tax,Oui,27-10-2023
+CL-1020,Jonas,Laurent, jonas.laurent@post.example ,0032 499 55 32 99,8000,BRUGGE,nl,27/06/2024,Lettre d'info,Débuter,Y,09-01-2025
+CL-1021,Charlotte,Delvaux,,0499 55 46 18,1200,WOLUWE,,2022-10-20,Phone,fiscalite,yes,2023-01-01
+CL-1022,Chloé,Goossens,chloe.goossens@webmail.example,0499 55 32 45,1050,Ixelles,FR,16-03-2025,Formulaire,Bases,,2025-03-29
+CL-1023,,,,,,,,,Salon,,,
+CL-1024,femke,Desmet,femke.desmet@post.example,0499 55 12 02,1070,ANDERLECHT,Anglais,14/10/2024,Lettre d'info,Beginner guide,Y,
+CL-1025,ELISE,goossens,elise.goossens@webmail.example,0499/55.39.76,1000,Bruxelles,fr,16/02/2025,newsletter,Getting started,Oui,
+CL-1026,JULIEN,Benali, julien.benali@inbox.example ,0499556,1070,Anderlecht,Dutch,09/03/2025,Tel,Investir,,
+CL-1027,Clara,Vermeulen,clara.vermeulen@webmail.example,0499 55 11 64,1040,ETTERBEEK,francais,2024-08-26,site,Getting started,Oui,
+CL-1028,CAMILLE,JANSSENS,CAMILLE.JANSSENS@INBOX.EXAMPLE,0499554893,1080,Molenbeek-Saint-Jean,Fr,2025-01-15,webinar,Beginner guide,OK,19/03/2025
+CL-1029,AN,MASSART,an.massart@inbox.example,,1060,Sint-Gillis,en,2022-12-26,Évènement,securite,No,17/02/2025
+CL-1030,Lies,Denis,lies.denis@post.example,0499550002,9000,GENT,Anglais,04/12/2024,WEBINAR,Beginner guide,1,16/03/2025
+CL-1031,Lotte,Lecomte,lotte.lecomte@mail.example,+32499558113,7500,tournai,francais,2023/01/05,WEBINAR,Arnaques,,2023/01/31
+CL-1032,inès,Goossens,ines.goossens@mail.example,,1040,Etterbeek,fr,2022-09-27,Webinaire,Investing,,
+CL-1033,AYA,PEETERS,aya.peeters@post.example,0032 499 55 33 35,1030,schaerbeek,Néerlandais,24/03/2024,site,debuter,oui,2024-04-27
+CL-1034,an,HENRY,AN.HENRY@INBOX.EXAMPLE,0499-55-15-48,1040,Etterbeek,Fr,2024-02-27,Webinar,debuter,yes,2024-06-06
+CL-1035,Karim,Henry,karim.henry@mail.example,0499555541,1180,uccle,FR,26/10/2023,Webinaire,Fiscalité,0,25-04-2024
+CL-1036,Sarah,Henry,"sarah.henry@webmail,example",0499550669,B-1030,Schaerbeek,French,2025-01-10,NL sign-up,Getting started,Y,2025-03-25
+CL-1037,Nicolas,Jacobs,nicolas.jacobs@inbox.example,0032 499 55 31 02,1050,Ixelles,francais,2024-11-20,Web-conf,investing,oui,
+CL-1038,Wout,Massart,wout.massart@inbox.example,0499 55 53 08,4800,VERVIERS,French,2025-01-30,Website,Beginner guide,1,
+CL-1039,Koen,desmet,koen.desmet@courrier.example,0499 55 19 12,1300,Wavre,FR,2024-02-15,WEBINAR,debuter,yes,
+CL-1040,HUGO,DUPONT,HUGO.DUPONT@WEBMAIL.EXAMPLE,+32499558653,6700,Arlon,French,10-12-2023,phone line,Sécurité,oui,
+CL-1041,Maxime,Renard,maxime.renard@mail.example,0499 55 69 05,B-1180,Uccle,en,2023-02-23,Téléphone,Bases,Y,2024-05-09
+CL-1042,Hugo,Bogaert,hugo.bogaert@inbox.example,+32499553484,1060,,Fr,2024/07/31,Newsletter,debuter,0,
+CL-1043,Simon,LECOMTE,,0499/55.17.10,1080,Molenbeek-Saint-Jean,NL,2023-10-18,Tel,debuter,,2024-11-14
+CL-1044, Céline  ,Smets,Celine.smets@post.example,0499551,8000,Brugge,,2023-09-08,Formulaire,fiscalite,,2024-02-15
+CL-1045,nora,adam,nora.adam@inbox.example,0499/55.08.02,1070,Anderlecht,FR,11-02-2025,Evenement,Tax,,
+CL-1046,Clara,Jadot,clara.jadot@mail.example,+32499553831,B-1070,Anderlecht ,Français,04/11/2022,WEBINAR,securite,,
+CL-1047,EMMA,Gérard,emma.gerard@courrier.example,0499550,7000,Mons,Français,10-05-2023,Site web,fiscalite,Non,2025-02-04
+CL-1048,Fatima ,Hubert,fatima.hubert@courrier.example,0499/55.19.64,4000,Liege,Fr,2025-03-15,Phone,investing,,
+CL-1049, Nicolas  ,Benali,nicolas.benali@post.example,0499/55.09.15,1200,,English,04/12/2024,Lettre d'info,Sécurité,,18/02/2025
+CL-1050,David,Jadot,david.jadot@post.example,0499 55 68 63,1060,St-Gilles,fr,2024-02-23,WEBINAR,Débuter,OK,
+CL-1051,Koen,Desmet,koen.desmet@inbox.example,0499 55 90 26,,Molenbeek ,Français,15-07-2024,newsletter,Security,1,
+CL-1052,Chloé,leroy, chloe.leroy@post.example ,0499/55.55.47,9000,Gand,Nederlands,16/11/2024,Formulaire,,Oui,2024-12-13
+CL-1053,FATIMA,DELVAUX,,0499554867,B-1070,ANDERLECHT,francais,2022-11-19,site,Arnaques,Yes,2025-01-26
+CL-1054,Marie,PAUWELS,,0499551998,1040,Etterbeek,Néerlandais,2024-09-09,Newsletter,Beginner guide,Yes,25/12/2024
+CL-1055,Chloé,AERTS,chloe.aerts@post.example,+32 (0)499 55 70 96,8500,kortrijk,Néerlandais,2022-10-10,Evenement,Investing,,2023-10-24
+CL-1056, Inès  ,Benali,ines.benali@inbox.example,0499-55-18-58,8500,Kortrijk,nl,2023-11-28,Tel,securite,OK,
+CL-1057,NICOLAS,Janssens,nicolas.janssens@inbox.example,0499 55 49 12,B-1060,Saint-Gilles,Anglais,23-05-2022,Web-conf,Scams,,
+CL-1058,Mehdi,Desmet,mehdi.desmet@webmail.example,0499 55 00 70,1060,Saint-Gilles,,2023-07-20,Ligne téléphonique,Scams,non,2024/08/11
+CL-1059,Aline,Mertens,ALINE.MERTENS@MAIL.EXAMPLE,+32499554716,8000,Bruges,Nederlands,2022-06-02,Webinaire,Tax,Y,2022-10-15
+CL-1060,Bram,Evrard,BRAM.EVRARD@INBOX.EXAMPLE,0499 55 57 43,1030,Schaerbeek,Fr,,newsletter,Arnaques,,2025-02-25
+CL-1061,David,Martin,david.martin@inbox.example,,1060,Saint-Gilles,Dutch,20/01/2023,Salon,Security,,13/04/2024
+CL-1062,Jonas,Dumont,Jonas.dumont@post.example,0499 55 52 57,1300,Wavre,Français,20/05/2024,site,Investing,Y,
+CL-1063,Inès,Marchal,,0499 55 06 61,1080,Molenbeek-Saint-Jean,nl,2022-06-18,Formulaire,Arnaques,Yes,26-12-2022
+CL-1064,Emma,Van Damme,Emma.vandamme@courrier.example,0499 55 47 49,,Anderlecht,fr,30/11/2024,Webinar,Beginner guide,0,
+CL-1065,,,,,,,,,Tel,,,
+CL-1066,Chloé,Aerts,"chloe.aerts@webmail,example",,1400,NIVELLES,Fr,2025-02-07,phone line,Bases,Oui,2025-02-18
+CL-1067,marie,KAYA,Marie.kaya@webmail.example,+32499550573,1040,Etterbeek,FR,24/09/2024,Evenement,debuter,,2025-02-28
+CL-1068,karim,Martin,,0499557800,,louvain-la-neuve,French,04-06-2023,Web-conf,Investing,No,2023/06/05
+CL-1069,Tom,Henry ,Tom.henry@courrier.example,0499/55.16.67,,namen,Français,2024-11-07,Web-conf,Débuter,1,2025-03-04
+CL-1070,Pauline, Evrard  , pauline.evrard@webmail.example ,0499558979,1190,Forest,EN,01-03-2024,Newsletter,Getting started,,
+CL-1071,Daan,Lambert,,+32499550007,5000,Namur,Français,2023-07-18,Site web,Tax,No,10/10/2024
+CL-1072,JULIE,Goossens,JULIE.GOOSSENS@MAIL.EXAMPLE,0499 55 67 89,1190,forest,Fr,2022-11-17,Event,Taxes,Y,2023-05-29
+CL-1073,AN,Peeters ,an.peeters@webmail.example,0499553370,7000,Mons,Français,19/11/2022,Lettre d'info,Débuter,oui,2024-12-04
+CL-1074,Hugo,Benali,hugo.benali@mail.example,499552510,1400,Nivelles,Fr,07/03/2025,Evenement,Bases,,13/03/2025
+CL-1075,Sarah,DE CLERCQ,sarah.declercq@mail.example,0032 499 55 44 00,2800,Mechelen,nl,2024-08-27,NL sign-up,Scams,OK,2024-10-16
+CL-1076,AMÉLIE,DUBOIS,amelie.dubois@webmail.example,0499558926,1050,Elsene,,09/11/2024,Event,Investir,OK,2025-03-01
+CL-1077,Benoît,vermeulen,BENOIT.VERMEULEN@MAIL.EXAMPLE,,B-1800,VILVOORDE,Néerlandais,28/05/2023,Webinaire,investing,yes,2025-03-04
+CL-1078,Lies,Martin,"lies.martin@inbox,example",0499557259,B-1200,Woluwe-Saint-Lambert,French,2024/07/13,Site web,Sécurité,1,2024-10-31
+CL-1079,Céline,Marchal,celine.marchal@courrier.example,0032 499 55 19 13,1180,Uccle,en,25/02/2022,Webinaire,Investing,Oui,15/02/2023
+CL-1080,Sarah,Janssens,Sarah.janssens@post.example,0032 499 55 98 96,1348,Louvain-la-Neuve,Fr,23-07-2023,Tel,Security,OK,
+CL-1081,Julien,Gérard,,+32499557790,1400,Nivelles,French,12/12/2024,Téléphone,Débuter,yes,
+CL-1082,Emma,Kaya,emma.kaya@post.example,0499/55.48.26,B-1060,Sint-Gillis,francais,2024-06-22,Formulaire,Arnaques,,2024-08-14
+CL-1083,Olivier,Willems,olivier.willems@inbox.example,,1050,Ixelles,FR,14/06/2024,Lettre d'info,,,
+CL-1084,FEMKE,kaya,femke.kaya@post.example,0499/55.68.77,,Bruges,nl,2023-10-26,Ligne téléphonique,Investir,Yes,2024-10-30
+CL-1085,Marie,Vermeulen,marie.vermeulen@inbox.example,0499558515,4800,Verviers,Français,2023/06/24,Webinar,Arnaques,Y,
+CL-1086,DAVID,Yilmaz,david.yilmaz@mail.example,,6700,arlon,,2022-11-19,webinar,Arnaques,oui,19/10/2024
+CL-1087,HUGO,Jacobs,hugo.jacobs@webmail.example,0499/55.67.33,7000,MONS,French,2023-05-31,Website,Tax,Oui,
+CL-1088, Nora  ,Vermeulen,nora.vermeulen@post.example,0499 55 80 86,6700,arlon,Français,2023/05/25,Newsletter,debuter,Yes,
+CL-1089, Lies  ,JADOT,Lies.jadot@post.example,+32499556475,4800,Verviers,fr,08/10/2022,WEBINAR,Arnaques,oui,
+CL-1090,Emma,Bertrand,emma.bertrand@post.example,,2800,Mechelen,EN,20/11/2023,Formulaire,securite,,
+CL-1091,Thomas,Charlier,thomas.charlier@webmail.example,0499552427,2800,Mechelen,Néerlandais,11/02/2022,Web form,Beginner guide,OK,
+CL-1092,ANTOINE,leroy,antoine.leroy@mail,,1070,Anderlecht,NL,2023-06-20,Site web,Scams,,19/01/2025
+CL-1093,Benoît,LEMAIRE,Benoit.lemaire@mail.example,0499/55.87.09,1180,uccle,Fr,2022/09/25,Website,Scams,1,03-06-2024
+CL-1094,Julien,Massart,julien.massart@mail.example,0499/55.07.54,1190,FOREST,en,2025/02/23,WEBINAR,Bases,Y,25/02/2025
+CL-1095,Hugo,Goossens ,hugo.goossens@mail.example,0032 499 55 79 84,5000,Namur,,2023-07-19,Site web,Beginner guide,oui,
+CL-1096,Manon,Jadot,,0499553825,1400,Nivelles ,French,2024-12-10,NL sign-up,Getting started,oui,
+CL-1097,Benoît,Hermans,benoit.hermans@post.example,0499/55.40.34,1000,Bruxelles,Français,2023-05-01,Webinaire,Investing,oui,2025-03-20
+CL-1098,Kevin,Thiry,,0499 55 67 40,1070,Anderlecht,fr,2023-09-10,Site web,debuter,Oui,13-07-2024
+CL-1099,emma,El Amrani,EMMA.ELAMRANI@POST.EXAMPLE,0499558732,6700,Arlon,fr,2023-07-22,Salon,Bases,Yes,30/04/2024
+CL-1100,FATIMA,Adam,fatima.adam@courrier.example,0499/55.46.76,1000,Bruxelles ,nl,12/03/2023,Webinar,Scams,yes,2024/11/29
+CL-1101,Nora,Lecomte ,nora.lecomte@courrier.example,0499-55-73-24,1190,,,07/09/2022,newsletter,,yes,2024-05-17
+CL-1102, Clara  ,jadot,clara.jadot@mail.example,0499/55.38.31,1070,Anderlecht ,francais,04/11/2022,Webinaire,,,
+CL-1103,Emma,Bogaert, emma.bogaert@post.example ,0499 55 96 34,1080,Molenbeek-Saint-Jean ,francais,2024-06-16,site,Débuter,,09/08/2024
+CL-1104,Clara ,MARTIN,clara.martin@inbox.example,0499551597,1050,Ixelles,EN,15-12-2023,Webinar,Beginner guide,,
+CL-1105,Lies,Wouters,lies.wouters@post.example,0499553941,1060,Saint-Gilles,EN,25-08-2023,event,Sécurité,yes,04/08/2024
+CL-1106,Inès,Hubert, ines.hubert@post.example ,,1180, Ukkel  ,nl,03/01/2023,Évènement,Sécurité,,2023-03-20
+CL-1107,Nicolas,Aerts,NICOLAS.AERTS@POST.EXAMPLE,0499/55.14.64,5000,namur,French,2022-10-02,site,Security,Oui,2024-11-18
+CL-1108,Arthur,goossens,arthur.goossens@post.example,0499556025,9300,Alost,Nederlands,2024-03-29,Newsletter,Tax,No,
+CL-1109,David,claes,David.claes@mail.example,+32499557505,1080,Molenbeek-Saint-Jean,Français,,Webinar,investing,,30-12-2024
+CL-1110,Chloé,renard,chloe.renard@post.example,,3500,Hasselt,,2022/05/08,Web-conf,Investir,1,2024-08-06
+CL-1111,LOTTE,Massart,lotte.massart@post.example,0499 55 49 67,2000,ANTWERPEN,nl,2022-06-24,Web form,Investir,yes,10/10/2024
+CL-1112,Kevin,Willems ,,+32 (0)499 55 19 00,1040,ETTERBEEK,Fr,22/12/2023,Event,debuter,,
+CL-1113,Daan,Charlier,daan.charlier@inbox.example,+32 (0)499 55 77 77,1040,ETTERBEEK,Fr,,phone line,Débuter,oui,2025/03/07
+CL-1114,Hugo ,Desmet,hugo.desmet@courrier.example,0499 55 77 97,,MONS,French,2022-10-23,newsletter,Sécurité,Yes,10-01-2025
+CL-1115,SANNE,Desmet,sanne.desmet@post.example,0499 55 42 68,5000,namur,French,07/02/2023,event,Beginner guide,Oui,
+CL-1116,Manon,Renard,manon.renard2@post.example,+32499556844,1200,Woluwe-Saint-Lambert,fr,08/05/2023,webinar,Sécurité,Oui,2024-11-29
+CL-1117,Emma ,LEJEUNE,emma.lejeune@webmail.example,,1800,VILVOORDE,Néerlandais,2024-05-20,Webinar,Getting started,yes,
+CL-1118,an,AERTS,an.aerts@post.example,0499/55.91.99,1000,Bruxelles,Dutch,23/09/2022,Tel,Getting started,Oui,
+CL-1119,Maxime,Lejeune,maxime.lejeune@webmail.example,,1348,LLN,fr,2025/03/16,Web-conf,Tax,Yes,
+CL-1120,Nora,Petit,nora.petit@mail.example,,1040,,francais,10-02-2025,Website,Investissement,Oui,
+CL-1121,DAAN,Kaya,daan.kaya@mail.example,0499 55 75 51,5000,namur,Fr,10/11/2023,WEBINAR,investing,Yes,2024-04-11
+CL-1122,AYA,Lemaire,aya.lemaire@webmail.example,0499 55 44 08,1080,,EN,2023-10-17,Event,Getting started,,2023-10-19
+CL-1123, Hugo  ,Goossens,hugo.goossens@post.example,0499 55 84 02,1200,Woluwe,NL,19-10-2024,Evenement,securite,,22/02/2025
+CL-1124, Lotte  ,Lecomte,LOTTE.LECOMTE@COURRIER.EXAMPLE,0499557001,1190,forest,Français,2025-01-05,Lettre d'info,Débuter,,2025-02-01
+CL-1125,laura,BOGAERT,laura.bogaert@mail.example,0499 55 52 17,7500,DOORNIK,FR,2025-01-22,webinar,Bases,Oui,21/03/2025
+CL-1126,Tom,Evrard,tom.evrard@mail.example,,B-1000,Brussels,French,2022-06-14,newsletter,Getting started,N,2022-06-15
+CL-1127,Eva,jadot,eva.jadot@post.example,0499558029,4000,Liège,French,2024-06-11,phone line,Investing,,
+CL-1128,Jef,Delvaux,jef.delvaux@inbox.example,0499554824,9000,Gent,Nederlands,2023-12-16,Web-conf,Investissement,OK,
+CL-1129,Benoît,Denis,benoit.denis@courrier.example,0499 55 67 99,1500,Halle,Néerlandais,2022-09-30,Web form,Arnaques,,12/10/2022
+CL-1130,mathieu,lecomte,mathieu.lecomte@courrier.example,,1180,uccle,fr,2022-08-24,site,Investissement,,
+CL-1131,wout,Leroy,Wout.leroy@mail.example,0499558132,1000,BRUXELLES,Anglais,08-03-2022,Web form,fiscalite,Oui,
+CL-1132,Benoît,Simon,benoit.simon@courrier.example,0499 55 30 20,1300,Wavre,FR,2025-02-01,Salon,Getting started,,
+CL-1133,Charlotte,MICHIELS,charlotte.michiels@mail.example,,1050,ixelles,francais,,Web-conf,Débuter,OK,11-02-2024
+CL-1134,MEHDI,JACOBS,,0499/55.95.01,7000,Mons,fr,25-04-2024,Tel,securite,Yes,
+CL-1135,Nathan,Fontaine,nathan.fontaine@mail.example,+32499550982,9000,Gent,NL,28-06-2024,WEBINAR,Scams,No,11/08/2024
+CL-1136,Benoît ,Evrard,BENOIT.EVRARD@MAIL.EXAMPLE,,1300,Wavre,fr,28/12/2022,Formulaire,Débuter,yes,
+CL-1137,nathan,VERMEULEN,Nathan.vermeulen@courrier.example,,8000,brugge,Néerlandais,2025-01-10,event,,yes,2025-02-16
+CL-1138,Ines ,Aerts,ines.aerts@webmail.example,0499 55 70 25,,Namur,Français,21/03/2023,Salon,investing,OK,2023/09/25
+CL-1139,Mehdi,LEROY,MEHDI.LEROY@WEBMAIL.EXAMPLE,+32499556861,1080,molenbeek-saint-jean,Anglais,2024-03-02,NL sign-up,Arnaques,No,2025-02-16
+CL-1140,Pieter,Jadot,pieter.jadot@inbox.example,,1500,halle,Néerlandais,2023-11-21,webinar,securite,,
+CL-1141,Julien,Janssens,julien.janssens@mail.example,0499550806,B-9000,Gent,,,Website,investing,1,2024-02-21
+CL-1142,Aline,THIRY,aline.thiry@mail.example,0499551497,1040,Etterbeek,fr,2023-12-29,Web form,investing,,2025-01-12
+CL-1143,Sanne,De Clercq,sanne.declercq@courrier.example,0032 499 55 27 26,1000,Bruxelles,Nederlands,2024-05-25,WEBINAR,Investing,,2024-06-15
+CL-1144,clara,jadot,clara.jadot@mail.example,,1070,,Français,04/11/2022,Webinar,securite,,
+CL-1145,Quentin,WOUTERS,quentin.wouters@webmail.example,+32499557519,7500,tournai,Anglais,16-01-2023,Newsletter,Arnaques,,2024-05-17
+CL-1146,Fatima ,Kaya,fatima.kaya2@inbox.example,,1060,SINT-GILLIS,EN,22/03/2024,site,fiscalite,,
+CL-1147,Emma,thiry,emma.thiry2@mail.example,0499554779,B-1200,woluwe-saint-lambert,fr,26/05/2024,webinar,investing,1,10/07/2024
+CL-1148,Jef,Maes,jef.maes@webmail.example,0032 499 55 32 49,B-1060,saint-gilles,Français,2023-12-31,NL sign-up,Bases,,
+CL-1149,Camille ,Maes,camille.maes@inbox.example,0499551723,1180,Ukkel,francais,05/08/2024,site,,Oui,
+CL-1150,AYA,Peeters ,aya.peeters@courrier.example,0499/55.95.72,1400,Nivelles,Fr,2023-04-09,WEBINAR,,,
+CL-1151,Femke,Yilmaz,femke.yilmaz@inbox.example,0499555129,3500,HASSELT,francais,2023-07-12,webinar,Arnaques,,
+CL-1152,Maxime,Lejeune,maxime.lejeune@webmail.example,,1348,Louvain-la-Neuve ,fr,2025-03-16,Webinaire,Taxes,,
+CL-1153,Charlotte,Van Damme,charlotte.vandamme@courrier.example,0499/55.48.14,1060,SAINT-GILLES,en,06/01/2023,Salon,Investing,,2024-06-16
+CL-1154,Léa,Marchal,lea.marchal@mail.example,+32499550071,1190,Forest,English,2022-05-04,Ligne téléphonique,fiscalite,No,
+CL-1155,noor,Henry,noor.henry@post.example,+32 (0)499 55 92 42,,Forest,Français,01/05/2024,site,Bases,0,

@@ -1,0 +1,13 @@
+/// Professional context based on a real internship at Cryptobel. Public reconstruction using fictitious data: no real person appears in this project.
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+
+	annotation Disclosure = Fictitious data - no real person
+
+ref table Clients
+ref table QualityChecks
+ref table RowCounts
+ref table CleaningLog

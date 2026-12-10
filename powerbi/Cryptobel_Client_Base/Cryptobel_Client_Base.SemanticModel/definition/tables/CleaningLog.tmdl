@@ -1,0 +1,37 @@
+table CleaningLog
+	lineageTag: d667099a-e824-5f23-be30-d29e9d6317b1
+
+	column Step
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Step
+		lineageTag: 134d53c8-81be-5aa2-8169-e8f7de0b0b0b
+
+	column Rule
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Rule
+		lineageTag: 7c06b908-a09b-5ad6-8820-cda3dc76dedf
+
+	column Lines
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Lines
+		lineageTag: b0b55205-fef0-5d7e-9cf6-48584e69b17d
+
+	column Action
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Action
+		lineageTag: 8ff6c1c2-ab29-5015-a1f4-c2bcda2e3d8d
+
+	partition CleaningLog = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "CleaningLog.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    EmptyToNull = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"Step", Int64.Type}, {"Rule", type text}, {"Lines", Int64.Type}, {"Action", type text}}, "en-US")
+				in
+				    Typed

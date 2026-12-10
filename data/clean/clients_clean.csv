@@ -1,0 +1,1019 @@
+client_id,first_name,last_name,email,email_valid,phone,phone_valid,postcode,city,region,language,source,interest,consent,signup_date,signup_month,signup_quarter,last_contact_date,months_since_contact,contact_recency,filled_fields,duplicate_lines_merged,segment
+CL-0001,Manon,HERMANS,manon.hermans@courrier.example,1,+32499551344,1,4000,Liège,Wallonia,FR,Webinar,Security and scams,Yes,2024-05-10,2024-05,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0002,Chloé,CLAES,chloe.claes@courrier.example,1,+32499559731,1,1348,Louvain-la-Neuve,Wallonia,EN,Webinar,Security and scams,Yes,2023-11-28,2023-11,2023 Q4,2024-07-17,8,2 6 to 12 months,8,1,1 Email ready
+CL-0003,Léa,CARLIER,lea.carlier@inbox.example,1,+32499550380,1,1348,Louvain-la-Neuve,Wallonia,FR,Event,Getting started,No,2022-06-11,2022-06,2022 Q2,2022-11-08,28,3 Over 12 months,8,0,5 Do not contact
+CL-0005,Julien,NGUYEN,julien.nguyen@inbox.example,1,+32499558046,1,1180,Uccle,Brussels,NL,Event,Investing,Yes,2025-03-05,2025-03,2025 Q1,2025-03-22,0,1 Under 6 months,8,0,1 Email ready
+CL-0006,Yassine,EL AMRANI,yassine.elamrani@mail.example,1,+32499554497,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Event,Security and scams,Unknown,2022-08-12,2022-08,2022 Q3,2023-06-27,21,3 Over 12 months,7,0,2 Ask for consent
+CL-0007,Manon,DUBOIS,manon.dubois@mail.example,1,+32499552948,1,1180,Uccle,Brussels,EN,Webinar,Security and scams,Unknown,2022-09-18,2022-09,2022 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0008,Marie,LEMAIRE,marie.lemaire@courrier.example,1,+32499558912,1,1000,Bruxelles,Brussels,FR,Website form,Investing,Yes,2024-09-03,2024-09,2024 Q3,2024-10-07,5,1 Under 6 months,8,0,1 Email ready
+CL-0009,Femke,HUBERT,femke.hubert@mail.example,1,+32499557210,1,9300,Aalst,Flanders,EN,Newsletter,Getting started,Yes,2023-12-13,2023-12,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0010,Kevin,FRANÇOIS,kevin.francois@post.example,1,+32499557441,1,1040,Etterbeek,Brussels,NL,Newsletter,Getting started,Yes,2023-01-25,2023-01,2023 Q1,2024-03-22,12,3 Over 12 months,8,0,1 Email ready
+CL-0011,Wout,NOËL,wout.noel@inbox.example,1,+32499555141,1,1800,Vilvoorde,Flanders,NL,Event,Security and scams,Unknown,2022-07-27,2022-07,2022 Q3,2024-04-24,11,2 6 to 12 months,7,0,2 Ask for consent
+CL-0012,Eva,MARTIN,eva.martin@webmail.example,1,+32499550839,1,6000,Charleroi,Wallonia,FR,Webinar,Taxes,No,2025-01-14,2025-01,2025 Q1,2025-03-31,0,1 Under 6 months,8,0,5 Do not contact
+CL-0014,David,DUPONT,david.dupont@mail.example,1,+32499556690,1,1070,Anderlecht,Brussels,FR,Webinar,Taxes,Yes,2023-12-20,2023-12,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0015,Lies,YILMAZ,lies.yilmaz@mail.example,1,+32499554562,1,3500,Hasselt,Flanders,NL,Website form,Investing,Yes,2025-01-19,2025-01,2025 Q1,2025-03-21,0,1 Under 6 months,8,0,1 Email ready
+CL-0016,Nicolas,BENALI,nicolas.benali@post.example,1,+32499550915,1,1200,Woluwe-Saint-Lambert,Brussels,EN,Newsletter,Security and scams,Unknown,2024-12-04,2024-12,2024 Q4,2025-02-18,1,1 Under 6 months,7,2,2 Ask for consent
+CL-0017,Marie,BERTRAND,,0,+32499553496,1,1030,Schaerbeek,Brussels,FR,Website form,Getting started,Yes,2024-12-21,2024-12,2024 Q4,2025-02-28,1,1 Under 6 months,7,0,3 Phone follow-up
+CL-0018,Mehdi,LEJEUNE,mehdi.lejeune@post.example,1,+32499553988,1,1180,Uccle,Brussels,Unknown,Event,Getting started,Yes,2024-06-20,2024-06,2024 Q2,,,4 Never contacted,6,0,1 Email ready
+CL-0019,Emma,BERTRAND,emma.bertrand@webmail.example,1,+32499554036,1,1000,Bruxelles,Brussels,NL,Event,Security and scams,No,2023-11-09,2023-11,2023 Q4,,,4 Never contacted,7,0,5 Do not contact
+CL-0020,Charlotte,EVRARD,,0,+32499558288,1,1040,Etterbeek,Brussels,FR,Event,Getting started,Yes,2023-12-21,2023-12,2023 Q4,2023-12-24,15,3 Over 12 months,7,1,3 Phone follow-up
+CL-0021,Aline,GÉRARD,aline.gerard@webmail.example,1,+32499553354,1,2800,Mechelen,Flanders,NL,Newsletter,Taxes,Yes,2022-06-05,2022-06,2022 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0022,Mehdi,WOUTERS,mehdi.wouters@post.example,1,,0,1070,Anderlecht,Brussels,FR,Phone line,Getting started,Yes,2023-04-20,2023-04,2023 Q2,2023-07-24,20,3 Over 12 months,7,0,1 Email ready
+CL-0024,Charlotte,LEJEUNE,charlotte.lejeune@post.example,1,+32499558832,1,1200,Woluwe-Saint-Lambert,Brussels,NL,Website form,Unknown,Yes,2023-03-12,2023-03,2023 Q1,,,4 Never contacted,6,0,1 Email ready
+CL-0025,Léa,JADOT,lea.jadot@post.example,1,+32499550919,1,2000,Antwerpen,Flanders,NL,Webinar,Security and scams,Yes,2024-09-16,2024-09,2024 Q3,2024-12-31,2,1 Under 6 months,8,1,1 Email ready
+CL-0026,Jef,DUBOIS,jef.dubois@webmail.example,1,+32499551242,1,1060,Saint-Gilles,Brussels,FR,Event,Getting started,Unknown,2024-08-09,2024-08,2024 Q3,2024-09-08,6,2 6 to 12 months,7,2,2 Ask for consent
+CL-0027,Jonas,VAN DAMME,jonas.vandamme@inbox.example,1,,0,6700,Arlon,Wallonia,FR,Phone line,Investing,Yes,2023-11-29,2023-11,2023 Q4,2025-03-01,0,1 Under 6 months,7,0,1 Email ready
+CL-0028,Elise,CARLIER,elise.carlier@inbox.example,1,,0,9000,Gent,Flanders,NL,Newsletter,Investing,Yes,2023-11-14,2023-11,2023 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0029,Eva,DUBOIS,eva.dubois@post.example,1,+32499552363,1,1190,Forest,Brussels,FR,Event,Investing,Unknown,2024-03-07,2024-03,2024 Q1,2024-06-25,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0030,Tom,GÉRARD,tom.gerard@post.example,1,,0,1060,Saint-Gilles,Brussels,Unknown,Phone line,Getting started,Yes,2023-06-26,2023-06,2023 Q2,,,4 Never contacted,5,0,1 Email ready
+CL-0031,Wout,DE SMET,wout.desmet2@post.example,1,+32499554217,1,1000,Bruxelles,Brussels,FR,Webinar,Getting started,Unknown,2024-06-19,2024-06,2024 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0032,Manon,LAMBERT,,0,+32499559187,1,4000,Liège,Wallonia,FR,Website form,Security and scams,Yes,2023-01-22,2023-01,2023 Q1,2023-04-23,23,3 Over 12 months,7,0,3 Phone follow-up
+CL-0033,Emma,JADOT,emma.jadot@courrier.example,1,+32499552834,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Webinar,Getting started,Yes,2023-07-12,2023-07,2023 Q3,2023-07-31,20,3 Over 12 months,8,0,1 Email ready
+CL-0034,Thomas,DELVAUX,thomas.delvaux@inbox.example,1,+32499556243,1,1300,Wavre,Wallonia,FR,Webinar,Investing,Yes,2022-12-05,2022-12,2022 Q4,2023-09-01,18,3 Over 12 months,8,1,1 Email ready
+CL-0035,Aline,COLLIN,,0,+32499554234,1,7500,Tournai,Wallonia,FR,Phone line,Security and scams,No,2023-10-16,2023-10,2023 Q4,,,4 Never contacted,6,0,5 Do not contact
+CL-0037,Julien,JANSSENS,julien.janssens@post.example,1,+32499557435,1,9000,Gent,Flanders,NL,Phone line,Investing,Yes,2022-12-14,2022-12,2022 Q4,2022-12-17,27,3 Over 12 months,8,0,1 Email ready
+CL-0038,Mathieu,LECOMTE,mathieu.lecomte@post.example,1,+32499554187,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Phone line,Security and scams,Yes,2023-08-30,2023-08,2023 Q3,2023-10-06,17,3 Over 12 months,8,0,1 Email ready
+CL-0039,Hugo,LAMBERT,hugo.lambert@post.example,1,,0,1400,Nivelles,Wallonia,FR,Webinar,Getting started,Unknown,2024-08-01,2024-08,2024 Q3,2024-09-30,5,1 Under 6 months,6,0,2 Ask for consent
+CL-0040,Koen,RENARD,koen.renard@mail.example,1,+32499550795,1,1040,Etterbeek,Brussels,FR,Website form,Investing,Yes,2023-01-07,2023-01,2023 Q1,2024-02-22,13,3 Over 12 months,8,0,1 Email ready
+CL-0042,Céline,NGUYEN,celine.nguyen@post.example,1,+32499557140,1,7500,Tournai,Wallonia,FR,Webinar,Investing,Yes,2022-01-19,2022-01,2022 Q1,2025-02-15,1,1 Under 6 months,8,1,1 Email ready
+CL-0044,Kevin,DUBOIS,kevin.dubois2@webmail.example,1,+32499553492,1,1180,Uccle,Brussels,NL,Newsletter,Getting started,Unknown,2022-11-28,2022-11,2022 Q4,2024-05-27,10,2 6 to 12 months,7,0,2 Ask for consent
+CL-0045,Mathieu,MICHIELS,mathieu.michiels@courrier.example,1,+32499555310,1,1180,Uccle,Brussels,FR,Website form,Taxes,Yes,2024-03-01,2024-03,2024 Q1,2024-03-16,12,3 Over 12 months,8,1,1 Email ready
+CL-0046,Koen,ADAM,koen.adam@webmail.example,1,+32499553545,1,8000,Brugge,Flanders,NL,Website form,Unknown,No,2023-04-02,2023-04,2023 Q2,2025-01-12,2,1 Under 6 months,7,0,5 Do not contact
+CL-0047,Noor,MARTIN,noor.martin@courrier.example,1,+32499555433,1,3000,Leuven,Flanders,FR,Event,Investing,Unknown,2023-02-03,2023-02,2023 Q1,2023-04-24,23,3 Over 12 months,7,0,2 Ask for consent
+CL-0048,Inès,EVRARD,ines.evrard@mail.example,1,+32499555027,1,9300,Aalst,Flanders,NL,Website form,Investing,Unknown,2022-01-22,2022-01,2022 Q1,2024-07-14,8,2 6 to 12 months,7,1,2 Ask for consent
+CL-0049,Simon,GÉRARD,simon.gerard@inbox.example,1,+32499551791,1,1348,Louvain-la-Neuve,Wallonia,FR,Phone line,Investing,Yes,2024-06-21,2024-06,2024 Q2,2024-08-29,7,2 6 to 12 months,8,0,1 Email ready
+CL-0050,Mehdi,CHARLIER,mehdi.charlier@courrier.example,1,+32499551897,1,2000,Antwerpen,Flanders,NL,Webinar,Security and scams,Unknown,2023-11-23,2023-11,2023 Q4,2024-07-27,8,2 6 to 12 months,7,0,2 Ask for consent
+CL-0051,Ines,GOOSSENS,ines.goossens2@courrier.example,1,+32499552117,1,2000,Antwerpen,Flanders,NL,Newsletter,Getting started,Yes,2023-11-22,2023-11,2023 Q4,2024-02-24,13,3 Over 12 months,8,0,1 Email ready
+CL-0052,Wout,SIMON,wout.simon@mail.example,1,+32499550964,1,1030,Schaerbeek,Brussels,Unknown,Webinar,Getting started,Unknown,2023-02-20,2023-02,2023 Q1,2023-02-20,25,3 Over 12 months,6,0,2 Ask for consent
+CL-0053,Bram,AERTS,bram.aerts@courrier.example,1,+32499557375,1,5000,Namur,Wallonia,FR,Website form,Investing,Yes,2024-11-03,2024-11,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0055,Laura,HERMANS,laura.hermans@mail.example,1,+32499556806,1,1060,Saint-Gilles,Brussels,Unknown,Phone line,Getting started,Yes,2023-12-27,2023-12,2023 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0056,Lotte,AERTS,lotte.aerts@courrier.example,1,+32499557442,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Newsletter,Taxes,No,2024-01-22,2024-01,2024 Q1,2024-02-05,13,3 Over 12 months,8,0,5 Do not contact
+CL-0057,David,RENARD,david.renard@courrier.example,1,+32499559384,1,1080,Molenbeek-Saint-Jean,Brussels,Unknown,Webinar,Security and scams,Yes,2025-01-19,2025-01,2025 Q1,2025-02-16,1,1 Under 6 months,7,0,1 Email ready
+CL-0058,Hugo,DESMET,hugo.desmet@post.example,1,+32499552609,1,1000,Bruxelles,Brussels,NL,Newsletter,Getting started,Yes,2024-09-19,2024-09,2024 Q3,2025-01-31,1,1 Under 6 months,8,0,1 Email ready
+CL-0059,David,THIRY,david.thiry@webmail.example,1,+32499554228,1,1030,Schaerbeek,Brussels,FR,Newsletter,Investing,Yes,2022-10-12,2022-10,2022 Q4,,,4 Never contacted,7,2,1 Email ready
+CL-0060,Jef,CARLIER,jef.carlier@courrier.example,1,+32499556040,1,1050,Ixelles,Brussels,EN,Website form,Unknown,Yes,2024-07-04,2024-07,2024 Q3,2024-12-08,3,1 Under 6 months,7,0,1 Email ready
+CL-0061,Pauline,WOUTERS,,0,+32499550518,1,1190,Forest,Brussels,Unknown,Event,Unknown,Yes,2024-04-11,2024-04,2024 Q2,2024-09-26,6,2 6 to 12 months,5,0,3 Phone follow-up
+CL-0062,Nora,WILLEMS,nora.willems@courrier.example,1,+32499551844,1,1300,Wavre,Wallonia,FR,Newsletter,Getting started,Yes,2024-10-01,2024-10,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0064,Chloé,LAMBERT,chloe.lambert@mail.example,1,+32499551554,1,6700,Arlon,Wallonia,FR,Phone line,Security and scams,No,2024-06-15,2024-06,2024 Q2,2025-01-17,2,1 Under 6 months,8,0,5 Do not contact
+CL-0067,Wout,RENARD,wout.renard@courrier.example,1,+32499557696,1,9300,Aalst,Flanders,NL,Newsletter,Security and scams,Unknown,2023-08-30,2023-08,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0068,Antoine,SIMON,antoine.simon@post.example,1,,0,1190,Forest,Brussels,NL,Website form,Security and scams,No,2024-03-19,2024-03,2024 Q1,2025-01-11,2,1 Under 6 months,7,0,5 Do not contact
+CL-0069,Julien,MASSART,julien.massart@mail.example,1,+32499550754,1,1190,Forest,Brussels,EN,Webinar,Getting started,Yes,2025-02-23,2025-02,2025 Q1,2025-02-25,1,1 Under 6 months,8,1,1 Email ready
+CL-0070,Amélie,HADDAD,amelie.haddad@courrier.example,1,,0,1300,Wavre,Wallonia,FR,Webinar,Taxes,Unknown,2024-07-31,2024-07,2024 Q3,2025-01-31,1,1 Under 6 months,6,0,2 Ask for consent
+CL-0071,Olivier,LAMBERT,olivier.lambert@post.example,1,+32499559759,1,4000,Liège,Wallonia,FR,Event,Getting started,Yes,2022-10-31,2022-10,2022 Q4,,,4 Never contacted,7,1,1 Email ready
+CL-0072,Laura,PAUWELS,laura.pauwels@courrier.example,1,+32499556061,1,8000,Brugge,Flanders,NL,Webinar,Taxes,Yes,2023-02-27,2023-02,2023 Q1,2024-10-29,5,1 Under 6 months,8,2,1 Email ready
+CL-0073,Camille,JADOT,camille.jadot@webmail.example,1,+32499551452,1,6000,Charleroi,Wallonia,FR,Event,Getting started,Unknown,2024-04-13,2024-04,2024 Q2,2024-10-16,5,1 Under 6 months,7,0,2 Ask for consent
+CL-0074,Wout,AERTS,wout.aerts2@courrier.example,1,,0,1080,Molenbeek-Saint-Jean,Brussels,FR,Newsletter,Security and scams,Yes,2024-09-03,2024-09,2024 Q3,2025-01-22,2,1 Under 6 months,7,0,1 Email ready
+CL-0075,Emma,KAYA,emma.kaya@mail.example,1,+32499554775,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Security and scams,Unknown,2023-10-22,2023-10,2023 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0076,Nicolas,COLLIN,nicolas.collin@courrier.example,1,+32499558032,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Getting started,No,2024-09-03,2024-09,2024 Q3,,,4 Never contacted,7,1,5 Do not contact
+CL-0077,Tom,PETIT,tom.petit@inbox.example,1,+32499559837,1,1400,Nivelles,Wallonia,Unknown,Webinar,Getting started,Yes,2024-03-25,2024-03,2024 Q1,2024-07-15,8,2 6 to 12 months,7,1,1 Email ready
+CL-0078,Fatima,PAUWELS,fatima.pauwels@mail.example,1,+32499554986,1,9300,Aalst,Flanders,FR,Website form,Security and scams,Yes,2023-10-30,2023-10,2023 Q4,2025-01-27,2,1 Under 6 months,8,0,1 Email ready
+CL-0079,Olivier,LAMBERT,olivier.lambert@inbox.example,1,+32499559455,1,1050,Ixelles,Brussels,NL,Website form,Getting started,Yes,2024-02-08,2024-02,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0080,Eva,LECOMTE,eva.lecomte@webmail.example,1,+32499555544,1,4000,Liège,Wallonia,FR,Webinar,Getting started,Yes,2022-05-14,2022-05,2022 Q2,2024-12-06,3,1 Under 6 months,8,0,1 Email ready
+CL-0082,Charlotte,VERMEULEN,charlotte.vermeulen@courrier.example,1,,0,1000,Bruxelles,Brussels,FR,Website form,Investing,Yes,2022-06-27,2022-06,2022 Q2,,,4 Never contacted,6,2,1 Email ready
+CL-0083,Romain,DESMET,romain.desmet@courrier.example,1,+32499550306,1,9000,Gent,Flanders,NL,Event,Taxes,Yes,2023-09-19,2023-09,2023 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0084,Elise,LEJEUNE,elise.lejeune@inbox.example,1,+32499553055,1,7500,Tournai,Wallonia,FR,Newsletter,Getting started,Yes,2024-04-16,2024-04,2024 Q2,2025-03-15,0,1 Under 6 months,8,0,1 Email ready
+CL-0085,Nora,HADDAD,nora.haddad@inbox.example,1,+32499558815,1,1070,Anderlecht,Brussels,EN,Event,Investing,No,2023-05-16,2023-05,2023 Q2,,,4 Never contacted,7,0,5 Do not contact
+CL-0086,Sanne,LEMAIRE,sanne.lemaire@post.example,1,+32499558359,1,1200,Woluwe-Saint-Lambert,Brussels,EN,Webinar,Security and scams,Unknown,2023-12-26,2023-12,2023 Q4,2024-09-06,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0087,Tom,COLLIN,tom.collin@webmail.example,1,+32499555426,1,3000,Leuven,Flanders,NL,Newsletter,Getting started,Yes,2024-06-01,2024-06,2024 Q2,2025-02-03,1,1 Under 6 months,8,0,1 Email ready
+CL-0088,Aya,DE SMET,,0,+32499552839,1,1500,Halle,Flanders,EN,Website form,Getting started,No,2023-03-14,2023-03,2023 Q1,,,4 Never contacted,6,0,5 Do not contact
+CL-0089,Karim,GOOSSENS,karim.goossens@mail.example,1,+32499555111,1,8000,Brugge,Flanders,NL,Webinar,Investing,No,2023-03-02,2023-03,2023 Q1,2025-02-28,1,1 Under 6 months,8,1,5 Do not contact
+CL-0090,Quentin,ADAM,quentin.adam@webmail.example,1,+32499556956,1,7500,Tournai,Wallonia,FR,Event,Security and scams,Yes,2023-03-29,2023-03,2023 Q1,2023-11-17,16,3 Over 12 months,8,0,1 Email ready
+CL-0091,Fatima,BERTRAND,fatima.bertrand@courrier.example,1,+32499550444,1,5000,Namur,Wallonia,FR,Webinar,Security and scams,Yes,2024-01-16,2024-01,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0092,Wout,YILMAZ,wout.yilmaz@inbox.example,1,+32499558289,1,5000,Namur,Wallonia,FR,Webinar,Getting started,Unknown,2023-09-06,2023-09,2023 Q3,2024-01-08,14,3 Over 12 months,7,0,2 Ask for consent
+CL-0093,Julie,MARCHAL,julie.marchal@inbox.example,1,+32499550109,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Newsletter,Getting started,Yes,2024-11-15,2024-11,2024 Q4,2025-02-12,1,1 Under 6 months,8,0,1 Email ready
+CL-0094,Tom,HENRY,,0,+32499551895,1,2000,Antwerpen,Flanders,NL,Webinar,Security and scams,Yes,2022-07-26,2022-07,2022 Q3,2022-09-24,30,3 Over 12 months,7,2,3 Phone follow-up
+CL-0095,An,WOUTERS,an.wouters@mail.example,1,+32499559018,1,9300,Aalst,Flanders,NL,Website form,Getting started,Yes,2023-02-06,2023-02,2023 Q1,2023-12-24,15,3 Over 12 months,8,0,1 Email ready
+CL-0096,Pauline,YILMAZ,pauline.yilmaz@inbox.example,1,+32499553417,1,2800,Mechelen,Flanders,Unknown,Webinar,Getting started,No,2023-08-30,2023-08,2023 Q3,2024-11-28,4,1 Under 6 months,7,0,5 Do not contact
+CL-0097,Chloé,LAURENT,chloe.laurent@mail.example,1,,0,1200,Woluwe-Saint-Lambert,Brussels,FR,Newsletter,Security and scams,Yes,2024-01-11,2024-01,2024 Q1,2025-02-14,1,1 Under 6 months,7,0,1 Email ready
+CL-0098,Wout,DESMET,wout.desmet@courrier.example,1,+32499558528,1,1050,Ixelles,Brussels,FR,Webinar,Security and scams,Yes,2024-10-12,2024-10,2024 Q4,2024-11-10,4,1 Under 6 months,8,0,1 Email ready
+CL-0099,Wout,DESMET,wout.desmet@mail.example,1,+32499553755,1,5000,Namur,Wallonia,FR,Event,Investing,Yes,2024-09-21,2024-09,2024 Q3,2024-12-06,3,1 Under 6 months,8,0,1 Email ready
+CL-0100,Julien,HUBERT,julien.hubert@webmail.example,1,+32499555075,1,1060,Saint-Gilles,Brussels,EN,Website form,Taxes,Unknown,2024-01-07,2024-01,2024 Q1,2024-06-19,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0101,Yassine,LEROY,yassine.leroy@courrier.example,1,,0,1070,Anderlecht,Brussels,FR,Event,Security and scams,Yes,2025-03-03,2025-03,2025 Q1,2025-03-31,0,1 Under 6 months,7,0,1 Email ready
+CL-0102,Eva,ADAM,eva.adam@inbox.example,1,+32499553800,1,6000,Charleroi,Wallonia,FR,Webinar,Getting started,Yes,2024-04-08,2024-04,2024 Q2,2025-03-19,0,1 Under 6 months,8,0,1 Email ready
+CL-0103,Aya,HERMANS,aya.hermans@inbox.example,1,+32499551638,1,1050,Ixelles,Brussels,FR,Webinar,Investing,Yes,2024-04-28,2024-04,2024 Q2,2024-06-20,9,2 6 to 12 months,8,0,1 Email ready
+CL-0104,Camille,WOUTERS,camille.wouters@inbox.example,1,+32499557265,1,7000,Mons,Wallonia,FR,Newsletter,Investing,Unknown,2024-06-17,2024-06,2024 Q2,2024-10-16,5,1 Under 6 months,7,0,2 Ask for consent
+CL-0105,Léa,PEETERS,lea.peeters@webmail.example,1,,0,1060,Saint-Gilles,Brussels,EN,Event,Security and scams,Yes,2023-11-17,2023-11,2023 Q4,2023-12-21,15,3 Over 12 months,7,0,1 Email ready
+CL-0106,Lies,GOOSSENS,lies.goossens@inbox.example,1,+32499556593,1,9000,Gent,Flanders,NL,Website form,Taxes,Unknown,2024-08-30,2024-08,2024 Q3,2025-03-14,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0107,Jonas,DUMONT,,0,,0,1000,Bruxelles,Brussels,FR,Webinar,Investing,Yes,2022-12-22,2022-12,2022 Q4,2024-05-07,10,2 6 to 12 months,6,0,4 To complete
+CL-0109,Noor,SMETS,,0,+32499550736,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Event,Getting started,Unknown,2024-12-26,2024-12,2024 Q4,2025-03-24,0,1 Under 6 months,6,0,3 Phone follow-up
+CL-0110,Emma,HADDAD,emma.haddad@courrier.example,1,+32499557300,1,5000,Namur,Wallonia,FR,Website form,Investing,Yes,2023-02-04,2023-02,2023 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0111,Kevin,WILLEMS,,0,+32499551900,1,1040,Etterbeek,Brussels,FR,Event,Getting started,Yes,2023-12-22,2023-12,2023 Q4,2024-07-06,8,2 6 to 12 months,7,1,3 Phone follow-up
+CL-0112,Noor,SEGERS,noor.segers@post.example,1,+32499558444,1,1070,Anderlecht,Brussels,EN,Phone line,Getting started,Yes,2024-05-08,2024-05,2024 Q2,2024-10-25,5,1 Under 6 months,8,0,1 Email ready
+CL-0113,Nathan,CLAES,nathan.claes@post.example,1,+32499556154,1,1040,Etterbeek,Brussels,FR,Newsletter,Investing,No,2023-04-01,2023-04,2023 Q2,2025-03-08,0,1 Under 6 months,8,0,5 Do not contact
+CL-0114,Mathieu,GILSON,mathieu.gilson@post.example,1,+32499550087,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Taxes,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-0115,Louis,GOOSSENS,louis.goossens@webmail.example,1,+32499559867,1,4800,Verviers,Wallonia,EN,Phone line,Taxes,Unknown,2023-03-08,2023-03,2023 Q1,2023-12-29,15,3 Over 12 months,7,0,2 Ask for consent
+CL-0116,Sanne,EL AMRANI,sanne.elamrani2@mail.example,1,+32499552220,1,7000,Mons,Wallonia,EN,Newsletter,Security and scams,Unknown,2024-11-01,2024-11,2024 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0117,Camille,CLAES,camille.claes@inbox.example,1,+32499553509,1,1190,Forest,Brussels,NL,Event,Security and scams,Unknown,2022-05-30,2022-05,2022 Q2,2023-03-16,24,3 Over 12 months,7,1,2 Ask for consent
+CL-0118,Charlotte,HUBERT,charlotte.hubert@post.example,1,+32499553694,1,1030,Schaerbeek,Brussels,FR,Phone line,Taxes,Yes,2022-04-27,2022-04,2022 Q2,2024-10-05,5,1 Under 6 months,8,0,1 Email ready
+CL-0120,Quentin,SEGERS,quentin.segers@post.example,1,+32499558207,1,2000,Antwerpen,Flanders,NL,Phone line,Security and scams,Unknown,2023-12-13,2023-12,2023 Q4,2024-04-28,11,2 6 to 12 months,7,0,2 Ask for consent
+CL-0121,Laura,LEJEUNE,laura.lejeune@inbox.example,1,+32499556513,1,1000,Bruxelles,Brussels,NL,Webinar,Security and scams,No,2023-03-31,2023-03,2023 Q1,,,4 Never contacted,7,0,5 Do not contact
+CL-0123,Noor,YILMAZ,noor.yilmaz@webmail.example,1,+32499556010,1,9000,Gent,Flanders,NL,Webinar,Taxes,Unknown,2024-05-01,2024-05,2024 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0124,Yassine,LEMAIRE,yassine.lemaire@courrier.example,1,+32499557287,1,1040,Etterbeek,Brussels,FR,Webinar,Unknown,Yes,2024-12-17,2024-12,2024 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0125,Céline,MARCHAL,celine.marchal@post.example,1,+32499555807,1,1070,Anderlecht,Brussels,FR,Phone line,Getting started,Unknown,2022-05-17,2022-05,2022 Q2,2025-02-08,1,1 Under 6 months,7,0,2 Ask for consent
+CL-0126,Koen,MAES,koen.maes@mail.example,1,,0,1000,Bruxelles,Brussels,EN,Website form,Investing,Unknown,2023-03-17,2023-03,2023 Q1,2024-12-31,2,1 Under 6 months,6,1,2 Ask for consent
+CL-0127,Nicolas,MAES,nicolas.maes@post.example,1,+32499554249,1,4000,Liège,Wallonia,FR,Website form,Getting started,Yes,2024-08-02,2024-08,2024 Q3,2024-11-29,4,1 Under 6 months,8,0,1 Email ready
+CL-0129,Chloé,HADDAD,chloe.haddad@mail.example,1,+32499553165,1,2800,Mechelen,Flanders,NL,Webinar,Taxes,Unknown,2023-11-09,2023-11,2023 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0131,An,BENALI,an.benali@courrier.example,1,+32499557792,1,1040,Etterbeek,Brussels,FR,Phone line,Investing,Yes,2025-01-01,2025-01,2025 Q1,2025-01-09,2,1 Under 6 months,8,0,1 Email ready
+CL-0132,Chloé,HADDAD,chloe.haddad@post.example,1,,0,1060,Saint-Gilles,Brussels,FR,Event,Investing,No,2023-07-22,2023-07,2023 Q3,2024-04-23,11,2 6 to 12 months,7,1,5 Do not contact
+CL-0134,Amélie,ADAM,amelie.adam@post.example,1,+32499555290,1,1190,Forest,Brussels,FR,Website form,Security and scams,Yes,2023-04-19,2023-04,2023 Q2,,,4 Never contacted,7,1,1 Email ready
+CL-0135,Romain,WILLEMS,,0,+32499552445,1,8500,Kortrijk,Flanders,NL,Website form,Security and scams,Yes,,,,,,4 Never contacted,5,0,3 Phone follow-up
+CL-0136,Nicolas,AERTS,nicolas.aerts@post.example,1,+32499551464,1,5000,Namur,Wallonia,FR,Website form,Security and scams,Yes,2022-10-02,2022-10,2022 Q4,2024-11-18,4,1 Under 6 months,8,1,1 Email ready
+CL-0137,Eva,KAYA,eva.kaya@mail.example,1,+32499552236,1,6700,Arlon,Wallonia,EN,Newsletter,Security and scams,Yes,2024-06-01,2024-06,2024 Q2,2025-02-18,1,1 Under 6 months,8,0,1 Email ready
+CL-0138,Emma,HADDAD,emma.haddad@mail.example,1,+32499553193,1,7500,Tournai,Wallonia,FR,Website form,Taxes,Yes,2023-08-11,2023-08,2023 Q3,2024-07-25,8,2 6 to 12 months,8,0,1 Email ready
+CL-0139,Julie,EL AMRANI,julie.elamrani@post.example,1,+32499550281,1,1030,Schaerbeek,Brussels,FR,Phone line,Getting started,Yes,2024-02-21,2024-02,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0140,Emma,ADAM,emma.adam@webmail.example,1,+32499550940,1,1060,Saint-Gilles,Brussels,Unknown,Phone line,Getting started,No,2024-09-24,2024-09,2024 Q3,2024-12-13,3,1 Under 6 months,7,0,5 Do not contact
+CL-0141,Fatima,KAYA,fatima.kaya2@inbox.example,1,,0,1060,Saint-Gilles,Brussels,EN,Website form,Taxes,Yes,2024-03-22,2024-03,2024 Q1,,,4 Never contacted,6,1,1 Email ready
+CL-0142,Thomas,DESMET,thomas.desmet@post.example,1,+32499555976,1,1200,Woluwe-Saint-Lambert,Brussels,EN,Webinar,Security and scams,Yes,2022-07-28,2022-07,2022 Q3,2023-03-22,24,3 Over 12 months,8,0,1 Email ready
+CL-0143,Wout,JACOBS,wout.jacobs@courrier.example,1,+32499557682,1,1030,Schaerbeek,Brussels,EN,Event,Security and scams,Unknown,2023-12-03,2023-12,2023 Q4,2024-11-08,4,1 Under 6 months,7,1,2 Ask for consent
+CL-0144,Pierre,VAN DAMME,pierre.vandamme2@webmail.example,1,+32499550659,1,6000,Charleroi,Wallonia,EN,Event,Security and scams,Yes,2024-06-16,2024-06,2024 Q2,2024-07-20,8,2 6 to 12 months,8,0,1 Email ready
+CL-0146,Nicolas,ADAM,nicolas.adam@webmail.example,1,+32499552737,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Website form,Security and scams,No,2024-06-20,2024-06,2024 Q2,,,4 Never contacted,7,0,5 Do not contact
+CL-0147,Lotte,DUMONT,lotte.dumont@post.example,1,+32499552185,1,1050,Ixelles,Brussels,FR,Webinar,Security and scams,Yes,2024-10-18,2024-10,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0149,Eva,HUBERT,eva.hubert@mail.example,1,+32499552696,1,8000,Brugge,Flanders,Unknown,Webinar,Getting started,Unknown,2024-08-18,2024-08,2024 Q3,,,4 Never contacted,5,0,2 Ask for consent
+CL-0150,Léa,PAUWELS,lea.pauwels@webmail.example,1,+32499551759,1,1040,Etterbeek,Brussels,FR,Phone line,Security and scams,Yes,2023-02-15,2023-02,2023 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0151,David,DE CLERCQ,david.declercq@inbox.example,1,+32499559072,1,1050,Ixelles,Brussels,NL,Event,Getting started,Yes,2022-07-02,2022-07,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0152,Pierre,ADAM,pierre.adam@mail.example,1,+32499551193,1,1190,Forest,Brussels,FR,Phone line,Taxes,No,2023-02-22,2023-02,2023 Q1,,,4 Never contacted,7,2,5 Do not contact
+CL-0153,Wout,PAUWELS,wout.pauwels@post.example,1,+32499557906,1,1030,Schaerbeek,Brussels,FR,Event,Security and scams,Unknown,2024-05-30,2024-05,2024 Q2,2024-06-29,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0154,Eva,WILLEMS,eva.willems@mail.example,1,+32499552514,1,1500,Halle,Flanders,NL,Webinar,Getting started,Yes,2023-04-13,2023-04,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0155,Céline,CHARLIER,,0,+32499554107,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Website form,Investing,No,2022-12-07,2022-12,2022 Q4,2024-10-11,5,1 Under 6 months,7,1,5 Do not contact
+CL-0156,Karim,DESMET,karim.desmet@inbox.example,1,+32499554090,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Getting started,Yes,2023-04-20,2023-04,2023 Q2,2024-09-19,6,2 6 to 12 months,8,0,1 Email ready
+CL-0157,Marie,SMETS,marie.smets@courrier.example,1,+32499559395,1,1180,Uccle,Brussels,NL,Newsletter,Security and scams,Yes,2022-12-29,2022-12,2022 Q4,2024-08-16,7,2 6 to 12 months,8,0,1 Email ready
+CL-0158,Fatima,ADAM,,0,+32499557575,1,1500,Halle,Flanders,EN,Newsletter,Getting started,Yes,2024-09-12,2024-09,2024 Q3,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0159,Benoît,PEETERS,benoit.peeters@mail.example,1,+32499552418,1,1190,Forest,Brussels,FR,Newsletter,Taxes,Unknown,2023-01-10,2023-01,2023 Q1,2024-12-27,3,1 Under 6 months,7,0,2 Ask for consent
+CL-0161,Fatima,THIRY,fatima.thiry@mail.example,1,+32499550770,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Event,Getting started,Yes,2024-04-27,2024-04,2024 Q2,2024-11-08,4,1 Under 6 months,8,0,1 Email ready
+CL-0162,Sarah,HADDAD,sarah.haddad@webmail.example,1,,0,1190,Forest,Brussels,NL,Newsletter,Getting started,No,2022-12-26,2022-12,2022 Q4,,,4 Never contacted,6,0,5 Do not contact
+CL-0163,Aya,DESMET,aya.desmet@post.example,1,+32499553761,1,1040,Etterbeek,Brussels,FR,Newsletter,Security and scams,Yes,2025-02-15,2025-02,2025 Q1,2025-03-03,0,1 Under 6 months,8,0,1 Email ready
+CL-0164,Kevin,MARCHAL,kevin.marchal@webmail.example,1,+32499554151,1,1400,Nivelles,Wallonia,FR,Webinar,Getting started,Yes,2024-03-21,2024-03,2024 Q1,2025-03-26,0,1 Under 6 months,8,0,1 Email ready
+CL-0165,Léa,KAYA,,0,+32499550324,1,1180,Uccle,Brussels,FR,Webinar,Investing,Unknown,2022-03-18,2022-03,2022 Q1,2024-07-24,8,2 6 to 12 months,6,0,3 Phone follow-up
+CL-0166,Olivier,JACOBS,olivier.jacobs@inbox.example,1,+32499555640,1,1190,Forest,Brussels,FR,Website form,Security and scams,Yes,2024-03-19,2024-03,2024 Q1,2025-01-09,2,1 Under 6 months,8,0,1 Email ready
+CL-0167,Camille,DE CLERCQ,,0,+32499551330,1,4800,Verviers,Wallonia,FR,Newsletter,Security and scams,Unknown,2024-02-03,2024-02,2024 Q1,,,4 Never contacted,5,0,3 Phone follow-up
+CL-0168,Jef,WOUTERS,jef.wouters@courrier.example,1,+32499553157,1,4800,Verviers,Wallonia,FR,Phone line,Getting started,Yes,2023-10-14,2023-10,2023 Q4,2025-01-28,2,1 Under 6 months,8,0,1 Email ready
+CL-0169,Elise,MASSART,elise.massart@mail.example,1,+32499550099,1,1190,Forest,Brussels,NL,Phone line,Getting started,No,2023-05-30,2023-05,2023 Q2,,,4 Never contacted,7,0,5 Do not contact
+CL-0170,Koen,DESMET,koen.desmet@inbox.example,1,+32499559026,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Newsletter,Security and scams,Yes,2024-07-15,2024-07,2024 Q3,,,4 Never contacted,7,1,1 Email ready
+CL-0171,Olivier,GÉRARD,olivier.gerard@webmail.example,1,,0,1190,Forest,Brussels,FR,Phone line,Security and scams,Yes,2024-10-04,2024-10,2024 Q4,2024-11-03,4,1 Under 6 months,7,0,1 Email ready
+CL-0172,Pierre,DUPONT,pierre.dupont@mail.example,1,,0,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Getting started,Yes,2025-02-25,2025-02,2025 Q1,,,4 Never contacted,6,0,1 Email ready
+CL-0173,Julien,CLAES,julien.claes@post.example,1,,0,1200,Woluwe-Saint-Lambert,Brussels,FR,Website form,Security and scams,Yes,2022-07-31,2022-07,2022 Q3,2022-12-09,27,3 Over 12 months,7,0,1 Email ready
+CL-0174,Thomas,HENRY,thomas.henry@inbox.example,1,+32499555748,1,1300,Wavre,Wallonia,FR,Newsletter,Getting started,No,2022-11-29,2022-11,2022 Q4,2024-09-18,6,2 6 to 12 months,8,0,5 Do not contact
+CL-0175,Tom,MARTIN,tom.martin@post.example,1,+32499552476,1,8000,Brugge,Flanders,FR,Website form,Security and scams,Unknown,2024-01-09,2024-01,2024 Q1,2024-06-25,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0176,Pieter,DE CLERCQ,,0,+32499551634,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Investing,Unknown,2022-11-19,2022-11,2022 Q4,,,4 Never contacted,5,0,3 Phone follow-up
+CL-0177,Wout,DELVAUX,wout.delvaux@inbox.example,1,,0,1040,Etterbeek,Brussels,FR,Webinar,Unknown,No,2024-05-05,2024-05,2024 Q2,2024-11-22,4,1 Under 6 months,6,0,5 Do not contact
+CL-0178,Romain,CHARLIER,,0,+32499556090,1,1180,Uccle,Brussels,NL,Website form,Getting started,Yes,2022-08-01,2022-08,2022 Q3,2022-10-21,29,3 Over 12 months,7,0,3 Phone follow-up
+CL-0179,Charlotte,FONTAINE,charlotte.fontaine@webmail.example,1,+32499555561,1,1500,Halle,Flanders,FR,Newsletter,Security and scams,Unknown,2023-11-23,2023-11,2023 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0180,Antoine,GOOSSENS,antoine.goossens@post.example,1,+32499557982,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Security and scams,Yes,2024-09-10,2024-09,2024 Q3,2024-10-27,5,1 Under 6 months,8,0,1 Email ready
+CL-0181,Mathieu,BERTRAND,mathieu.bertrand@inbox.example,1,+32499556473,1,1400,Nivelles,Wallonia,FR,Webinar,Security and scams,Yes,2023-02-07,2023-02,2023 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0182,Emma,VERMEULEN,,0,+32499558903,1,1400,Nivelles,Wallonia,FR,Website form,Taxes,Yes,2023-10-20,2023-10,2023 Q4,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0183,Sanne,BERTRAND,sanne.bertrand@inbox.example,1,,0,1180,Uccle,Brussels,FR,Webinar,Taxes,Yes,2022-04-08,2022-04,2022 Q2,2024-08-02,7,2 6 to 12 months,7,0,1 Email ready
+CL-0184,Yassine,EL AMRANI,yassine.elamrani@webmail.example,1,+32499558974,1,1348,Louvain-la-Neuve,Wallonia,Unknown,Phone line,Unknown,Yes,,,,2025-01-14,2,1 Under 6 months,5,0,1 Email ready
+CL-0185,Amélie,PAUWELS,amelie.pauwels@mail.example,1,+32499550647,1,1180,Uccle,Brussels,FR,Phone line,Getting started,Yes,2024-12-29,2024-12,2024 Q4,2025-02-24,1,1 Under 6 months,8,2,1 Email ready
+CL-0186,Pierre,BOGAERT,pierre.bogaert@mail.example,1,,0,4800,Verviers,Wallonia,FR,Webinar,Investing,Yes,2023-04-14,2023-04,2023 Q2,2023-08-07,19,3 Over 12 months,7,0,1 Email ready
+CL-0187,Aline,CHARLIER,aline.charlier@courrier.example,1,+32499552392,1,1180,Uccle,Brussels,FR,Phone line,Getting started,Unknown,2024-08-28,2024-08,2024 Q3,2025-03-13,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0188,Lucas,DUMONT,lucas.dumont@inbox.example,1,+32499550041,1,1040,Etterbeek,Brussels,EN,Event,Investing,Yes,2024-10-17,2024-10,2024 Q4,2025-01-24,2,1 Under 6 months,8,0,1 Email ready
+CL-0189,Julien,FONTAINE,julien.fontaine@courrier.example,1,+32499551205,1,4800,Verviers,Wallonia,FR,Webinar,Getting started,Unknown,2024-09-26,2024-09,2024 Q3,,,4 Never contacted,6,1,2 Ask for consent
+CL-0190,Louis,EVRARD,louis.evrard@courrier.example,1,+32499550093,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Phone line,Security and scams,Yes,2025-01-01,2025-01,2025 Q1,2025-02-20,1,1 Under 6 months,8,0,1 Email ready
+CL-0191,Inès,MAES,ines.maes@courrier.example,1,+32499554419,1,1180,Uccle,Brussels,FR,Event,Investing,Unknown,2022-07-17,2022-07,2022 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0192,Sanne,ADAM,sanne.adam@courrier.example,1,+32499552333,1,5000,Namur,Wallonia,FR,Newsletter,Investing,Yes,2022-04-14,2022-04,2022 Q2,2024-11-22,4,1 Under 6 months,8,0,1 Email ready
+CL-0193,Tom,LECOMTE,tom.lecomte@post.example,1,+32499555517,1,9000,Gent,Flanders,FR,Webinar,Getting started,Yes,2024-12-25,2024-12,2024 Q4,2025-01-13,2,1 Under 6 months,8,1,1 Email ready
+CL-0194,Pierre,DUPONT,pierre.dupont@webmail.example,1,+32499555645,1,1040,Etterbeek,Brussels,FR,Newsletter,Security and scams,Yes,2024-12-05,2024-12,2024 Q4,2024-12-22,3,1 Under 6 months,8,1,1 Email ready
+CL-0195,An,LAURENT,an.laurent@mail.example,1,+32499552030,1,6700,Arlon,Wallonia,EN,Webinar,Investing,Unknown,2024-11-21,2024-11,2024 Q4,2025-03-31,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0196,Thomas,DELVAUX,thomas.delvaux@post.example,1,+32499554516,1,3000,Leuven,Flanders,FR,Webinar,Getting started,No,2023-04-15,2023-04,2023 Q2,2024-11-17,4,1 Under 6 months,8,0,5 Do not contact
+CL-0197,Mathieu,DUBOIS,mathieu.dubois@mail.example,1,+32499550177,1,5000,Namur,Wallonia,FR,Webinar,Getting started,Yes,2023-07-25,2023-07,2023 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0198,Jonas,GILSON,jonas.gilson@post.example,1,+32499559010,1,1200,Woluwe-Saint-Lambert,Brussels,EN,Webinar,Security and scams,Unknown,2024-05-25,2024-05,2024 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0199,Jonas,LEROY,jonas.leroy@inbox.example,1,,0,1050,Ixelles,Brussels,EN,Webinar,Investing,Yes,2024-04-14,2024-04,2024 Q2,2024-12-31,2,1 Under 6 months,7,0,1 Email ready
+CL-0200,Kevin,DE SMET,kevin.desmet@mail.example,1,+32499552010,1,5000,Namur,Wallonia,Unknown,Phone line,Security and scams,Yes,2022-04-03,2022-04,2022 Q2,2024-01-01,14,3 Over 12 months,7,0,1 Email ready
+CL-0201,Inès,MICHIELS,,0,+32499554949,1,1180,Uccle,Brussels,FR,Newsletter,Unknown,Unknown,2023-04-27,2023-04,2023 Q2,2023-11-08,16,3 Over 12 months,5,0,3 Phone follow-up
+CL-0202,Chloé,LECOMTE,chloe.lecomte@mail.example,1,+32499554624,1,1000,Bruxelles,Brussels,FR,Website form,Investing,Unknown,2023-11-08,2023-11,2023 Q4,2023-12-04,15,3 Over 12 months,7,1,2 Ask for consent
+CL-0203,Quentin,HUBERT,quentin.hubert@post.example,1,+32499552566,1,1190,Forest,Brussels,FR,Newsletter,Getting started,Yes,2022-09-05,2022-09,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0204,Noor,BOGAERT,noor.bogaert@inbox.example,1,+32499552736,1,1060,Saint-Gilles,Brussels,FR,Website form,Investing,Yes,2024-08-30,2024-08,2024 Q3,2025-02-05,1,1 Under 6 months,8,0,1 Email ready
+CL-0205,Chloé,CHARLIER,chloe.charlier@courrier.example,1,+32499558700,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Webinar,Taxes,Yes,2022-06-24,2022-06,2022 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0207,Fatima,GOOSSENS,fatima.goossens@inbox.example,1,,0,1180,Uccle,Brussels,NL,Newsletter,Getting started,Unknown,2024-11-24,2024-11,2024 Q4,,,4 Never contacted,5,0,2 Ask for consent
+CL-0208,Kevin,DUBOIS,kevin.dubois@webmail.example,1,+32499555760,1,1070,Anderlecht,Brussels,FR,Website form,Taxes,Unknown,2023-01-18,2023-01,2023 Q1,2024-05-20,10,2 6 to 12 months,7,0,2 Ask for consent
+CL-0209,Manon,FRANÇOIS,manon.francois@mail.example,1,+32499559568,1,1800,Vilvoorde,Flanders,FR,Newsletter,Security and scams,Yes,2025-01-03,2025-01,2025 Q1,2025-02-22,1,1 Under 6 months,8,0,1 Email ready
+CL-0210,An,JANSSENS,an.janssens@webmail.example,1,,0,9000,Gent,Flanders,NL,Phone line,Getting started,Unknown,2025-01-23,2025-01,2025 Q1,2025-03-17,0,1 Under 6 months,6,0,2 Ask for consent
+CL-0211,Benoît,BERTRAND,benoit.bertrand@webmail.example,1,,0,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Getting started,Yes,2025-01-03,2025-01,2025 Q1,2025-02-13,1,1 Under 6 months,7,0,1 Email ready
+CL-0213,Nathan,HUBERT,nathan.hubert@mail.example,1,+32499551812,1,1000,Bruxelles,Brussels,FR,Webinar,Security and scams,Yes,2023-12-24,2023-12,2023 Q4,2024-03-24,12,3 Over 12 months,8,1,1 Email ready
+CL-0214,Charlotte,KAYA,charlotte.kaya@inbox.example,1,+32499552982,1,6000,Charleroi,Wallonia,FR,Webinar,Investing,Yes,2022-06-28,2022-06,2022 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0216,Daan,PETIT,daan.petit@post.example,1,+32499556539,1,7500,Tournai,Wallonia,FR,Webinar,Investing,No,2024-10-06,2024-10,2024 Q4,2025-02-13,1,1 Under 6 months,8,0,5 Do not contact
+CL-0218,Kevin,GOOSSENS,kevin.goossens@courrier.example,1,,0,4800,Verviers,Wallonia,FR,Newsletter,Security and scams,No,2022-08-11,2022-08,2022 Q3,,,4 Never contacted,6,0,5 Do not contact
+CL-0219,Chloé,CARLIER,chloe.carlier@inbox.example,1,+32499552637,1,1060,Saint-Gilles,Brussels,FR,Website form,Security and scams,Yes,2022-02-15,2022-02,2022 Q1,2022-12-05,27,3 Over 12 months,8,0,1 Email ready
+CL-0220,Emma,PETIT,emma.petit@inbox.example,1,+32499553447,1,7000,Mons,Wallonia,FR,Webinar,Getting started,Yes,2023-05-17,2023-05,2023 Q2,2023-12-08,15,3 Over 12 months,8,0,1 Email ready
+CL-0221,Emma,PAUWELS,emma.pauwels@inbox.example,1,+32499558422,1,1060,Saint-Gilles,Brussels,FR,Website form,Getting started,Unknown,2024-02-10,2024-02,2024 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0222,Fatima,FONTAINE,fatima.fontaine@mail.example,1,+32499554273,1,1070,Anderlecht,Brussels,EN,Webinar,Getting started,Yes,2024-07-19,2024-07,2024 Q3,2024-10-16,5,1 Under 6 months,8,0,1 Email ready
+CL-0223,Simon,GOOSSENS,simon.goossens@webmail.example,1,+32499550157,1,9000,Gent,Flanders,NL,Website form,Investing,Yes,2022-01-19,2022-01,2022 Q1,2023-03-18,24,3 Over 12 months,8,0,1 Email ready
+CL-0224,Sophie,CHARLIER,,0,,0,2000,Antwerpen,Flanders,NL,Website form,Getting started,No,2023-05-10,2023-05,2023 Q2,2023-12-07,15,3 Over 12 months,6,0,5 Do not contact
+CL-0225,Julien,BOGAERT,julien.bogaert@courrier.example,1,+32499557720,1,1000,Bruxelles,Brussels,NL,Webinar,Getting started,No,2023-03-17,2023-03,2023 Q1,2023-10-15,17,3 Over 12 months,8,0,5 Do not contact
+CL-0226,Nora,DE SMET,nora.desmet@inbox.example,1,+32499555202,1,2000,Antwerpen,Flanders,FR,Webinar,Security and scams,Yes,2023-01-31,2023-01,2023 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0227,Nathan,DE CLERCQ,nathan.declercq@mail.example,1,+32499550152,1,6700,Arlon,Wallonia,FR,Webinar,Investing,Yes,2024-02-27,2024-02,2024 Q1,2024-05-06,10,2 6 to 12 months,8,0,1 Email ready
+CL-0228,Benoît,ADAM,benoit.adam@mail.example,1,+32499553373,1,1180,Uccle,Brussels,FR,Webinar,Getting started,Yes,2023-06-05,2023-06,2023 Q2,2025-02-01,1,1 Under 6 months,8,0,1 Email ready
+CL-0229,Pieter,DENIS,pieter.denis@inbox.example,1,+32499550136,1,1040,Etterbeek,Brussels,Unknown,Webinar,Getting started,No,2024-03-15,2024-03,2024 Q1,,,4 Never contacted,6,0,5 Do not contact
+CL-0230,Romain,WILLEMS,romain.willems@post.example,1,+32499559430,1,1000,Bruxelles,Brussels,FR,Phone line,Getting started,Unknown,2023-06-06,2023-06,2023 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0231,Sarah,GOOSSENS,sarah.goossens@webmail.example,1,+32499552881,1,1030,Schaerbeek,Brussels,FR,Event,Taxes,Unknown,2024-09-30,2024-09,2024 Q3,2024-11-10,4,1 Under 6 months,7,0,2 Ask for consent
+CL-0232,Julien,HUBERT,julien.hubert2@webmail.example,1,+32499558002,1,1800,Vilvoorde,Flanders,Unknown,Event,Security and scams,Yes,2024-12-07,2024-12,2024 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0233,Charlotte,MERTENS,charlotte.mertens@post.example,1,+32499555809,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Getting started,No,2024-03-17,2024-03,2024 Q1,2024-05-12,10,2 6 to 12 months,8,0,5 Do not contact
+CL-0234,David,DE SMET,david.desmet@inbox.example,1,+32499551031,1,1180,Uccle,Brussels,NL,Phone line,Taxes,Yes,2023-11-19,2023-11,2023 Q4,2025-02-14,1,1 Under 6 months,8,0,1 Email ready
+CL-0235,Camille,PEETERS,camille.peeters@mail.example,1,+32499552614,1,4000,Liège,Wallonia,FR,Website form,Investing,Unknown,2024-02-03,2024-02,2024 Q1,2024-07-25,8,2 6 to 12 months,7,0,2 Ask for consent
+CL-0236,Pieter,FONTAINE,,0,+32499550611,1,1050,Ixelles,Brussels,Unknown,Event,Getting started,Unknown,2023-10-27,2023-10,2023 Q4,2025-03-21,0,1 Under 6 months,5,0,3 Phone follow-up
+CL-0237,Léa,CARLIER,lea.carlier@post.example,1,+32499557211,1,2000,Antwerpen,Flanders,FR,Website form,Security and scams,Yes,2024-11-23,2024-11,2024 Q4,2024-12-08,3,1 Under 6 months,8,0,1 Email ready
+CL-0238,Sophie,DUPONT,sophie.dupont@inbox.example,1,+32499552060,1,6000,Charleroi,Wallonia,FR,Website form,Security and scams,Yes,2024-11-15,2024-11,2024 Q4,2025-01-31,1,1 Under 6 months,8,0,1 Email ready
+CL-0239,Quentin,DE SMET,,0,+32499555726,1,1080,Molenbeek-Saint-Jean,Brussels,Unknown,Event,Getting started,Yes,2023-06-14,2023-06,2023 Q2,2023-08-06,19,3 Over 12 months,6,0,3 Phone follow-up
+CL-0240,Antoine,PETIT,antoine.petit@inbox.example,1,+32499553734,1,8500,Kortrijk,Flanders,NL,Webinar,Investing,Unknown,2022-06-09,2022-06,2022 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0241,Olivier,DENIS,olivier.denis@courrier.example,1,+32499550052,1,3000,Leuven,Flanders,NL,Event,Security and scams,Unknown,2022-07-14,2022-07,2022 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0242,Jef,MAES,jef.maes@webmail.example,1,+32499553249,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Getting started,Unknown,2023-12-31,2023-12,2023 Q4,,,4 Never contacted,6,1,2 Ask for consent
+CL-0243,Camille,HADDAD,,0,+32499551661,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Investing,Unknown,2024-04-04,2024-04,2024 Q2,2024-12-20,3,1 Under 6 months,6,1,3 Phone follow-up
+CL-0244,Aya,AERTS,aya.aerts@post.example,1,+32499551185,1,2000,Antwerpen,Flanders,NL,Webinar,Getting started,Unknown,2024-04-20,2024-04,2024 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0247,Charlotte,NOËL,charlotte.noel@inbox.example,1,+32499557672,1,6000,Charleroi,Wallonia,FR,Newsletter,Security and scams,Yes,2023-08-24,2023-08,2023 Q3,2024-05-03,10,2 6 to 12 months,8,0,1 Email ready
+CL-0248,Clara,MAES,clara.maes@courrier.example,1,+32499555087,1,4000,Liège,Wallonia,FR,Website form,Security and scams,Yes,2024-02-29,2024-02,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0249,Jonas,HUBERT,jonas.hubert@inbox.example,1,+32499554502,1,1180,Uccle,Brussels,FR,Phone line,Security and scams,Yes,2023-06-12,2023-06,2023 Q2,2024-07-15,8,2 6 to 12 months,8,0,1 Email ready
+CL-0250,Aya,WILLEMS,aya.willems@webmail.example,1,,0,6000,Charleroi,Wallonia,FR,Website form,Taxes,Yes,2023-02-15,2023-02,2023 Q1,,,4 Never contacted,6,1,1 Email ready
+CL-0251,Lotte,MARTIN,lotte.martin@courrier.example,1,+32499553194,1,3000,Leuven,Flanders,NL,Website form,Getting started,Yes,2023-11-05,2023-11,2023 Q4,2024-01-07,14,3 Over 12 months,8,0,1 Email ready
+CL-0252,Ines,BENALI,ines.benali2@courrier.example,1,+32499551410,1,9300,Aalst,Flanders,Unknown,Website form,Security and scams,Yes,2024-04-30,2024-04,2024 Q2,,,4 Never contacted,6,0,1 Email ready
+CL-0253,Céline,YILMAZ,celine.yilmaz@mail.example,1,+32499555012,1,1050,Ixelles,Brussels,FR,Event,Investing,Yes,2023-11-17,2023-11,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0254,Emma,VAN DAMME,,0,+32499559963,1,1200,Woluwe-Saint-Lambert,Brussels,NL,Phone line,Investing,Yes,2024-07-27,2024-07,2024 Q3,2025-03-01,0,1 Under 6 months,7,0,3 Phone follow-up
+CL-0255,Hugo,GÉRARD,hugo.gerard@post.example,1,,0,6700,Arlon,Wallonia,FR,Event,Taxes,Yes,2023-06-19,2023-06,2023 Q2,2024-07-01,8,2 6 to 12 months,7,0,1 Email ready
+CL-0256,Maxime,PETIT,maxime.petit@inbox.example,1,+32499559898,1,7000,Mons,Wallonia,FR,Phone line,Getting started,No,2024-10-15,2024-10,2024 Q4,2025-02-15,1,1 Under 6 months,8,1,5 Do not contact
+CL-0258,Pierre,GOOSSENS,pierre.goossens@webmail.example,1,+32499555731,1,9300,Aalst,Flanders,NL,Phone line,Getting started,Yes,2022-09-02,2022-09,2022 Q3,2023-02-20,25,3 Over 12 months,8,0,1 Email ready
+CL-0260,Mehdi,DUPONT,mehdi.dupont@inbox.example,1,+32499555858,1,1200,Woluwe-Saint-Lambert,Brussels,NL,Phone line,Taxes,Unknown,2025-01-03,2025-01,2025 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0261,Thomas,LEROY,thomas.leroy@webmail.example,1,+32499554633,1,4800,Verviers,Wallonia,FR,Event,Getting started,Yes,2024-05-14,2024-05,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0262,Aya,BENALI,aya.benali@webmail.example,1,+32499559784,1,1180,Uccle,Brussels,NL,Event,Taxes,Yes,2025-01-16,2025-01,2025 Q1,2025-03-07,0,1 Under 6 months,8,0,1 Email ready
+CL-0263,Daan,JACOBS,daan.jacobs@mail.example,1,+32499554878,1,4000,Liège,Wallonia,FR,Website form,Security and scams,Unknown,2024-05-06,2024-05,2024 Q2,2024-08-27,7,2 6 to 12 months,7,0,2 Ask for consent
+CL-0264,Hugo,HENRY,hugo.henry@webmail.example,1,,0,1070,Anderlecht,Brussels,NL,Webinar,Security and scams,Yes,2024-08-24,2024-08,2024 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-0266,Chloé,MARTIN,chloe.martin@courrier.example,1,+32499550018,1,1180,Uccle,Brussels,NL,Newsletter,Investing,Yes,2024-09-07,2024-09,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0267,Camille,HUBERT,camille.hubert@inbox.example,1,+32499553084,1,4000,Liège,Wallonia,FR,Newsletter,Unknown,Yes,2024-10-05,2024-10,2024 Q4,2024-10-12,5,1 Under 6 months,7,0,1 Email ready
+CL-0268,Pierre,RENARD,pierre.renard@mail.example,1,+32499557825,1,1060,Saint-Gilles,Brussels,FR,Website form,Getting started,Yes,2023-01-02,2023-01,2023 Q1,2023-01-21,26,3 Over 12 months,8,0,1 Email ready
+CL-0269,Camille,FRANÇOIS,,0,+32499553433,1,4000,Liège,Wallonia,FR,Phone line,Unknown,Yes,2024-07-10,2024-07,2024 Q3,2024-07-12,8,2 6 to 12 months,6,0,3 Phone follow-up
+CL-0270,Nathan,DE CLERCQ,nathan.declercq@inbox.example,1,+32499558297,1,1050,Ixelles,Brussels,FR,Event,Getting started,Yes,2023-04-21,2023-04,2023 Q2,2023-06-24,21,3 Over 12 months,8,0,1 Email ready
+CL-0271,Lucas,LEJEUNE,lucas.lejeune@post.example,1,+32499555301,1,4800,Verviers,Wallonia,FR,Newsletter,Getting started,No,2023-10-24,2023-10,2023 Q4,2024-06-19,9,2 6 to 12 months,8,1,5 Do not contact
+CL-0275,Louis,HUBERT,louis.hubert@webmail.example,1,+32499552895,1,1000,Bruxelles,Brussels,FR,Webinar,Getting started,Unknown,2023-04-29,2023-04,2023 Q2,2023-10-29,17,3 Over 12 months,7,0,2 Ask for consent
+CL-0276,Céline,JACOBS,celine.jacobs@courrier.example,1,+32499557429,1,5000,Namur,Wallonia,FR,Webinar,Taxes,Yes,2024-05-04,2024-05,2024 Q2,2024-08-14,7,2 6 to 12 months,8,0,1 Email ready
+CL-0277,Pieter,KAYA,pieter.kaya@mail.example,1,+32499558356,1,9300,Aalst,Flanders,EN,Newsletter,Security and scams,Unknown,2023-04-24,2023-04,2023 Q2,2024-08-29,7,2 6 to 12 months,7,0,2 Ask for consent
+CL-0278,Emma,GÉRARD,,0,+32499556537,1,3000,Leuven,Flanders,FR,Event,Security and scams,Yes,2022-12-12,2022-12,2022 Q4,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0279,Thomas,GILSON,thomas.gilson@post.example,1,+32499556550,1,1500,Halle,Flanders,NL,Webinar,Investing,Unknown,2023-04-23,2023-04,2023 Q2,2024-12-03,3,1 Under 6 months,7,0,2 Ask for consent
+CL-0280,David,WILLEMS,david.willems@courrier.example,1,+32499556477,1,1500,Halle,Flanders,EN,Event,Security and scams,Yes,2022-05-20,2022-05,2022 Q2,2022-07-07,32,3 Over 12 months,8,0,1 Email ready
+CL-0281,Daan,DELVAUX,daan.delvaux@inbox.example,1,+32499558215,1,5000,Namur,Wallonia,FR,Webinar,Getting started,Yes,2024-04-25,2024-04,2024 Q2,2024-06-08,9,2 6 to 12 months,8,0,1 Email ready
+CL-0282,Marie,NOËL,marie.noel@mail.example,1,+32499553391,1,7000,Mons,Wallonia,FR,Event,Investing,Unknown,2023-07-01,2023-07,2023 Q3,2024-06-02,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0283,Lies,NGUYEN,lies.nguyen@courrier.example,1,+32499550470,1,4800,Verviers,Wallonia,FR,Event,Getting started,No,2022-06-26,2022-06,2022 Q2,2024-10-01,5,1 Under 6 months,8,0,5 Do not contact
+CL-0284,Quentin,JADOT,quentin.jadot@courrier.example,1,+32499550691,1,2800,Mechelen,Flanders,NL,Newsletter,Security and scams,Yes,,,,2022-12-07,27,3 Over 12 months,7,0,1 Email ready
+CL-0285,Laura,LEROY,laura.leroy@webmail.example,1,+32499550148,1,4800,Verviers,Wallonia,FR,Phone line,Taxes,Yes,2023-10-30,2023-10,2023 Q4,2024-08-23,7,2 6 to 12 months,8,0,1 Email ready
+CL-0286,Simon,LECOMTE,simon.lecomte@webmail.example,1,+32499556567,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Newsletter,Getting started,Yes,2024-06-29,2024-06,2024 Q2,2025-01-24,2,1 Under 6 months,8,0,1 Email ready
+CL-0287,Léa,HENRY,lea.henry@inbox.example,1,,0,1800,Vilvoorde,Flanders,NL,Webinar,Security and scams,Yes,2022-06-13,2022-06,2022 Q2,2024-07-19,8,2 6 to 12 months,7,0,1 Email ready
+CL-0288,Antoine,BOGAERT,antoine.bogaert@post.example,1,+32499555464,1,1190,Forest,Brussels,EN,Website form,Security and scams,Unknown,2024-01-15,2024-01,2024 Q1,2025-03-17,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0289,Inès,DENIS,ines.denis@mail.example,1,+32499552127,1,1190,Forest,Brussels,FR,Phone line,Security and scams,No,2024-11-04,2024-11,2024 Q4,2025-02-25,1,1 Under 6 months,8,0,5 Do not contact
+CL-0290,Amélie,ADAM,,0,+32499555998,1,2000,Antwerpen,Flanders,NL,Webinar,Taxes,Unknown,2024-08-15,2024-08,2024 Q3,2025-03-04,0,1 Under 6 months,6,0,3 Phone follow-up
+CL-0291,Lies,DE CLERCQ,lies.declercq@mail.example,1,+32499551492,1,6700,Arlon,Wallonia,FR,Newsletter,Taxes,No,2023-07-04,2023-07,2023 Q3,2023-12-23,15,3 Over 12 months,8,0,5 Do not contact
+CL-0292,Maxime,COLLIN,maxime.collin@inbox.example,1,+32499558929,1,1030,Schaerbeek,Brussels,FR,Phone line,Taxes,Yes,,,,2024-10-29,5,1 Under 6 months,7,0,1 Email ready
+CL-0293,Emma,MARCHAL,emma.marchal2@webmail.example,1,+32499558575,1,2000,Antwerpen,Flanders,NL,Website form,Investing,No,2025-02-15,2025-02,2025 Q1,2025-03-24,0,1 Under 6 months,8,0,5 Do not contact
+CL-0294,Aline,HENRY,aline.henry@inbox.example,1,+32499559909,1,7500,Tournai,Wallonia,FR,Webinar,Getting started,Yes,2023-09-29,2023-09,2023 Q3,2024-02-23,13,3 Over 12 months,8,0,1 Email ready
+CL-0295,Manon,GÉRARD,manon.gerard@post.example,1,+32499558640,1,4000,Liège,Wallonia,EN,Newsletter,Getting started,Yes,2023-06-08,2023-06,2023 Q2,2024-07-06,8,2 6 to 12 months,8,0,1 Email ready
+CL-0296,Aya,WILLEMS,aya.willems@courrier.example,1,+32499554153,1,1030,Schaerbeek,Brussels,FR,Event,Security and scams,Unknown,2023-09-13,2023-09,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0297,Emma,AERTS,emma.aerts2@post.example,1,+32499554389,1,1190,Forest,Brussels,EN,Website form,Getting started,Unknown,2023-01-21,2023-01,2023 Q1,2024-07-25,8,2 6 to 12 months,7,0,2 Ask for consent
+CL-0298,Fatima,HADDAD,fatima.haddad@post.example,1,+32499553469,1,7000,Mons,Wallonia,FR,Website form,Security and scams,Yes,2022-06-24,2022-06,2022 Q2,2022-11-08,28,3 Over 12 months,8,0,1 Email ready
+CL-0299,Ines,BENALI,ines.benali@courrier.example,1,+32499557071,1,1040,Etterbeek,Brussels,FR,Website form,Unknown,No,2023-06-15,2023-06,2023 Q2,,,4 Never contacted,6,0,5 Do not contact
+CL-0301,Benoît,JANSSENS,benoit.janssens@courrier.example,1,+32499551981,1,5000,Namur,Wallonia,FR,Event,Security and scams,Unknown,2024-10-26,2024-10,2024 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0302,Chloé,JANSSENS,chloe.janssens@inbox.example,1,+32499551302,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Security and scams,Unknown,2023-12-25,2023-12,2023 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0303,Romain,JANSSENS,romain.janssens@mail.example,1,+32499550904,1,4000,Liège,Wallonia,FR,Phone line,Investing,Unknown,2024-05-01,2024-05,2024 Q2,2024-09-22,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0304,Noor,YILMAZ,noor.yilmaz@mail.example,1,+32499555162,1,3500,Hasselt,Flanders,NL,Website form,Getting started,Unknown,2023-08-25,2023-08,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0306,Nicolas,JACOBS,nicolas.jacobs@mail.example,1,+32499557621,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Taxes,Yes,2023-07-15,2023-07,2023 Q3,2023-11-03,16,3 Over 12 months,8,0,1 Email ready
+CL-0307,Bram,VAN DAMME,bram.vandamme@webmail.example,1,+32499554257,1,2800,Mechelen,Flanders,NL,Phone line,Taxes,Yes,2024-12-29,2024-12,2024 Q4,2025-02-13,1,1 Under 6 months,8,1,1 Email ready
+CL-0308,Amélie,MASSART,amelie.massart@webmail.example,1,,0,1300,Wavre,Wallonia,FR,Webinar,Getting started,Yes,2024-10-19,2024-10,2024 Q4,2025-03-22,0,1 Under 6 months,7,0,1 Email ready
+CL-0309,Lies,MERTENS,lies.mertens@courrier.example,1,+32499554102,1,1040,Etterbeek,Brussels,FR,Event,Getting started,Unknown,2023-09-06,2023-09,2023 Q3,2023-09-19,18,3 Over 12 months,7,0,2 Ask for consent
+CL-0310,Sophie,DE CLERCQ,,0,+32499557816,1,4000,Liège,Wallonia,FR,Newsletter,Getting started,No,2024-10-12,2024-10,2024 Q4,2025-01-31,1,1 Under 6 months,7,0,5 Do not contact
+CL-0312,Emma,GILSON,emma.gilson@mail.example,1,+32499555797,1,1060,Saint-Gilles,Brussels,FR,Webinar,Getting started,Unknown,2023-04-10,2023-04,2023 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0313,Louis,WOUTERS,louis.wouters@courrier.example,1,+32499550383,1,2800,Mechelen,Flanders,NL,Webinar,Taxes,Unknown,2023-05-18,2023-05,2023 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0314,Inès,SEGERS,ines.segers@inbox.example,1,+32499554521,1,1400,Nivelles,Wallonia,FR,Website form,Getting started,Unknown,2023-05-16,2023-05,2023 Q2,2023-09-28,18,3 Over 12 months,7,0,2 Ask for consent
+CL-0315,Manon,FONTAINE,manon.fontaine@webmail.example,1,+32499552178,1,1348,Louvain-la-Neuve,Wallonia,FR,Event,Taxes,Yes,2022-02-05,2022-02,2022 Q1,2022-06-08,33,3 Over 12 months,8,0,1 Email ready
+CL-0316,Julien,HUBERT,julien.hubert@inbox.example,1,+32499558703,1,1030,Schaerbeek,Brussels,EN,Website form,Getting started,Yes,2023-12-07,2023-12,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0317,Inès,RENARD,ines.renard@mail.example,1,,0,1050,Ixelles,Brussels,NL,Phone line,Security and scams,No,2025-01-11,2025-01,2025 Q1,2025-01-14,2,1 Under 6 months,7,0,5 Do not contact
+CL-0318,Manon,LECOMTE,manon.lecomte@mail.example,1,+32499556916,1,1070,Anderlecht,Brussels,FR,Website form,Investing,Yes,2024-09-30,2024-09,2024 Q3,2024-10-26,5,1 Under 6 months,8,0,1 Email ready
+CL-0319,Fatima,LECOMTE,fatima.lecomte@courrier.example,1,+32499550713,1,1190,Forest,Brussels,FR,Newsletter,Taxes,Unknown,,,,,,4 Never contacted,5,0,2 Ask for consent
+CL-0320,Daan,VERMEULEN,daan.vermeulen@webmail.example,1,+32499558070,1,1060,Saint-Gilles,Brussels,Unknown,Website form,Investing,Yes,2025-01-31,2025-01,2025 Q1,2025-03-17,0,1 Under 6 months,7,0,1 Email ready
+CL-0321,Mathieu,GÉRARD,mathieu.gerard@inbox.example,1,+32499559564,1,6000,Charleroi,Wallonia,FR,Website form,Security and scams,Unknown,2024-02-19,2024-02,2024 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0322,Aya,CLAES,aya.claes@webmail.example,1,+32499552694,1,1800,Vilvoorde,Flanders,NL,Event,Investing,Yes,2022-02-08,2022-02,2022 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0324,Lotte,SIMON,lotte.simon@post.example,1,+32499555160,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Investing,Yes,2023-04-20,2023-04,2023 Q2,2025-03-13,0,1 Under 6 months,8,0,1 Email ready
+CL-0325,Inès,WOUTERS,ines.wouters@webmail.example,1,,0,1300,Wavre,Wallonia,FR,Phone line,Getting started,Unknown,2023-09-24,2023-09,2023 Q3,2024-03-22,12,3 Over 12 months,6,0,2 Ask for consent
+CL-0326,Jonas,HENRY,jonas.henry@post.example,1,+32499558883,1,3500,Hasselt,Flanders,NL,Event,Getting started,No,2024-09-20,2024-09,2024 Q3,2024-10-03,5,1 Under 6 months,8,0,5 Do not contact
+CL-0327,Sarah,JACOBS,sarah.jacobs@mail.example,1,+32499551052,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Event,Getting started,Yes,2024-12-27,2024-12,2024 Q4,2025-01-31,1,1 Under 6 months,8,0,1 Email ready
+CL-0329,Romain,LEJEUNE,romain.lejeune@inbox.example,1,+32499559167,1,1500,Halle,Flanders,NL,Website form,Unknown,Yes,,,,2023-11-20,16,3 Over 12 months,6,0,1 Email ready
+CL-0330,Lotte,NOËL,,0,+32499550588,1,1190,Forest,Brussels,Unknown,Webinar,Investing,No,2024-09-25,2024-09,2024 Q3,,,4 Never contacted,5,0,5 Do not contact
+CL-0331,An,VAN DAMME,an.vandamme@post.example,1,+32499552281,1,7000,Mons,Wallonia,FR,Newsletter,Getting started,Yes,2024-06-08,2024-06,2024 Q2,2024-06-14,9,2 6 to 12 months,8,0,1 Email ready
+CL-0332,Thomas,BERTRAND,,0,+32499554793,1,4000,Liège,Wallonia,FR,Newsletter,Investing,Yes,2024-12-13,2024-12,2024 Q4,2025-03-03,0,1 Under 6 months,7,0,3 Phone follow-up
+CL-0333,Louis,JACOBS,,0,+32499554808,1,1500,Halle,Flanders,NL,Webinar,Getting started,Yes,2023-04-22,2023-04,2023 Q2,2024-03-06,12,3 Over 12 months,7,0,3 Phone follow-up
+CL-0334,Charlotte,HUBERT,charlotte.hubert@mail.example,1,+32499556651,1,6700,Arlon,Wallonia,FR,Newsletter,Security and scams,Unknown,2024-10-12,2024-10,2024 Q4,2025-01-09,2,1 Under 6 months,7,1,2 Ask for consent
+CL-0335,Jef,LEMAIRE,jef.lemaire@courrier.example,1,,0,7500,Tournai,Wallonia,FR,Phone line,Taxes,Yes,2023-04-25,2023-04,2023 Q2,2025-02-07,1,1 Under 6 months,7,0,1 Email ready
+CL-0336,Clara,DENIS,clara.denis@webmail.example,1,+32499556514,1,1030,Schaerbeek,Brussels,EN,Event,Taxes,No,2024-02-10,2024-02,2024 Q1,2024-11-29,4,1 Under 6 months,8,0,5 Do not contact
+CL-0337,Karim,SEGERS,karim.segers@post.example,1,+32499553268,1,8500,Kortrijk,Flanders,NL,Website form,Getting started,Yes,2024-07-14,2024-07,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0339,Bram,PEETERS,bram.peeters@webmail.example,1,+32499559138,1,1190,Forest,Brussels,NL,Website form,Security and scams,Yes,2024-04-04,2024-04,2024 Q2,2024-10-26,5,1 Under 6 months,8,1,1 Email ready
+CL-0340,Manon,RENARD,manon.renard@webmail.example,1,+32499550074,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Website form,Getting started,Yes,2023-01-11,2023-01,2023 Q1,2025-01-30,1,1 Under 6 months,8,0,1 Email ready
+CL-0341,Romain,RENARD,romain.renard@webmail.example,1,+32499558572,1,1200,Woluwe-Saint-Lambert,Brussels,EN,Event,Security and scams,Yes,2023-10-19,2023-10,2023 Q4,2024-11-20,4,1 Under 6 months,8,0,1 Email ready
+CL-0342,Aya,FRANÇOIS,aya.francois@mail.example,1,+32499555556,1,1000,Bruxelles,Brussels,FR,Website form,Investing,No,2023-06-02,2023-06,2023 Q2,,,4 Never contacted,7,0,5 Do not contact
+CL-0343,Sarah,MAES,sarah.maes@inbox.example,1,+32499557642,1,1000,Bruxelles,Brussels,NL,Phone line,Taxes,Yes,2023-04-16,2023-04,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0346,Jef,DUMONT,jef.dumont@post.example,1,+32499556599,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Newsletter,Security and scams,Unknown,2023-04-10,2023-04,2023 Q2,2023-08-10,19,3 Over 12 months,7,0,2 Ask for consent
+CL-0347,Daan,THIRY,daan.thiry@inbox.example,1,+32499556632,1,4000,Liège,Wallonia,FR,Webinar,Taxes,Unknown,2022-11-27,2022-11,2022 Q4,2023-10-11,17,3 Over 12 months,7,0,2 Ask for consent
+CL-0349,Lies,LAURENT,lies.laurent@mail.example,1,,0,7000,Mons,Wallonia,FR,Event,Taxes,No,2023-08-01,2023-08,2023 Q3,2024-06-26,9,2 6 to 12 months,7,0,5 Do not contact
+CL-0350,Nora,MARCHAL,nora.marchal@mail.example,1,+32499556396,1,1070,Anderlecht,Brussels,FR,Webinar,Getting started,No,2022-09-23,2022-09,2022 Q3,2024-08-31,6,2 6 to 12 months,8,0,5 Do not contact
+CL-0351,Emma,THIRY,emma.thiry@courrier.example,1,+32499553801,1,3500,Hasselt,Flanders,NL,Website form,Taxes,Yes,2023-11-25,2023-11,2023 Q4,2024-11-24,4,1 Under 6 months,8,0,1 Email ready
+CL-0353,Thomas,ADAM,thomas.adam@courrier.example,1,+32499559710,1,1040,Etterbeek,Brussels,FR,Newsletter,Security and scams,Unknown,2022-11-18,2022-11,2022 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0354,Jonas,FRANÇOIS,jonas.francois@post.example,1,+32499558719,1,1800,Vilvoorde,Flanders,NL,Phone line,Taxes,Yes,2024-01-11,2024-01,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0355,Aline,SMETS,aline.smets@post.example,1,+32499550782,1,1070,Anderlecht,Brussels,FR,Website form,Taxes,Unknown,2025-01-03,2025-01,2025 Q1,2025-03-20,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0356,Kevin,CLAES,kevin.claes@inbox.example,1,+32499557135,1,1000,Bruxelles,Brussels,NL,Event,Security and scams,No,2023-05-17,2023-05,2023 Q2,2024-11-24,4,1 Under 6 months,8,0,5 Do not contact
+CL-0359,Koen,DUPONT,koen.dupont@post.example,1,+32499552238,1,2000,Antwerpen,Flanders,NL,Website form,Investing,Yes,2024-10-16,2024-10,2024 Q4,2025-03-04,0,1 Under 6 months,8,0,1 Email ready
+CL-0360,Kevin,SEGERS,kevin.segers@webmail.example,1,+32499554220,1,1400,Nivelles,Wallonia,EN,Newsletter,Getting started,Yes,2024-06-16,2024-06,2024 Q2,2024-07-27,8,2 6 to 12 months,8,0,1 Email ready
+CL-0361,Antoine,MARCHAL,,0,+32499558679,1,1040,Etterbeek,Brussels,FR,Webinar,Security and scams,Yes,2022-08-07,2022-08,2022 Q3,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0362,Aline,HENRY,aline.henry@mail.example,1,+32499552042,1,8500,Kortrijk,Flanders,NL,Webinar,Security and scams,Yes,2023-09-11,2023-09,2023 Q3,2024-10-18,5,1 Under 6 months,8,0,1 Email ready
+CL-0363,Mathieu,COLLIN,mathieu.collin@webmail.example,1,+32499557254,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Investing,Yes,2023-03-16,2023-03,2023 Q1,2023-09-02,18,3 Over 12 months,8,0,1 Email ready
+CL-0364,Chloé,PETIT,chloe.petit@mail.example,1,+32499555953,1,1000,Bruxelles,Brussels,Unknown,Newsletter,Investing,Yes,2024-04-03,2024-04,2024 Q2,2024-06-19,9,2 6 to 12 months,7,0,1 Email ready
+CL-0365,Daan,SMETS,daan.smets@post.example,1,+32499552888,1,2000,Antwerpen,Flanders,Unknown,Website form,Investing,Yes,2024-10-30,2024-10,2024 Q4,2025-01-03,2,1 Under 6 months,7,0,1 Email ready
+CL-0366,Léa,PAUWELS,lea.pauwels@post.example,1,+32499552991,1,3500,Hasselt,Flanders,NL,Event,Taxes,Yes,2022-09-01,2022-09,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0367,Céline,LAURENT,,0,+32499559078,1,1050,Ixelles,Brussels,FR,Newsletter,Security and scams,Yes,2024-04-24,2024-04,2024 Q2,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0368,Mehdi,MERTENS,mehdi.mertens@webmail.example,1,,0,7000,Mons,Wallonia,FR,Event,Investing,Yes,2023-02-12,2023-02,2023 Q1,2024-09-14,6,2 6 to 12 months,7,0,1 Email ready
+CL-0371,Maxime,MERTENS,maxime.mertens@inbox.example,1,+32499556843,1,3000,Leuven,Flanders,NL,Phone line,Investing,Unknown,2023-03-07,2023-03,2023 Q1,2023-10-18,17,3 Over 12 months,7,0,2 Ask for consent
+CL-0372,Arthur,SEGERS,arthur.segers@post.example,1,,0,1060,Saint-Gilles,Brussels,FR,Webinar,Taxes,Yes,2024-05-11,2024-05,2024 Q2,,,4 Never contacted,6,1,1 Email ready
+CL-0373,Tom,SMETS,tom.smets@courrier.example,1,,0,6000,Charleroi,Wallonia,FR,Newsletter,Security and scams,Yes,2023-12-01,2023-12,2023 Q4,2025-03-08,0,1 Under 6 months,7,1,1 Email ready
+CL-0374,Mehdi,BOGAERT,mehdi.bogaert@webmail.example,1,,0,1180,Uccle,Brussels,FR,Webinar,Investing,Yes,2023-07-24,2023-07,2023 Q3,2023-10-14,17,3 Over 12 months,7,0,1 Email ready
+CL-0375,Thomas,CLAES,,0,,0,1000,Bruxelles,Brussels,EN,Phone line,Investing,Yes,2023-05-30,2023-05,2023 Q2,,,4 Never contacted,5,0,4 To complete
+CL-0376,Daan,CARLIER,daan.carlier@courrier.example,1,,0,1050,Ixelles,Brussels,FR,Webinar,Taxes,Yes,2023-07-02,2023-07,2023 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-0377,Sophie,COLLIN,sophie.collin@courrier.example,1,+32499556680,1,1060,Saint-Gilles,Brussels,FR,Website form,Getting started,Yes,2023-10-10,2023-10,2023 Q4,,,4 Never contacted,7,2,1 Email ready
+CL-0378,Julien,JADOT,,0,+32499552641,1,1300,Wavre,Wallonia,FR,Website form,Investing,Unknown,2022-04-23,2022-04,2022 Q2,,,4 Never contacted,5,0,3 Phone follow-up
+CL-0379,Léa,LEMAIRE,lea.lemaire2@webmail.example,1,,0,1800,Vilvoorde,Flanders,NL,Event,Getting started,Unknown,2024-03-19,2024-03,2024 Q1,2025-02-22,1,1 Under 6 months,6,1,2 Ask for consent
+CL-0380,Emma,EVRARD,emma.evrard@webmail.example,1,+32499558829,1,5000,Namur,Wallonia,FR,Website form,Taxes,Yes,2024-10-15,2024-10,2024 Q4,2025-01-09,2,1 Under 6 months,8,0,1 Email ready
+CL-0381,An,MASSART,an.massart@inbox.example,1,+32499553510,1,1060,Saint-Gilles,Brussels,EN,Event,Security and scams,No,2022-12-26,2022-12,2022 Q4,2025-02-17,1,1 Under 6 months,8,1,5 Do not contact
+CL-0382,Aya,LAMBERT,aya.lambert@webmail.example,1,+32499553343,1,8000,Brugge,Flanders,NL,Webinar,Security and scams,Yes,2024-04-15,2024-04,2024 Q2,2025-03-20,0,1 Under 6 months,8,0,1 Email ready
+CL-0383,Bram,GOOSSENS,bram.goossens@post.example,1,+32499553717,1,1400,Nivelles,Wallonia,FR,Event,Investing,Unknown,2025-02-25,2025-02,2025 Q1,2025-03-16,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0384,Manon,EVRARD,,0,+32499552105,1,1040,Etterbeek,Brussels,FR,Phone line,Taxes,Yes,2024-02-26,2024-02,2024 Q1,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0385,Romain,HERMANS,romain.hermans@inbox.example,1,+32499557558,1,1500,Halle,Flanders,NL,Event,Security and scams,Yes,2025-02-25,2025-02,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0386,An,GOOSSENS,an.goossens@post.example,1,+32499559195,1,9000,Gent,Flanders,NL,Webinar,Security and scams,Unknown,2023-05-26,2023-05,2023 Q2,2024-04-22,11,2 6 to 12 months,7,0,2 Ask for consent
+CL-0387,Yassine,PETIT,yassine.petit@webmail.example,1,+32499554509,1,6000,Charleroi,Wallonia,FR,Phone line,Getting started,Yes,2022-03-01,2022-03,2022 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0388,Tom,JADOT,,0,+32499555007,1,1050,Ixelles,Brussels,FR,Newsletter,Getting started,Unknown,2025-01-31,2025-01,2025 Q1,2025-02-13,1,1 Under 6 months,6,0,3 Phone follow-up
+CL-0389,Ines,FRANÇOIS,ines.francois@mail.example,1,+32499556797,1,1060,Saint-Gilles,Brussels,NL,Newsletter,Getting started,Unknown,2022-12-29,2022-12,2022 Q4,2023-02-05,25,3 Over 12 months,7,0,2 Ask for consent
+CL-0390,Elise,CLAES,elise.claes@mail.example,1,+32499559416,1,4000,Liège,Wallonia,FR,Newsletter,Getting started,Yes,2023-09-18,2023-09,2023 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0391,Noor,EL AMRANI,noor.elamrani@post.example,1,+32499559062,1,1300,Wavre,Wallonia,FR,Webinar,Investing,Yes,2022-05-26,2022-05,2022 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0392,Wout,AERTS,wout.aerts@post.example,1,+32499555894,1,1060,Saint-Gilles,Brussels,EN,Event,Investing,Unknown,2024-07-29,2024-07,2024 Q3,2024-11-03,4,1 Under 6 months,7,0,2 Ask for consent
+CL-0393,Hugo,NOËL,hugo.noel@inbox.example,1,+32499559398,1,1040,Etterbeek,Brussels,NL,Event,Getting started,Yes,2022-12-06,2022-12,2022 Q4,2023-07-06,20,3 Over 12 months,8,0,1 Email ready
+CL-0394,Julie,THIRY,,0,+32499557046,1,6700,Arlon,Wallonia,Unknown,Newsletter,Taxes,Yes,2024-08-17,2024-08,2024 Q3,2025-03-02,0,1 Under 6 months,6,0,3 Phone follow-up
+CL-0395,Lies,LAMBERT,lies.lambert@courrier.example,1,+32499550304,1,7500,Tournai,Wallonia,FR,Website form,Security and scams,Unknown,2024-12-16,2024-12,2024 Q4,2025-03-29,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0396,Eva,MASSART,eva.massart@mail.example,1,+32499554532,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Newsletter,Investing,Unknown,2024-12-23,2024-12,2024 Q4,2025-02-07,1,1 Under 6 months,7,0,2 Ask for consent
+CL-0397,Pauline,VERMEULEN,pauline.vermeulen@mail.example,1,+32499559933,1,1190,Forest,Brussels,FR,Webinar,Security and scams,Yes,2022-03-17,2022-03,2022 Q1,2024-04-07,11,2 6 to 12 months,8,1,1 Email ready
+CL-0399,An,DENIS,,0,,0,4000,Liège,Wallonia,FR,Website form,Investing,Unknown,2023-09-12,2023-09,2023 Q3,2024-10-06,5,1 Under 6 months,5,0,4 To complete
+CL-0400,Julie,RENARD,julie.renard@inbox.example,1,+32499553211,1,1190,Forest,Brussels,EN,Website form,Getting started,Unknown,2025-03-14,2025-03,2025 Q1,2025-03-31,0,1 Under 6 months,7,1,2 Ask for consent
+CL-0401,Nathan,GILSON,nathan.gilson@courrier.example,1,+32499559334,1,2000,Antwerpen,Flanders,NL,Event,Taxes,Yes,2023-09-13,2023-09,2023 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0402,Mathieu,NOËL,mathieu.noel@webmail.example,1,+32499550220,1,1190,Forest,Brussels,EN,Phone line,Getting started,Unknown,2025-02-12,2025-02,2025 Q1,2025-03-30,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0403,Léa,YILMAZ,lea.yilmaz@courrier.example,1,+32499555920,1,1050,Ixelles,Brussels,FR,Website form,Getting started,No,2022-08-27,2022-08,2022 Q3,2023-12-14,15,3 Over 12 months,8,0,5 Do not contact
+CL-0404,Kevin,HUBERT,kevin.hubert@webmail.example,1,+32499554288,1,1800,Vilvoorde,Flanders,NL,Event,Getting started,Yes,2023-12-02,2023-12,2023 Q4,2023-12-22,15,3 Over 12 months,8,0,1 Email ready
+CL-0405,Chloé,CARLIER,chloe.carlier@courrier.example,1,+32499559303,1,1070,Anderlecht,Brussels,FR,Newsletter,Security and scams,No,2024-05-30,2024-05,2024 Q2,2024-12-29,3,1 Under 6 months,8,0,5 Do not contact
+CL-0406,Antoine,GILSON,antoine.gilson@post.example,1,+32499551502,1,1040,Etterbeek,Brussels,FR,Website form,Getting started,Yes,2023-01-26,2023-01,2023 Q1,2023-09-14,18,3 Over 12 months,8,0,1 Email ready
+CL-0407,Louis,MAES,louis.maes@courrier.example,1,+32499554546,1,5000,Namur,Wallonia,FR,Webinar,Security and scams,Yes,2024-11-14,2024-11,2024 Q4,2025-02-17,1,1 Under 6 months,8,2,1 Email ready
+CL-0408,Aline,HERMANS,aline.hermans@inbox.example,1,+32499555392,1,1800,Vilvoorde,Flanders,Unknown,Website form,Getting started,Unknown,2025-02-16,2025-02,2025 Q1,,,4 Never contacted,5,0,2 Ask for consent
+CL-0409,Arthur,MERTENS,arthur.mertens@post.example,1,+32499558503,1,1800,Vilvoorde,Flanders,FR,Website form,Getting started,Unknown,2024-07-17,2024-07,2024 Q3,2024-10-05,5,1 Under 6 months,7,0,2 Ask for consent
+CL-0410,Kevin,VERMEULEN,kevin.vermeulen@webmail.example,1,+32499550525,1,6700,Arlon,Wallonia,FR,Phone line,Getting started,Unknown,2023-10-15,2023-10,2023 Q4,2024-11-10,4,1 Under 6 months,7,0,2 Ask for consent
+CL-0411,Chloé,LECOMTE,chloe.lecomte@webmail.example,1,+32499558967,1,3500,Hasselt,Flanders,NL,Webinar,Taxes,Unknown,2023-01-15,2023-01,2023 Q1,2023-06-16,21,3 Over 12 months,7,0,2 Ask for consent
+CL-0412,Pierre,CLAES,pierre.claes@inbox.example,1,,0,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Investing,Unknown,2024-09-16,2024-09,2024 Q3,2025-02-06,1,1 Under 6 months,6,0,2 Ask for consent
+CL-0413,Chloé,MARCHAL,chloe.marchal@webmail.example,1,+32499554756,1,8500,Kortrijk,Flanders,Unknown,Website form,Unknown,Yes,2023-10-07,2023-10,2023 Q4,2024-07-30,8,2 6 to 12 months,6,0,1 Email ready
+CL-0414,Pierre,DUBOIS,,0,+32499552026,1,4800,Verviers,Wallonia,Unknown,Website form,Getting started,Unknown,2022-04-13,2022-04,2022 Q2,2024-07-09,8,2 6 to 12 months,5,0,3 Phone follow-up
+CL-0415,Fatima,GÉRARD,fatima.gerard@mail.example,1,+32499558906,1,1060,Saint-Gilles,Brussels,NL,Webinar,Getting started,Unknown,2024-12-16,2024-12,2024 Q4,2024-12-18,3,1 Under 6 months,7,0,2 Ask for consent
+CL-0416,Louis,HADDAD,louis.haddad@courrier.example,1,+32499553057,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Event,Investing,Unknown,2024-03-23,2024-03,2024 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0417,Thomas,VERMEULEN,thomas.vermeulen@mail.example,1,+32499552359,1,1000,Bruxelles,Brussels,FR,Website form,Security and scams,Yes,2023-05-02,2023-05,2023 Q2,2024-11-06,4,1 Under 6 months,8,0,1 Email ready
+CL-0418,Julien,COLLIN,julien.collin@inbox.example,1,+32499550190,1,1180,Uccle,Brussels,FR,Website form,Security and scams,Yes,2024-02-22,2024-02,2024 Q1,2024-02-22,13,3 Over 12 months,8,0,1 Email ready
+CL-0419,Nicolas,HENRY,nicolas.henry@post.example,1,+32499557968,1,1070,Anderlecht,Brussels,FR,Phone line,Getting started,Unknown,2025-02-19,2025-02,2025 Q1,2025-03-24,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0420,Léa,LEMAIRE,lea.lemaire@webmail.example,1,+32499558446,1,1190,Forest,Brussels,FR,Event,Taxes,Unknown,2024-04-28,2024-04,2024 Q2,2025-02-08,1,1 Under 6 months,7,0,2 Ask for consent
+CL-0423,Mathieu,AERTS,mathieu.aerts@courrier.example,1,+32499558465,1,8500,Kortrijk,Flanders,NL,Webinar,Getting started,Yes,2023-06-20,2023-06,2023 Q2,2024-05-16,10,2 6 to 12 months,8,0,1 Email ready
+CL-0424,Céline,DE CLERCQ,celine.declercq@webmail.example,1,+32499551251,1,1400,Nivelles,Wallonia,FR,Newsletter,Getting started,Unknown,2023-07-03,2023-07,2023 Q3,2024-03-30,12,3 Over 12 months,7,0,2 Ask for consent
+CL-0425,Pauline,LECOMTE,pauline.lecomte@webmail.example,1,+32499555424,1,1400,Nivelles,Wallonia,FR,Webinar,Security and scams,Yes,2023-07-30,2023-07,2023 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0426,Eva,GILSON,eva.gilson@inbox.example,1,+32499559640,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Security and scams,Yes,2024-02-10,2024-02,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0427,Léa,AERTS,lea.aerts@inbox.example,1,+32499558458,1,7000,Mons,Wallonia,FR,Webinar,Taxes,Yes,2024-04-08,2024-04,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0428,Koen,MERTENS,koen.mertens@webmail.example,1,+32499559771,1,1300,Wavre,Wallonia,FR,Website form,Security and scams,No,2024-09-20,2024-09,2024 Q3,2025-01-14,2,1 Under 6 months,8,0,5 Do not contact
+CL-0429,Antoine,YILMAZ,antoine.yilmaz@webmail.example,1,+32499559100,1,1200,Woluwe-Saint-Lambert,Brussels,Unknown,Event,Getting started,Unknown,2023-11-13,2023-11,2023 Q4,,,4 Never contacted,5,0,2 Ask for consent
+CL-0430,Kevin,PEETERS,kevin.peeters@mail.example,1,+32499558689,1,4800,Verviers,Wallonia,FR,Webinar,Investing,Yes,2023-08-10,2023-08,2023 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0431,Emma,NGUYEN,emma.nguyen@courrier.example,1,+32499554916,1,1190,Forest,Brussels,Unknown,Newsletter,Unknown,Yes,2024-11-08,2024-11,2024 Q4,2024-12-22,3,1 Under 6 months,6,0,1 Email ready
+CL-0432,Nathan,NOËL,,0,+32499553150,1,1180,Uccle,Brussels,FR,Webinar,Getting started,Yes,2023-04-21,2023-04,2023 Q2,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0433,Koen,SIMON,koen.simon@courrier.example,1,,0,1070,Anderlecht,Brussels,FR,Website form,Investing,Yes,2023-04-10,2023-04,2023 Q2,2023-09-22,18,3 Over 12 months,7,0,1 Email ready
+CL-0434,Inès,DELVAUX,ines.delvaux@courrier.example,1,+32499552269,1,1050,Ixelles,Brussels,EN,Newsletter,Security and scams,Yes,2025-02-27,2025-02,2025 Q1,2025-03-03,0,1 Under 6 months,8,0,1 Email ready
+CL-0435,Jonas,SMETS,jonas.smets@courrier.example,1,,0,3500,Hasselt,Flanders,Unknown,Webinar,Security and scams,Unknown,2023-12-14,2023-12,2023 Q4,2025-03-17,0,1 Under 6 months,5,0,2 Ask for consent
+CL-0436,Arthur,COLLIN,arthur.collin@courrier.example,1,+32499559566,1,1030,Schaerbeek,Brussels,NL,Website form,Getting started,Yes,2024-01-30,2024-01,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0437,Eva,GÉRARD,eva.gerard@inbox.example,1,+32499550710,1,7000,Mons,Wallonia,FR,Website form,Security and scams,Yes,2023-08-24,2023-08,2023 Q3,2024-05-10,10,2 6 to 12 months,8,0,1 Email ready
+CL-0438,Lies,VAN DAMME,lies.vandamme@webmail.example,1,+32499555979,1,1060,Saint-Gilles,Brussels,FR,Phone line,Investing,Yes,2024-12-17,2024-12,2024 Q4,2025-01-10,2,1 Under 6 months,8,0,1 Email ready
+CL-0439,Emma,DUBOIS,emma.dubois@inbox.example,1,+32499559579,1,5000,Namur,Wallonia,FR,Event,Getting started,Unknown,2022-01-22,2022-01,2022 Q1,,,4 Never contacted,6,1,2 Ask for consent
+CL-0440,Pierre,CARLIER,pierre.carlier@inbox.example,1,+32499556953,1,1348,Louvain-la-Neuve,Wallonia,EN,Webinar,Security and scams,Yes,2024-10-20,2024-10,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0441,Nora,MARTIN,nora.martin@courrier.example,1,,0,1200,Woluwe-Saint-Lambert,Brussels,NL,Website form,Getting started,Yes,2022-07-31,2022-07,2022 Q3,2023-02-15,25,3 Over 12 months,7,0,1 Email ready
+CL-0442,Olivier,BENALI,olivier.benali@post.example,1,+32499552052,1,1030,Schaerbeek,Brussels,FR,Phone line,Security and scams,Yes,2022-04-18,2022-04,2022 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0443,Emma,DENIS,emma.denis@post.example,1,+32499555857,1,1040,Etterbeek,Brussels,FR,Website form,Unknown,Yes,2024-05-21,2024-05,2024 Q2,,,4 Never contacted,6,0,1 Email ready
+CL-0444,Femke,SMETS,,0,+32499557094,1,1348,Louvain-la-Neuve,Wallonia,FR,Webinar,Getting started,Unknown,2022-03-20,2022-03,2022 Q1,2024-01-11,14,3 Over 12 months,6,1,3 Phone follow-up
+CL-0445,Louis,PEETERS,louis.peeters@webmail.example,1,+32499552657,1,1300,Wavre,Wallonia,FR,Event,Getting started,Unknown,2024-03-19,2024-03,2024 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0447,Daan,GOOSSENS,daan.goossens@courrier.example,1,+32499557510,1,5000,Namur,Wallonia,FR,Event,Security and scams,No,2022-03-22,2022-03,2022 Q1,2023-11-17,16,3 Over 12 months,8,0,5 Do not contact
+CL-0448,Lotte,LECOMTE,lotte.lecomte@courrier.example,1,+32499557001,1,1190,Forest,Brussels,FR,Newsletter,Getting started,Unknown,2025-01-05,2025-01,2025 Q1,2025-02-01,1,1 Under 6 months,7,2,2 Ask for consent
+CL-0449,Lotte,LAURENT,lotte.laurent@webmail.example,1,+32499551887,1,7500,Tournai,Wallonia,FR,Webinar,Security and scams,Unknown,2024-07-28,2024-07,2024 Q3,2024-09-09,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0450,Bram,DUMONT,bram.dumont@post.example,1,+32499558752,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Event,Investing,Yes,2023-09-04,2023-09,2023 Q3,2025-02-23,1,1 Under 6 months,8,0,1 Email ready
+CL-0451,Ines,LAMBERT,ines.lambert@mail.example,1,+32499554098,1,1180,Uccle,Brussels,FR,Webinar,Getting started,Yes,2025-02-01,2025-02,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0452,Yassine,LEROY,yassine.leroy@inbox.example,1,+32499556352,1,4800,Verviers,Wallonia,FR,Webinar,Getting started,Yes,2024-01-12,2024-01,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0453,Sarah,KAYA,sarah.kaya@courrier.example,1,,0,1050,Ixelles,Brussels,NL,Phone line,Security and scams,No,2022-12-07,2022-12,2022 Q4,2024-11-24,4,1 Under 6 months,7,0,5 Do not contact
+CL-0454,Koen,VERMEULEN,koen.vermeulen@webmail.example,1,+32499554498,1,1190,Forest,Brussels,FR,Website form,Taxes,Unknown,2023-12-24,2023-12,2023 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0455,Koen,GOOSSENS,koen.goossens@inbox.example,1,+32499559481,1,1030,Schaerbeek,Brussels,FR,Event,Taxes,Yes,2024-05-15,2024-05,2024 Q2,2024-09-13,6,2 6 to 12 months,8,1,1 Email ready
+CL-0456,Olivier,EL AMRANI,olivier.elamrani@courrier.example,1,+32499554586,1,7000,Mons,Wallonia,FR,Newsletter,Getting started,Unknown,2025-03-01,2025-03,2025 Q1,2025-03-28,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0457,Nicolas,HADDAD,nicolas.haddad@post.example,1,+32499555340,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Security and scams,Yes,,,,2024-03-06,12,3 Over 12 months,7,0,1 Email ready
+CL-0458,Jonas,LEMAIRE,jonas.lemaire@inbox.example,1,+32499556253,1,1348,Louvain-la-Neuve,Wallonia,FR,Webinar,Taxes,Unknown,2024-02-12,2024-02,2024 Q1,2024-04-23,11,2 6 to 12 months,7,0,2 Ask for consent
+CL-0459,Hugo,DELVAUX,hugo.delvaux@post.example,1,+32499551571,1,1030,Schaerbeek,Brussels,EN,Phone line,Investing,Yes,2023-06-03,2023-06,2023 Q2,2024-01-16,14,3 Over 12 months,8,0,1 Email ready
+CL-0460,Bram,DUBOIS,bram.dubois@inbox.example,1,+32499550207,1,1030,Schaerbeek,Brussels,EN,Event,Investing,Unknown,,,,2025-03-22,0,1 Under 6 months,6,0,2 Ask for consent
+CL-0461,Julie,AERTS,julie.aerts@mail.example,1,+32499555240,1,1180,Uccle,Brussels,FR,Webinar,Investing,Unknown,2023-05-06,2023-05,2023 Q2,2025-03-04,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0462,Lucas,HUBERT,lucas.hubert@post.example,1,+32499559459,1,1040,Etterbeek,Brussels,FR,Event,Getting started,Yes,2024-06-06,2024-06,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0463,Inès,ADAM,ines.adam@post.example,1,+32499550582,1,1050,Ixelles,Brussels,FR,Webinar,Getting started,No,2024-03-04,2024-03,2024 Q1,2024-11-06,4,1 Under 6 months,8,0,5 Do not contact
+CL-0464,Nicolas,THIRY,nicolas.thiry@webmail.example,1,+32499554210,1,8500,Kortrijk,Flanders,NL,Website form,Taxes,Unknown,2023-12-08,2023-12,2023 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0466,Manon,MAES,manon.maes@post.example,1,+32499550158,1,1348,Louvain-la-Neuve,Wallonia,FR,Event,Investing,Yes,2024-09-27,2024-09,2024 Q3,2024-10-30,4,1 Under 6 months,8,0,1 Email ready
+CL-0468,Simon,HERMANS,,0,,0,9000,Gent,Flanders,NL,Phone line,Getting started,Unknown,2024-09-05,2024-09,2024 Q3,,,4 Never contacted,4,0,4 To complete
+CL-0469,Pauline,DUBOIS,pauline.dubois@webmail.example,1,+32499556098,1,1060,Saint-Gilles,Brussels,FR,Webinar,Getting started,Unknown,2023-08-10,2023-08,2023 Q3,,,4 Never contacted,6,1,2 Ask for consent
+CL-0470,Jonas,BERTRAND,jonas.bertrand@mail.example,1,+32499556499,1,1030,Schaerbeek,Brussels,FR,Website form,Getting started,Yes,2024-07-03,2024-07,2024 Q3,2024-08-31,6,2 6 to 12 months,8,0,1 Email ready
+CL-0471,Yassine,CHARLIER,yassine.charlier@webmail.example,1,+32499553362,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Security and scams,Unknown,2023-01-08,2023-01,2023 Q1,2024-06-27,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0472,Nicolas,DE CLERCQ,,0,+32499555187,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Website form,Investing,Unknown,2024-01-16,2024-01,2024 Q1,2025-03-30,0,1 Under 6 months,6,0,3 Phone follow-up
+CL-0473,Bram,MAES,bram.maes@inbox.example,1,+32499554555,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Event,Getting started,Yes,,,,2022-08-20,31,3 Over 12 months,7,0,1 Email ready
+CL-0474,Benoît,EL AMRANI,benoit.elamrani@post.example,1,+32499551167,1,3500,Hasselt,Flanders,NL,Website form,Security and scams,Unknown,2023-07-14,2023-07,2023 Q3,2024-08-06,7,2 6 to 12 months,7,0,2 Ask for consent
+CL-0476,Bram,KAYA,bram.kaya@post.example,1,,0,6700,Arlon,Wallonia,FR,Webinar,Getting started,Yes,2022-09-03,2022-09,2022 Q3,2023-02-23,25,3 Over 12 months,7,0,1 Email ready
+CL-0477,Manon,EVRARD,manon.evrard@mail.example,1,+32499557918,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Event,Security and scams,No,2022-08-05,2022-08,2022 Q3,2022-11-27,28,3 Over 12 months,8,0,5 Do not contact
+CL-0478,Sanne,HERMANS,sanne.hermans@post.example,1,+32499554341,1,1190,Forest,Brussels,FR,Website form,Security and scams,Yes,2023-05-02,2023-05,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0479,Pierre,PEETERS,pierre.peeters@mail.example,1,,0,1050,Ixelles,Brussels,FR,Webinar,Getting started,Unknown,2023-11-08,2023-11,2023 Q4,2024-06-30,9,2 6 to 12 months,6,0,2 Ask for consent
+CL-0480,Lucas,AERTS,,0,+32499559586,1,5000,Namur,Wallonia,FR,Event,Investing,Unknown,2024-02-21,2024-02,2024 Q1,2024-09-14,6,2 6 to 12 months,6,0,3 Phone follow-up
+CL-0482,Nora,MERTENS,nora.mertens@mail.example,1,+32499552508,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Event,Unknown,Yes,2023-07-22,2023-07,2023 Q3,2024-08-04,7,2 6 to 12 months,7,0,1 Email ready
+CL-0483,Mehdi,HERMANS,mehdi.hermans@webmail.example,1,+32499550067,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Getting started,Unknown,2024-07-16,2024-07,2024 Q3,2025-02-20,1,1 Under 6 months,7,0,2 Ask for consent
+CL-0484,Inès,BENALI,ines.benali@inbox.example,1,+32499551858,1,8500,Kortrijk,Flanders,NL,Phone line,Security and scams,Yes,2023-11-28,2023-11,2023 Q4,2024-10-12,5,1 Under 6 months,8,1,1 Email ready
+CL-0485,Manon,CLAES,manon.claes@courrier.example,1,+32499557319,1,1190,Forest,Brussels,FR,Webinar,Unknown,Yes,2023-06-26,2023-06,2023 Q2,,,4 Never contacted,6,0,1 Email ready
+CL-0486,Quentin,JACOBS,quentin.jacobs@courrier.example,1,+32499551126,1,1200,Woluwe-Saint-Lambert,Brussels,EN,Webinar,Getting started,Yes,2023-11-25,2023-11,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0487,Lotte,DUPONT,lotte.dupont@mail.example,1,+32499552995,1,7000,Mons,Wallonia,FR,Newsletter,Security and scams,Yes,2024-07-15,2024-07,2024 Q3,2024-12-25,3,1 Under 6 months,8,1,1 Email ready
+CL-0488,David,GOOSSENS,,0,+32499558005,1,1800,Vilvoorde,Flanders,NL,Website form,Unknown,No,2022-11-11,2022-11,2022 Q4,2024-04-21,11,2 6 to 12 months,6,0,5 Do not contact
+CL-0489,Pieter,FRANÇOIS,pieter.francois@webmail.example,1,+32499557155,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Event,Getting started,Yes,2023-07-30,2023-07,2023 Q3,2024-08-18,7,2 6 to 12 months,8,0,1 Email ready
+CL-0490,Daan,DUPONT,daan.dupont@post.example,1,,0,3500,Hasselt,Flanders,EN,Newsletter,Getting started,Yes,2024-10-29,2024-10,2024 Q4,2025-03-14,0,1 Under 6 months,7,0,1 Email ready
+CL-0491,Koen,HERMANS,koen.hermans@webmail.example,1,+32499550641,1,1000,Bruxelles,Brussels,FR,Phone line,Getting started,No,2025-03-13,2025-03,2025 Q1,,,4 Never contacted,7,0,5 Do not contact
+CL-0492,Sophie,PEETERS,sophie.peeters@courrier.example,1,+32499559905,1,2800,Mechelen,Flanders,NL,Newsletter,Getting started,Yes,2025-03-16,2025-03,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0493,An,MARCHAL,an.marchal@webmail.example,1,+32499553457,1,1000,Bruxelles,Brussels,FR,Website form,Getting started,Unknown,2022-07-02,2022-07,2022 Q3,2024-07-12,8,2 6 to 12 months,7,0,2 Ask for consent
+CL-0494,Kevin,DUPONT,,0,+32499558220,1,1500,Halle,Flanders,FR,Website form,Getting started,Unknown,2024-04-01,2024-04,2024 Q2,2024-06-05,9,2 6 to 12 months,6,0,3 Phone follow-up
+CL-0495,Maxime,JADOT,maxime.jadot@webmail.example,1,+32499553004,1,1040,Etterbeek,Brussels,FR,Newsletter,Security and scams,No,2022-04-19,2022-04,2022 Q2,,,4 Never contacted,7,0,5 Do not contact
+CL-0496,Bram,CHARLIER,bram.charlier@inbox.example,1,+32499556028,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Event,Security and scams,Unknown,2022-09-16,2022-09,2022 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0500,Femke,EL AMRANI,femke.elamrani@courrier.example,1,,0,1060,Saint-Gilles,Brussels,FR,Phone line,Getting started,Yes,2023-07-07,2023-07,2023 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-0501,Emma,NOËL,emma.noel@courrier.example,1,+32499550466,1,1000,Bruxelles,Brussels,FR,Newsletter,Getting started,Yes,2024-02-18,2024-02,2024 Q1,2024-11-18,4,1 Under 6 months,8,0,1 Email ready
+CL-0502,Aline,FRANÇOIS,aline.francois@courrier.example,1,+32499552731,1,5000,Namur,Wallonia,FR,Newsletter,Security and scams,Yes,2024-12-06,2024-12,2024 Q4,2025-03-20,0,1 Under 6 months,8,0,1 Email ready
+CL-0503,Mathieu,LECOMTE,mathieu.lecomte@courrier.example,1,+32499550133,1,1180,Uccle,Brussels,FR,Website form,Investing,Unknown,2022-08-24,2022-08,2022 Q3,,,4 Never contacted,6,1,2 Ask for consent
+CL-0504,Tom,LAURENT,tom.laurent@inbox.example,1,,0,5000,Namur,Wallonia,FR,Phone line,Getting started,Yes,2024-01-10,2024-01,2024 Q1,,,4 Never contacted,6,0,1 Email ready
+CL-0506,Lucas,GÉRARD,lucas.gerard@mail.example,1,+32499550890,1,1040,Etterbeek,Brussels,NL,Newsletter,Getting started,No,2023-01-09,2023-01,2023 Q1,,,4 Never contacted,7,0,5 Do not contact
+CL-0508,Koen,NGUYEN,koen.nguyen@mail.example,1,+32499559240,1,4000,Liège,Wallonia,FR,Website form,Investing,Yes,2025-03-14,2025-03,2025 Q1,2025-03-24,0,1 Under 6 months,8,0,1 Email ready
+CL-0509,Emma,MICHIELS,emma.michiels@webmail.example,1,+32499550543,1,1030,Schaerbeek,Brussels,EN,Webinar,Getting started,No,2023-11-20,2023-11,2023 Q4,2024-10-20,5,1 Under 6 months,8,0,5 Do not contact
+CL-0510,Lucas,MASSART,lucas.massart@mail.example,1,+32499559457,1,1000,Bruxelles,Brussels,FR,Newsletter,Security and scams,Unknown,2025-01-11,2025-01,2025 Q1,2025-03-19,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0511,Amélie,HENRY,,0,,0,1050,Ixelles,Brussels,Unknown,Webinar,Investing,Yes,2023-03-28,2023-03,2023 Q1,2025-02-07,1,1 Under 6 months,5,0,4 To complete
+CL-0512,Emma,MASSART,emma.massart@inbox.example,1,+32499558165,1,1050,Ixelles,Brussels,NL,Website form,Getting started,Yes,2024-04-04,2024-04,2024 Q2,2024-10-10,5,1 Under 6 months,8,0,1 Email ready
+CL-0513,Eva,MERTENS,eva.mertens@webmail.example,1,+32499552362,1,8500,Kortrijk,Flanders,NL,Newsletter,Taxes,Yes,2024-11-27,2024-11,2024 Q4,2025-01-25,2,1 Under 6 months,8,0,1 Email ready
+CL-0514,Jef,PETIT,jef.petit@webmail.example,1,+32499552456,1,6700,Arlon,Wallonia,FR,Website form,Investing,Yes,2023-02-08,2023-02,2023 Q1,2024-12-17,3,1 Under 6 months,8,0,1 Email ready
+CL-0515,Thomas,MERTENS,thomas.mertens@post.example,1,+32499559883,1,1400,Nivelles,Wallonia,FR,Newsletter,Investing,Unknown,2022-10-31,2022-10,2022 Q4,2024-06-22,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0516,Arthur,DELVAUX,arthur.delvaux@inbox.example,1,+32499557541,1,1300,Wavre,Wallonia,FR,Event,Getting started,No,2023-04-01,2023-04,2023 Q2,2024-06-08,9,2 6 to 12 months,8,0,5 Do not contact
+CL-0517,Benoît,YILMAZ,benoit.yilmaz@courrier.example,1,+32499551552,1,1060,Saint-Gilles,Brussels,FR,Website form,Getting started,Yes,2024-09-08,2024-09,2024 Q3,2024-09-12,6,2 6 to 12 months,8,0,1 Email ready
+CL-0518,Amélie,HADDAD,amelie.haddad@mail.example,1,+32499555915,1,1200,Woluwe-Saint-Lambert,Brussels,EN,Website form,Getting started,Yes,2022-08-22,2022-08,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0519,Léa,MASSART,lea.massart@mail.example,1,+32499555265,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Security and scams,Unknown,2024-10-21,2024-10,2024 Q4,2025-01-06,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0520,Pieter,NOËL,pieter.noel@post.example,1,+32499552524,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Getting started,Yes,2023-08-20,2023-08,2023 Q3,2024-10-05,5,1 Under 6 months,8,0,1 Email ready
+CL-0521,Tom,GOOSSENS,tom.goossens@mail.example,1,+32499556266,1,9300,Aalst,Flanders,FR,Webinar,Security and scams,Yes,2024-01-01,2024-01,2024 Q1,2024-05-22,10,2 6 to 12 months,8,0,1 Email ready
+CL-0523,Nicolas,MICHIELS,nicolas.michiels@inbox.example,1,+32499551873,1,1070,Anderlecht,Brussels,NL,Webinar,Taxes,Unknown,2024-08-29,2024-08,2024 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0524,Daan,MERTENS,daan.mertens@courrier.example,1,,0,1190,Forest,Brussels,Unknown,Webinar,Security and scams,Unknown,2024-04-03,2024-04,2024 Q2,,,4 Never contacted,4,0,2 Ask for consent
+CL-0525,Pierre,AERTS,pierre.aerts@inbox.example,1,+32499552739,1,1060,Saint-Gilles,Brussels,NL,Event,Getting started,Unknown,,,,2024-04-05,11,2 6 to 12 months,6,0,2 Ask for consent
+CL-0526,Sarah,VERMEULEN,sarah.vermeulen@inbox.example,1,+32499553348,1,1190,Forest,Brussels,FR,Event,Getting started,Unknown,2024-04-09,2024-04,2024 Q2,2025-01-26,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0527,Quentin,DE CLERCQ,quentin.declercq@inbox.example,1,+32499552821,1,1400,Nivelles,Wallonia,EN,Website form,Getting started,No,2024-12-27,2024-12,2024 Q4,2025-01-30,1,1 Under 6 months,8,0,5 Do not contact
+CL-0528,Sanne,MASSART,sanne.massart@mail.example,1,+32499559283,1,1050,Ixelles,Brussels,NL,Newsletter,Getting started,Yes,2023-05-09,2023-05,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0529,Sophie,SIMON,sophie.simon@webmail.example,1,,0,1060,Saint-Gilles,Brussels,FR,Webinar,Taxes,Yes,2024-04-27,2024-04,2024 Q2,2024-05-08,10,2 6 to 12 months,7,0,1 Email ready
+CL-0530,Lotte,VAN DAMME,lotte.vandamme@inbox.example,1,+32499557448,1,9300,Aalst,Flanders,NL,Newsletter,Taxes,Yes,2023-07-03,2023-07,2023 Q3,2024-04-11,11,2 6 to 12 months,8,0,1 Email ready
+CL-0531,Karim,LAMBERT,karim.lambert@mail.example,1,+32499550023,1,1500,Halle,Flanders,NL,Newsletter,Getting started,Unknown,2022-04-12,2022-04,2022 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0532,Lucas,HERMANS,lucas.hermans@inbox.example,1,+32499555039,1,1050,Ixelles,Brussels,FR,Newsletter,Investing,Yes,2022-04-05,2022-04,2022 Q2,2025-01-28,2,1 Under 6 months,8,0,1 Email ready
+CL-0533,Camille,MAES,camille.maes@post.example,1,+32499554002,1,6700,Arlon,Wallonia,FR,Phone line,Investing,Yes,2023-11-23,2023-11,2023 Q4,2024-03-12,12,3 Over 12 months,8,0,1 Email ready
+CL-0534,Thomas,AERTS,thomas.aerts@post.example,1,+32499555032,1,8500,Kortrijk,Flanders,NL,Event,Security and scams,Yes,2023-09-01,2023-09,2023 Q3,2024-01-14,14,3 Over 12 months,8,0,1 Email ready
+CL-0535,Romain,MASSART,romain.massart@mail.example,1,,0,7000,Mons,Wallonia,FR,Webinar,Getting started,No,2024-06-22,2024-06,2024 Q2,2024-06-29,9,2 6 to 12 months,7,0,5 Do not contact
+CL-0536,Yassine,VAN DAMME,yassine.vandamme@courrier.example,1,,0,1500,Halle,Flanders,FR,Webinar,Security and scams,Yes,2022-09-28,2022-09,2022 Q3,2022-12-04,27,3 Over 12 months,7,0,1 Email ready
+CL-0537,Eva,WOUTERS,eva.wouters@courrier.example,1,+32499551047,1,1190,Forest,Brussels,FR,Website form,Getting started,Yes,2023-05-19,2023-05,2023 Q2,2024-07-24,8,2 6 to 12 months,8,0,1 Email ready
+CL-0538,Nora,SEGERS,nora.segers@webmail.example,1,+32499556006,1,1050,Ixelles,Brussels,Unknown,Newsletter,Getting started,Yes,2023-04-21,2023-04,2023 Q2,2023-06-05,21,3 Over 12 months,7,0,1 Email ready
+CL-0539,David,KAYA,david.kaya@mail.example,1,+32499553234,1,1060,Saint-Gilles,Brussels,NL,Newsletter,Security and scams,Yes,2025-02-27,2025-02,2025 Q1,,,4 Never contacted,7,1,1 Email ready
+CL-0540,Nora,GÉRARD,nora.gerard@post.example,1,+32499552225,1,6700,Arlon,Wallonia,FR,Newsletter,Getting started,Yes,2023-07-29,2023-07,2023 Q3,2024-08-19,7,2 6 to 12 months,8,0,1 Email ready
+CL-0541,Julie,VAN DAMME,julie.vandamme@post.example,1,+32499554869,1,1200,Woluwe-Saint-Lambert,Brussels,NL,Webinar,Security and scams,No,2024-02-05,2024-02,2024 Q1,2024-05-02,10,2 6 to 12 months,8,0,5 Do not contact
+CL-0542,Camille,PETIT,camille.petit@courrier.example,1,+32499559622,1,1030,Schaerbeek,Brussels,FR,Webinar,Security and scams,Unknown,2023-09-06,2023-09,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0543,Benoît,COLLIN,benoit.collin@inbox.example,1,+32499553201,1,1190,Forest,Brussels,FR,Website form,Investing,Unknown,2022-10-23,2022-10,2022 Q4,2022-12-10,27,3 Over 12 months,7,0,2 Ask for consent
+CL-0544,Daan,WOUTERS,daan.wouters@inbox.example,1,+32499557398,1,4800,Verviers,Wallonia,FR,Webinar,Taxes,Unknown,2025-01-05,2025-01,2025 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0546,Romain,DUMONT,romain.dumont@courrier.example,1,+32499559660,1,1030,Schaerbeek,Brussels,FR,Website form,Getting started,Unknown,2024-10-12,2024-10,2024 Q4,2025-03-30,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0547,Charlotte,LAMBERT,charlotte.lambert@webmail.example,1,+32499553771,1,1180,Uccle,Brussels,FR,Newsletter,Getting started,Unknown,2024-05-04,2024-05,2024 Q2,2025-03-11,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0548,Thomas,DELVAUX,thomas.delvaux@webmail.example,1,,0,1000,Bruxelles,Brussels,EN,Event,Investing,Yes,2022-09-04,2022-09,2022 Q3,2022-09-27,30,3 Over 12 months,7,0,1 Email ready
+CL-0549,Kevin,MICHIELS,kevin.michiels@inbox.example,1,,0,6000,Charleroi,Wallonia,FR,Webinar,Security and scams,Yes,2023-09-12,2023-09,2023 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-0550,Sanne,WILLEMS,sanne.willems@courrier.example,1,+32499551904,1,1070,Anderlecht,Brussels,EN,Webinar,Security and scams,Unknown,2024-05-03,2024-05,2024 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0551,Koen,DESMET,koen.desmet@courrier.example,1,+32499551912,1,1300,Wavre,Wallonia,FR,Webinar,Getting started,Yes,2024-02-15,2024-02,2024 Q1,,,4 Never contacted,7,1,1 Email ready
+CL-0552,Marie,GOOSSENS,marie.goossens@webmail.example,1,,0,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Security and scams,Unknown,2024-12-02,2024-12,2024 Q4,2024-12-09,3,1 Under 6 months,6,0,2 Ask for consent
+CL-0553,Emma,EL AMRANI,,0,+32499552053,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Security and scams,Yes,2023-06-17,2023-06,2023 Q2,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0554,Sanne,DE CLERCQ,sanne.declercq@courrier.example,1,+32499552726,1,1000,Bruxelles,Brussels,NL,Webinar,Investing,Unknown,2024-05-25,2024-05,2024 Q2,2024-06-15,9,2 6 to 12 months,7,1,2 Ask for consent
+CL-0555,Julien,SEGERS,julien.segers@post.example,1,+32499554044,1,1190,Forest,Brussels,FR,Webinar,Security and scams,Unknown,2024-02-27,2024-02,2024 Q1,2024-12-13,3,1 Under 6 months,7,0,2 Ask for consent
+CL-0556,Lotte,SIMON,lotte.simon@inbox.example,1,,0,1400,Nivelles,Wallonia,FR,Webinar,Investing,Unknown,2024-01-08,2024-01,2024 Q1,2024-01-20,14,3 Over 12 months,6,0,2 Ask for consent
+CL-0557,Pauline,DE CLERCQ,pauline.declercq@mail.example,1,+32499556783,1,1500,Halle,Flanders,NL,Newsletter,Security and scams,Yes,2023-05-21,2023-05,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0558,Fatima,KAYA,fatima.kaya@webmail.example,1,,0,1300,Wavre,Wallonia,FR,Webinar,Security and scams,Yes,2022-06-30,2022-06,2022 Q2,2024-09-27,6,2 6 to 12 months,7,0,1 Email ready
+CL-0560,Amélie,CLAES,amelie.claes@webmail.example,1,+32499553243,1,1500,Halle,Flanders,NL,Website form,Security and scams,Yes,2023-11-06,2023-11,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0561,Ines,PAUWELS,ines.pauwels@webmail.example,1,+32499559557,1,1070,Anderlecht,Brussels,EN,Phone line,Getting started,Yes,2022-08-10,2022-08,2022 Q3,2024-04-07,11,2 6 to 12 months,8,0,1 Email ready
+CL-0562,Koen,JACOBS,koen.jacobs@post.example,1,+32499551993,1,1060,Saint-Gilles,Brussels,FR,Website form,Security and scams,Yes,2024-07-13,2024-07,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0563,Mathieu,LECOMTE,mathieu.lecomte@mail.example,1,,0,1200,Woluwe-Saint-Lambert,Brussels,FR,Website form,Investing,Yes,2024-02-07,2024-02,2024 Q1,2025-02-15,1,1 Under 6 months,7,0,1 Email ready
+CL-0564,Nora,SIMON,nora.simon@inbox.example,1,+32499559794,1,1070,Anderlecht,Brussels,NL,Event,Getting started,Yes,2025-02-07,2025-02,2025 Q1,2025-02-07,1,1 Under 6 months,8,0,1 Email ready
+CL-0565,Nicolas,YILMAZ,nicolas.yilmaz@inbox.example,1,+32499553148,1,1180,Uccle,Brussels,NL,Newsletter,Security and scams,Unknown,2024-07-08,2024-07,2024 Q3,2024-09-09,6,2 6 to 12 months,7,1,2 Ask for consent
+CL-0566,Clara,CHARLIER,clara.charlier@post.example,1,+32499554246,1,1040,Etterbeek,Brussels,FR,Phone line,Getting started,Yes,2022-10-17,2022-10,2022 Q4,2023-10-04,17,3 Over 12 months,8,0,1 Email ready
+CL-0567,Julien,COLLIN,julien.collin@webmail.example,1,+32499555125,1,1200,Woluwe-Saint-Lambert,Brussels,Unknown,Phone line,Getting started,Yes,2023-02-15,2023-02,2023 Q1,2024-12-11,3,1 Under 6 months,7,0,1 Email ready
+CL-0570,Sophie,NOËL,sophie.noel@mail.example,1,+32499551439,1,6700,Arlon,Wallonia,FR,Phone line,Security and scams,No,2023-07-09,2023-07,2023 Q3,,,4 Never contacted,7,0,5 Do not contact
+CL-0571,Laura,BERTRAND,laura.bertrand@courrier.example,1,+32499557694,1,1190,Forest,Brussels,FR,Webinar,Security and scams,Unknown,2022-05-10,2022-05,2022 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0572,Romain,FONTAINE,romain.fontaine@inbox.example,1,+32499550765,1,7500,Tournai,Wallonia,FR,Webinar,Security and scams,Yes,2024-06-15,2024-06,2024 Q2,2024-10-03,5,1 Under 6 months,8,0,1 Email ready
+CL-0573,Aya,YILMAZ,aya.yilmaz@inbox.example,1,,0,1030,Schaerbeek,Brussels,EN,Webinar,Getting started,Unknown,2024-04-01,2024-04,2024 Q2,2025-02-10,1,1 Under 6 months,6,0,2 Ask for consent
+CL-0574,Aya,DUPONT,aya.dupont@post.example,1,+32499558478,1,8000,Brugge,Flanders,EN,Phone line,Investing,Unknown,2022-08-21,2022-08,2022 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0575,Aya,DESMET,aya.desmet2@mail.example,1,+32499555049,1,1190,Forest,Brussels,FR,Phone line,Taxes,Yes,2022-11-27,2022-11,2022 Q4,2024-01-14,14,3 Over 12 months,8,0,1 Email ready
+CL-0576,Lies,PAUWELS,lies.pauwels@courrier.example,1,+32499551625,1,1190,Forest,Brussels,FR,Event,Unknown,Yes,2023-06-20,2023-06,2023 Q2,2023-10-07,17,3 Over 12 months,7,0,1 Email ready
+CL-0577,Yassine,DUBOIS,yassine.dubois@webmail.example,1,+32499559681,1,1060,Saint-Gilles,Brussels,EN,Webinar,Investing,Yes,2024-01-20,2024-01,2024 Q1,2024-04-18,11,2 6 to 12 months,8,0,1 Email ready
+CL-0578,Aya,CARLIER,aya.carlier@inbox.example,1,+32499551491,1,1050,Ixelles,Brussels,FR,Newsletter,Taxes,Yes,2023-03-21,2023-03,2023 Q1,2023-04-15,23,3 Over 12 months,8,0,1 Email ready
+CL-0579,Quentin,THIRY,quentin.thiry@inbox.example,1,+32499553928,1,1060,Saint-Gilles,Brussels,NL,Webinar,Taxes,Yes,2025-02-26,2025-02,2025 Q1,2025-03-17,0,1 Under 6 months,8,0,1 Email ready
+CL-0581,Chloé,DE SMET,chloe.desmet@webmail.example,1,+32499558439,1,4800,Verviers,Wallonia,FR,Webinar,Getting started,Yes,2023-03-12,2023-03,2023 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0582,Laura,CHARLIER,,0,+32499550436,1,6700,Arlon,Wallonia,FR,Website form,Getting started,Yes,2023-09-28,2023-09,2023 Q3,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0583,Lotte,MICHIELS,lotte.michiels@courrier.example,1,+32499557771,1,1060,Saint-Gilles,Brussels,FR,Website form,Getting started,No,2022-08-18,2022-08,2022 Q3,2024-06-04,9,2 6 to 12 months,8,0,5 Do not contact
+CL-0584,Arthur,GOOSSENS,arthur.goossens@post.example,1,+32499556025,1,9300,Aalst,Flanders,NL,Newsletter,Taxes,No,2024-03-29,2024-03,2024 Q1,2024-10-07,5,1 Under 6 months,8,1,5 Do not contact
+CL-0585,Benoît,DELVAUX,benoit.delvaux@inbox.example,1,,0,1060,Saint-Gilles,Brussels,EN,Webinar,Getting started,No,2023-08-05,2023-08,2023 Q3,2025-02-17,1,1 Under 6 months,7,0,5 Do not contact
+CL-0586,An,SIMON,an.simon@inbox.example,1,,0,7500,Tournai,Wallonia,FR,Website form,Getting started,Yes,2023-07-19,2023-07,2023 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-0587,Clara,MICHIELS,clara.michiels@inbox.example,1,+32499550395,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Security and scams,Unknown,,,,2025-01-17,2,1 Under 6 months,6,0,2 Ask for consent
+CL-0588,Céline,LEROY,celine.leroy@mail.example,1,+32499556574,1,1060,Saint-Gilles,Brussels,FR,Webinar,Investing,Yes,2025-01-10,2025-01,2025 Q1,2025-03-21,0,1 Under 6 months,8,0,1 Email ready
+CL-0589,Olivier,PEETERS,olivier.peeters@courrier.example,1,+32499550186,1,1180,Uccle,Brussels,FR,Phone line,Getting started,Unknown,2024-11-15,2024-11,2024 Q4,2025-01-27,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0590,Laura,GOOSSENS,laura.goossens@webmail.example,1,+32499559538,1,1180,Uccle,Brussels,FR,Webinar,Taxes,Unknown,2024-09-18,2024-09,2024 Q3,2025-01-23,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0591,Céline,SMETS,celine.smets@webmail.example,1,+32499558492,1,1060,Saint-Gilles,Brussels,FR,Webinar,Getting started,Yes,2024-03-05,2024-03,2024 Q1,2025-01-08,2,1 Under 6 months,8,0,1 Email ready
+CL-0592,Amélie,DUMONT,amelie.dumont@courrier.example,1,+32499558054,1,1180,Uccle,Brussels,FR,Newsletter,Investing,Yes,2024-03-28,2024-03,2024 Q1,2024-12-27,3,1 Under 6 months,8,0,1 Email ready
+CL-0593,Léa,GÉRARD,lea.gerard@post.example,1,+32499551094,1,9300,Aalst,Flanders,Unknown,Event,Investing,Yes,2022-06-25,2022-06,2022 Q2,2023-08-19,19,3 Over 12 months,7,0,1 Email ready
+CL-0594,Arthur,SMETS,arthur.smets@mail.example,1,,0,8000,Brugge,Flanders,Unknown,Newsletter,Security and scams,Unknown,2023-02-02,2023-02,2023 Q1,2025-02-16,1,1 Under 6 months,5,0,2 Ask for consent
+CL-0595,Noor,MERTENS,noor.mertens@mail.example,1,+32499555625,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Event,Investing,Yes,2022-10-10,2022-10,2022 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0596,Aline,JADOT,aline.jadot@inbox.example,1,+32499559670,1,6700,Arlon,Wallonia,FR,Event,Getting started,No,2023-05-21,2023-05,2023 Q2,,,4 Never contacted,7,0,5 Do not contact
+CL-0597,Amélie,SEGERS,amelie.segers@courrier.example,1,+32499558576,1,5000,Namur,Wallonia,FR,Event,Investing,Yes,2025-01-21,2025-01,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0598,Emma,MICHIELS,emma.michiels@inbox.example,1,+32499558116,1,5000,Namur,Wallonia,FR,Event,Security and scams,Unknown,2024-05-23,2024-05,2024 Q2,2025-03-07,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0599,Céline,MASSART,celine.massart@mail.example,1,+32499559372,1,7000,Mons,Wallonia,Unknown,Website form,Unknown,No,2023-10-22,2023-10,2023 Q4,2023-12-14,15,3 Over 12 months,6,0,5 Do not contact
+CL-0600,Arthur,LAURENT,arthur.laurent@post.example,1,+32499556993,1,1348,Louvain-la-Neuve,Wallonia,Unknown,Website form,Investing,Yes,2023-10-18,2023-10,2023 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0601,Bram,LAMBERT,bram.lambert@mail.example,1,,0,1070,Anderlecht,Brussels,FR,Newsletter,Security and scams,Yes,2025-02-24,2025-02,2025 Q1,2025-03-17,0,1 Under 6 months,7,0,1 Email ready
+CL-0602,Aya,WOUTERS,aya.wouters@inbox.example,1,,0,2000,Antwerpen,Flanders,NL,Website form,Security and scams,Yes,2024-12-05,2024-12,2024 Q4,2024-12-25,3,1 Under 6 months,7,0,1 Email ready
+CL-0603,Céline,DE SMET,celine.desmet@inbox.example,1,+32499555794,1,2800,Mechelen,Flanders,NL,Newsletter,Investing,Yes,2023-10-02,2023-10,2023 Q4,,,4 Never contacted,7,1,1 Email ready
+CL-0604,Emma,CHARLIER,emma.charlier@inbox.example,1,+32499559950,1,1000,Bruxelles,Brussels,FR,Newsletter,Security and scams,Unknown,2023-03-28,2023-03,2023 Q1,2024-07-07,8,2 6 to 12 months,7,0,2 Ask for consent
+CL-0605,Inès,DUBOIS,ines.dubois@webmail.example,1,,0,1070,Anderlecht,Brussels,EN,Website form,Security and scams,Yes,2024-11-26,2024-11,2024 Q4,2024-12-14,3,1 Under 6 months,7,0,1 Email ready
+CL-0606,Pierre,SMETS,pierre.smets@webmail.example,1,+32499553178,1,1050,Ixelles,Brussels,FR,Webinar,Getting started,Unknown,2023-06-24,2023-06,2023 Q2,2024-09-09,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0607,Sanne,JANSSENS,sanne.janssens@post.example,1,+32499556837,1,1000,Bruxelles,Brussels,NL,Phone line,Investing,Yes,,,,2024-12-08,3,1 Under 6 months,7,0,1 Email ready
+CL-0608,Clara,DUPONT,clara.dupont@webmail.example,1,+32499551767,1,1070,Anderlecht,Brussels,FR,Event,Getting started,No,2024-11-17,2024-11,2024 Q4,,,4 Never contacted,7,0,5 Do not contact
+CL-0609,Arthur,DENIS,arthur.denis@post.example,1,+32499558175,1,1500,Halle,Flanders,EN,Webinar,Security and scams,Yes,2023-02-03,2023-02,2023 Q1,2024-01-27,14,3 Over 12 months,8,0,1 Email ready
+CL-0610,Antoine,FRANÇOIS,antoine.francois@webmail.example,1,+32499552466,1,1180,Uccle,Brussels,NL,Event,Security and scams,Unknown,2024-03-30,2024-03,2024 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0611,Simon,LEROY,,0,,0,1800,Vilvoorde,Flanders,NL,Phone line,Getting started,No,2024-04-04,2024-04,2024 Q2,2024-04-29,11,2 6 to 12 months,6,0,5 Do not contact
+CL-0612,Lucas,DUPONT,lucas.dupont@webmail.example,1,+32499553086,1,1400,Nivelles,Wallonia,FR,Website form,Taxes,No,2023-12-17,2023-12,2023 Q4,2024-03-12,12,3 Over 12 months,8,0,5 Do not contact
+CL-0613,Thomas,SEGERS,thomas.segers@mail.example,1,+32499556419,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Security and scams,Yes,2024-03-20,2024-03,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0614,Chloé,NOËL,chloe.noel@webmail.example,1,+32499550845,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Newsletter,Getting started,Yes,2022-08-28,2022-08,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0615,Sarah,FRANÇOIS,,0,+32499557247,1,9300,Aalst,Flanders,NL,Webinar,Getting started,Yes,2024-05-21,2024-05,2024 Q2,2024-10-12,5,1 Under 6 months,7,0,3 Phone follow-up
+CL-0616,Aya,HADDAD,aya.haddad@inbox.example,1,+32499553047,1,6000,Charleroi,Wallonia,FR,Event,Getting started,Yes,2022-05-03,2022-05,2022 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0617,Jonas,HUBERT,jonas.hubert@webmail.example,1,+32499558543,1,1800,Vilvoorde,Flanders,NL,Newsletter,Taxes,Yes,2023-06-03,2023-06,2023 Q2,2025-02-21,1,1 Under 6 months,8,0,1 Email ready
+CL-0618,Sarah,DUBOIS,sarah.dubois@post.example,1,,0,7000,Mons,Wallonia,Unknown,Phone line,Investing,No,2023-12-24,2023-12,2023 Q4,2024-03-06,12,3 Over 12 months,6,0,5 Do not contact
+CL-0619,Noor,DE CLERCQ,noor.declercq@mail.example,1,+32499556866,1,1180,Uccle,Brussels,FR,Webinar,Getting started,Yes,2024-08-02,2024-08,2024 Q3,2024-08-20,7,2 6 to 12 months,8,0,1 Email ready
+CL-0620,Benoît,CHARLIER,benoit.charlier2@courrier.example,1,+32499553454,1,7500,Tournai,Wallonia,EN,Event,Getting started,Yes,2024-11-21,2024-11,2024 Q4,2025-01-02,2,1 Under 6 months,8,0,1 Email ready
+CL-0621,Laura,LECOMTE,laura.lecomte@courrier.example,1,+32499553294,1,2000,Antwerpen,Flanders,NL,Newsletter,Getting started,Yes,2024-05-05,2024-05,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0622,Pierre,KAYA,pierre.kaya@inbox.example,1,+32499557634,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Phone line,Investing,Yes,2024-08-09,2024-08,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0623,Daan,KAYA,daan.kaya2@webmail.example,1,+32499559907,1,9000,Gent,Flanders,NL,Webinar,Security and scams,Yes,2025-02-06,2025-02,2025 Q1,2025-03-08,0,1 Under 6 months,8,0,1 Email ready
+CL-0624,Benoît,VERMEULEN,benoit.vermeulen@webmail.example,1,+32499552113,1,1030,Schaerbeek,Brussels,FR,Webinar,Security and scams,No,2024-11-08,2024-11,2024 Q4,2025-01-29,2,1 Under 6 months,8,0,5 Do not contact
+CL-0625,Arthur,JANSSENS,arthur.janssens@courrier.example,1,+32499555029,1,1030,Schaerbeek,Brussels,FR,Webinar,Taxes,Unknown,2024-06-17,2024-06,2024 Q2,2025-03-31,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0626,Simon,JACOBS,simon.jacobs@inbox.example,1,+32499553650,1,1000,Bruxelles,Brussels,FR,Newsletter,Security and scams,Yes,2023-04-28,2023-04,2023 Q2,2023-08-07,19,3 Over 12 months,8,0,1 Email ready
+CL-0627,Amélie,DELVAUX,amelie.delvaux@mail.example,1,+32499558355,1,1500,Halle,Flanders,FR,Phone line,Investing,Yes,2024-02-16,2024-02,2024 Q1,2024-09-16,6,2 6 to 12 months,8,0,1 Email ready
+CL-0628,Quentin,PETIT,quentin.petit@inbox.example,1,+32499555462,1,1500,Halle,Flanders,Unknown,Phone line,Getting started,Yes,2024-03-08,2024-03,2024 Q1,,,4 Never contacted,6,0,1 Email ready
+CL-0629,Jonas,THIRY,jonas.thiry@courrier.example,1,+32499552230,1,5000,Namur,Wallonia,FR,Newsletter,Getting started,Yes,2022-12-21,2022-12,2022 Q4,2024-08-28,7,2 6 to 12 months,8,0,1 Email ready
+CL-0630,Mathieu,YILMAZ,mathieu.yilmaz@webmail.example,1,+32499550251,1,1030,Schaerbeek,Brussels,FR,Webinar,Taxes,Yes,2023-08-15,2023-08,2023 Q3,2024-12-31,2,1 Under 6 months,8,0,1 Email ready
+CL-0631,Lies,MICHIELS,lies.michiels@courrier.example,1,+32499552336,1,1300,Wavre,Wallonia,FR,Website form,Getting started,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-0632,Marie,CHARLIER,marie.charlier@courrier.example,1,+32499558865,1,5000,Namur,Wallonia,FR,Website form,Getting started,Yes,2024-11-07,2024-11,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0633,Lies,NGUYEN,lies.nguyen@inbox.example,1,+32499553679,1,4800,Verviers,Wallonia,FR,Newsletter,Security and scams,Yes,2022-05-19,2022-05,2022 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0634,Koen,LEMAIRE,koen.lemaire@inbox.example,1,,0,1050,Ixelles,Brussels,EN,Website form,Security and scams,Yes,,,,,,4 Never contacted,5,0,1 Email ready
+CL-0635,Léa,DUPONT,lea.dupont@courrier.example,1,+32499555519,1,3000,Leuven,Flanders,FR,Phone line,Security and scams,Yes,2025-02-13,2025-02,2025 Q1,2025-03-23,0,1 Under 6 months,8,0,1 Email ready
+CL-0636,Clara,MERTENS,clara.mertens@webmail.example,1,+32499557193,1,1400,Nivelles,Wallonia,FR,Webinar,Unknown,No,2023-11-01,2023-11,2023 Q4,2024-01-04,14,3 Over 12 months,7,0,5 Do not contact
+CL-0637,Léa,COLLIN,lea.collin@inbox.example,1,+32499550263,1,8500,Kortrijk,Flanders,NL,Phone line,Getting started,Unknown,2024-01-08,2024-01,2024 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0638,Sarah,NGUYEN,sarah.nguyen@courrier.example,1,+32499554356,1,1190,Forest,Brussels,NL,Webinar,Security and scams,Yes,2022-07-15,2022-07,2022 Q3,2023-11-08,16,3 Over 12 months,8,0,1 Email ready
+CL-0642,Sanne,FONTAINE,sanne.fontaine@post.example,1,+32499558911,1,1060,Saint-Gilles,Brussels,NL,Newsletter,Getting started,Yes,2023-10-17,2023-10,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0643,Inès,HENRY,ines.henry@post.example,1,+32499554148,1,1040,Etterbeek,Brussels,FR,Event,Investing,Unknown,,,,2024-07-11,8,2 6 to 12 months,6,0,2 Ask for consent
+CL-0644,Mathieu,MAES,mathieu.maes@post.example,1,+32499559723,1,6700,Arlon,Wallonia,FR,Event,Security and scams,Yes,2022-05-16,2022-05,2022 Q2,,,4 Never contacted,7,1,1 Email ready
+CL-0646,Thomas,MARCHAL,thomas.marchal@webmail.example,1,+32499555423,1,6000,Charleroi,Wallonia,FR,Newsletter,Getting started,Unknown,2023-12-25,2023-12,2023 Q4,2024-09-19,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0647,Koen,DELVAUX,koen.delvaux@webmail.example,1,,0,1030,Schaerbeek,Brussels,EN,Webinar,Investing,Yes,2023-07-29,2023-07,2023 Q3,2024-10-28,5,1 Under 6 months,7,0,1 Email ready
+CL-0648,David,SMETS,david.smets@courrier.example,1,+32499554954,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Phone line,Security and scams,Unknown,2023-04-15,2023-04,2023 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0649,Clara,HADDAD,clara.haddad@mail.example,1,+32499558792,1,6000,Charleroi,Wallonia,FR,Webinar,Getting started,Yes,2024-05-20,2024-05,2024 Q2,2024-11-19,4,1 Under 6 months,8,0,1 Email ready
+CL-0651,Laura,MERTENS,laura.mertens@webmail.example,1,+32499556885,1,1040,Etterbeek,Brussels,FR,Newsletter,Taxes,Unknown,2023-03-18,2023-03,2023 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0653,Nora,FONTAINE,nora.fontaine@webmail.example,1,+32499551454,1,4800,Verviers,Wallonia,FR,Website form,Taxes,Unknown,2022-07-20,2022-07,2022 Q3,2023-03-03,24,3 Over 12 months,7,0,2 Ask for consent
+CL-0654,Kevin,THIRY,kevin.thiry@post.example,1,+32499557530,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Phone line,Getting started,Unknown,2024-12-20,2024-12,2024 Q4,2025-03-11,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0656,Kevin,LAMBERT,kevin.lambert@inbox.example,1,+32499551860,1,1300,Wavre,Wallonia,EN,Webinar,Investing,Yes,2024-01-14,2024-01,2024 Q1,2024-06-11,9,2 6 to 12 months,8,0,1 Email ready
+CL-0657,Pieter,DELVAUX,pieter.delvaux@courrier.example,1,+32499553740,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Webinar,Investing,Yes,2022-09-05,2022-09,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0658,Marie,NGUYEN,,0,+32499557207,1,1050,Ixelles,Brussels,FR,Event,Getting started,Unknown,2024-09-17,2024-09,2024 Q3,2025-03-17,0,1 Under 6 months,6,0,3 Phone follow-up
+CL-0659,Fatima,SIMON,fatima.simon@inbox.example,1,+32499552636,1,1400,Nivelles,Wallonia,FR,Newsletter,Taxes,Unknown,2023-08-04,2023-08,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0660,Jonas,LAMBERT,jonas.lambert@webmail.example,1,+32499552197,1,1190,Forest,Brussels,FR,Webinar,Unknown,Yes,,,,,,4 Never contacted,5,0,1 Email ready
+CL-0661,Pieter,CHARLIER,pieter.charlier@webmail.example,1,+32499552439,1,6000,Charleroi,Wallonia,FR,Event,Taxes,Yes,2023-12-06,2023-12,2023 Q4,2024-05-11,10,2 6 to 12 months,8,0,1 Email ready
+CL-0662,Ines,PAUWELS,ines.pauwels@inbox.example,1,+32499559651,1,1060,Saint-Gilles,Brussels,FR,Phone line,Security and scams,Yes,2025-01-31,2025-01,2025 Q1,2025-02-22,1,1 Under 6 months,8,1,1 Email ready
+CL-0663,Charlotte,RENARD,charlotte.renard@inbox.example,1,+32499559925,1,6700,Arlon,Wallonia,FR,Webinar,Getting started,Yes,2024-05-11,2024-05,2024 Q2,2024-05-23,10,2 6 to 12 months,8,0,1 Email ready
+CL-0664,Inès,DE SMET,ines.desmet@mail.example,1,+32499556962,1,1050,Ixelles,Brussels,EN,Website form,Getting started,Yes,2023-09-19,2023-09,2023 Q3,,,4 Never contacted,7,1,1 Email ready
+CL-0665,Mathieu,LECOMTE,mathieu.lecomte2@inbox.example,1,+32499551941,1,1190,Forest,Brussels,EN,Event,Getting started,Unknown,2022-09-22,2022-09,2022 Q3,2024-05-03,10,2 6 to 12 months,7,0,2 Ask for consent
+CL-0666,Daan,EL AMRANI,daan.elamrani@inbox.example,1,,0,1080,Molenbeek-Saint-Jean,Brussels,FR,Event,Taxes,Yes,2023-06-15,2023-06,2023 Q2,2023-09-20,18,3 Over 12 months,7,0,1 Email ready
+CL-0668,Emma,GÉRARD,emma.gerard@inbox.example,1,+32499551905,1,1180,Uccle,Brussels,NL,Event,Security and scams,Yes,2024-10-01,2024-10,2024 Q4,2025-02-01,1,1 Under 6 months,8,0,1 Email ready
+CL-0669,Laura,DUBOIS,laura.dubois@mail.example,1,+32499550546,1,1040,Etterbeek,Brussels,EN,Newsletter,Taxes,Unknown,2022-09-12,2022-09,2022 Q3,2024-02-03,13,3 Over 12 months,7,0,2 Ask for consent
+CL-0670,Sarah,YILMAZ,sarah.yilmaz@courrier.example,1,+32499558427,1,1030,Schaerbeek,Brussels,FR,Website form,Security and scams,Yes,2023-12-16,2023-12,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0671,Lies,LEMAIRE,lies.lemaire@webmail.example,1,,0,1060,Saint-Gilles,Brussels,FR,Webinar,Investing,Unknown,2023-07-10,2023-07,2023 Q3,,,4 Never contacted,5,0,2 Ask for consent
+CL-0672,Femke,LEMAIRE,femke.lemaire@post.example,1,,0,9000,Gent,Flanders,NL,Website form,Getting started,Unknown,2025-02-20,2025-02,2025 Q1,,,4 Never contacted,5,1,2 Ask for consent
+CL-0673,Thomas,DUMONT,thomas.dumont@courrier.example,1,+32499552621,1,1070,Anderlecht,Brussels,FR,Webinar,Getting started,Yes,,,,2024-08-10,7,2 6 to 12 months,7,0,1 Email ready
+CL-0674,Julie,AERTS,julie.aerts2@webmail.example,1,+32499556107,1,1190,Forest,Brussels,NL,Event,Getting started,Yes,2024-11-15,2024-11,2024 Q4,2024-11-23,4,1 Under 6 months,8,0,1 Email ready
+CL-0675,Sanne,BENALI,sanne.benali@webmail.example,1,,0,1000,Bruxelles,Brussels,FR,Phone line,Investing,Yes,2023-04-11,2023-04,2023 Q2,2023-08-22,19,3 Over 12 months,7,0,1 Email ready
+CL-0676,Ines,RENARD,ines.renard@post.example,1,+32499553804,1,6700,Arlon,Wallonia,FR,Phone line,Taxes,Yes,2022-12-20,2022-12,2022 Q4,2024-03-04,12,3 Over 12 months,8,0,1 Email ready
+CL-0677,Benoît,PEETERS,benoit.peeters@courrier.example,1,+32499559058,1,1030,Schaerbeek,Brussels,EN,Newsletter,Investing,Unknown,2024-07-24,2024-07,2024 Q3,2025-03-10,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0678,Emma,CHARLIER,emma.charlier@post.example,1,+32499558058,1,1180,Uccle,Brussels,FR,Webinar,Unknown,Yes,2023-03-07,2023-03,2023 Q1,2024-12-12,3,1 Under 6 months,7,0,1 Email ready
+CL-0679,Julien,JADOT,julien.jadot@mail.example,1,+32499553207,1,7500,Tournai,Wallonia,FR,Phone line,Getting started,Unknown,2025-03-07,2025-03,2025 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0680,Marie,HADDAD,,0,+32499558671,1,8000,Brugge,Flanders,NL,Website form,Getting started,Unknown,2023-06-11,2023-06,2023 Q2,2025-02-04,1,1 Under 6 months,6,0,3 Phone follow-up
+CL-0681,Léa,ADAM,lea.adam@inbox.example,1,+32499554385,1,2800,Mechelen,Flanders,NL,Webinar,Unknown,No,2023-10-13,2023-10,2023 Q4,2024-12-11,3,1 Under 6 months,7,0,5 Do not contact
+CL-0682,Lucas,KAYA,lucas.kaya@inbox.example,1,+32499554431,1,6700,Arlon,Wallonia,FR,Website form,Getting started,Yes,2023-04-23,2023-04,2023 Q2,2024-12-18,3,1 Under 6 months,8,0,1 Email ready
+CL-0683,Thomas,DESMET,thomas.desmet@mail.example,1,+32499555275,1,1800,Vilvoorde,Flanders,NL,Webinar,Getting started,Yes,2022-02-06,2022-02,2022 Q1,2025-02-02,1,1 Under 6 months,8,2,1 Email ready
+CL-0684,Marie,LAURENT,marie.laurent@inbox.example,1,+32499550893,1,3000,Leuven,Flanders,NL,Website form,Taxes,Unknown,2024-05-01,2024-05,2024 Q2,2024-06-14,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0685,Sarah,JANSSENS,sarah.janssens@inbox.example,1,+32499551237,1,1400,Nivelles,Wallonia,FR,Newsletter,Security and scams,Unknown,2023-07-29,2023-07,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0686,Jonas,DUBOIS,jonas.dubois@post.example,1,+32499557822,1,1190,Forest,Brussels,FR,Website form,Getting started,Yes,,,,2023-07-19,20,3 Over 12 months,7,0,1 Email ready
+CL-0687,Quentin,LAMBERT,quentin.lambert@post.example,1,+32499553371,1,2000,Antwerpen,Flanders,NL,Newsletter,Investing,Unknown,2022-07-25,2022-07,2022 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0688,Emma,SEGERS,,0,,0,1060,Saint-Gilles,Brussels,FR,Newsletter,Investing,No,2024-01-11,2024-01,2024 Q1,2024-06-11,9,2 6 to 12 months,6,0,5 Do not contact
+CL-0689,Benoît,HADDAD,benoit.haddad@post.example,1,,0,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Getting started,Yes,2025-02-19,2025-02,2025 Q1,2025-03-27,0,1 Under 6 months,7,1,1 Email ready
+CL-0690,Léa,WOUTERS,lea.wouters@webmail.example,1,+32499554251,1,8500,Kortrijk,Flanders,NL,Website form,Security and scams,No,2024-06-15,2024-06,2024 Q2,,,4 Never contacted,7,0,5 Do not contact
+CL-0691,Lotte,MAES,lotte.maes@webmail.example,1,+32499554334,1,1070,Anderlecht,Brussels,FR,Event,Investing,Yes,2024-10-11,2024-10,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0692,Emma,BOGAERT,emma.bogaert@inbox.example,1,,0,4800,Verviers,Wallonia,FR,Event,Investing,No,2023-02-16,2023-02,2023 Q1,2023-12-22,15,3 Over 12 months,7,0,5 Do not contact
+CL-0693,Pauline,PEETERS,pauline.peeters@courrier.example,1,+32499553518,1,1190,Forest,Brussels,FR,Event,Getting started,Yes,2023-07-16,2023-07,2023 Q3,2024-01-11,14,3 Over 12 months,8,0,1 Email ready
+CL-0694,Jonas,EVRARD,jonas.evrard@webmail.example,1,+32499556407,1,4800,Verviers,Wallonia,FR,Website form,Security and scams,Yes,2022-12-30,2022-12,2022 Q4,2023-10-14,17,3 Over 12 months,8,0,1 Email ready
+CL-0695,Céline,DUPONT,celine.dupont@webmail.example,1,,0,1050,Ixelles,Brussels,FR,Webinar,Security and scams,Unknown,2023-04-01,2023-04,2023 Q2,2023-08-13,19,3 Over 12 months,6,0,2 Ask for consent
+CL-0696,Marie,GÉRARD,marie.gerard@mail.example,1,+32499552796,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Website form,Taxes,Unknown,2022-03-19,2022-03,2022 Q1,2023-06-05,21,3 Over 12 months,7,0,2 Ask for consent
+CL-0697,Mehdi,MASSART,mehdi.massart2@webmail.example,1,+32499559408,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Getting started,Unknown,2022-03-15,2022-03,2022 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0698,Charlotte,VERMEULEN,charlotte.vermeulen@post.example,1,+32499553460,1,7500,Tournai,Wallonia,FR,Phone line,Getting started,Yes,2024-08-17,2024-08,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0699,Charlotte,EVRARD,charlotte.evrard@courrier.example,1,+32499552622,1,1030,Schaerbeek,Brussels,NL,Event,Investing,No,2022-05-29,2022-05,2022 Q2,2023-07-31,20,3 Over 12 months,8,0,5 Do not contact
+CL-0700,Antoine,MICHIELS,antoine.michiels@courrier.example,1,+32499557566,1,8500,Kortrijk,Flanders,EN,Webinar,Unknown,Yes,2022-04-18,2022-04,2022 Q2,2022-09-19,30,3 Over 12 months,7,0,1 Email ready
+CL-0701,Maxime,ADAM,maxime.adam@mail.example,1,+32499550530,1,1030,Schaerbeek,Brussels,FR,Website form,Taxes,Yes,2024-01-24,2024-01,2024 Q1,2024-08-05,7,2 6 to 12 months,8,0,1 Email ready
+CL-0702,Antoine,LEMAIRE,antoine.lemaire@inbox.example,1,+32499552824,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Event,Taxes,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-0703,Quentin,ADAM,quentin.adam@courrier.example,1,+32499555456,1,7500,Tournai,Wallonia,FR,Website form,Security and scams,Yes,2022-05-11,2022-05,2022 Q2,2023-04-20,23,3 Over 12 months,8,0,1 Email ready
+CL-0704,Camille,CARLIER,camille.carlier@courrier.example,1,+32499555119,1,1400,Nivelles,Wallonia,Unknown,Website form,Getting started,Yes,2023-05-01,2023-05,2023 Q2,2024-07-02,8,2 6 to 12 months,7,0,1 Email ready
+CL-0705,Maxime,WOUTERS,maxime.wouters@mail.example,1,+32499558420,1,7000,Mons,Wallonia,FR,Phone line,Getting started,Unknown,2024-02-05,2024-02,2024 Q1,2024-11-27,4,1 Under 6 months,7,0,2 Ask for consent
+CL-0706,Chloé,RENARD,chloe.renard@post.example,1,+32499550450,1,3500,Hasselt,Flanders,NL,Webinar,Investing,Yes,2022-05-08,2022-05,2022 Q2,2024-08-06,7,2 6 to 12 months,8,1,1 Email ready
+CL-0707,Charlotte,WOUTERS,charlotte.wouters@post.example,1,+32499551040,1,1070,Anderlecht,Brussels,FR,Phone line,Getting started,Yes,2024-09-06,2024-09,2024 Q3,2024-12-31,2,1 Under 6 months,8,0,1 Email ready
+CL-0709,Camille,JACOBS,,0,+32499553346,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Event,Investing,Yes,2024-05-11,2024-05,2024 Q2,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0710,Romain,DELVAUX,romain.delvaux@courrier.example,1,+32499554300,1,1190,Forest,Brussels,FR,Website form,Investing,Unknown,2023-12-22,2023-12,2023 Q4,2024-12-12,3,1 Under 6 months,7,0,2 Ask for consent
+CL-0711,An,WOUTERS,an.wouters@post.example,1,+32499551717,1,9300,Aalst,Flanders,NL,Newsletter,Getting started,Yes,2024-11-20,2024-11,2024 Q4,2024-12-10,3,1 Under 6 months,8,0,1 Email ready
+CL-0712,Noor,FONTAINE,noor.fontaine@mail.example,1,+32499555421,1,8500,Kortrijk,Flanders,NL,Newsletter,Taxes,No,2025-02-25,2025-02,2025 Q1,2025-03-04,0,1 Under 6 months,8,1,5 Do not contact
+CL-0713,Nora,LAMBERT,nora.lambert@inbox.example,1,+32499552232,1,1070,Anderlecht,Brussels,FR,Webinar,Security and scams,No,2023-03-15,2023-03,2023 Q1,,,4 Never contacted,7,0,5 Do not contact
+CL-0714,Pieter,CLAES,pieter.claes@post.example,1,+32499553247,1,2000,Antwerpen,Flanders,NL,Webinar,Security and scams,Unknown,2022-12-02,2022-12,2022 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0715,Laura,EVRARD,laura.evrard@webmail.example,1,+32499554651,1,7500,Tournai,Wallonia,FR,Newsletter,Security and scams,Yes,2023-01-19,2023-01,2023 Q1,2024-09-20,6,2 6 to 12 months,8,0,1 Email ready
+CL-0716,Fatima,HENRY,fatima.henry@post.example,1,+32499556910,1,1180,Uccle,Brussels,NL,Newsletter,Getting started,Unknown,2022-02-10,2022-02,2022 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0717,Elise,HENRY,elise.henry@courrier.example,1,+32499559649,1,1040,Etterbeek,Brussels,FR,Website form,Investing,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-0718,Bram,LEJEUNE,bram.lejeune@mail.example,1,+32499555728,1,6000,Charleroi,Wallonia,FR,Webinar,Security and scams,Yes,2023-11-04,2023-11,2023 Q4,2023-11-15,16,3 Over 12 months,8,0,1 Email ready
+CL-0720,Nora,BOGAERT,nora.bogaert@post.example,1,+32499552366,1,1180,Uccle,Brussels,FR,Newsletter,Getting started,Unknown,2024-12-07,2024-12,2024 Q4,2024-12-14,3,1 Under 6 months,7,0,2 Ask for consent
+CL-0721,Benoît,SMETS,benoit.smets@webmail.example,1,,0,7500,Tournai,Wallonia,FR,Website form,Taxes,Yes,2023-12-18,2023-12,2023 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0722,Mathieu,BENALI,mathieu.benali@courrier.example,1,+32499551600,1,1000,Bruxelles,Brussels,NL,Webinar,Security and scams,Unknown,2023-07-19,2023-07,2023 Q3,2024-03-27,12,3 Over 12 months,7,0,2 Ask for consent
+CL-0723,Antoine,EVRARD,antoine.evrard@post.example,1,+32499558378,1,8000,Brugge,Flanders,NL,Website form,Security and scams,Unknown,2022-01-27,2022-01,2022 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0724,Chloé,SEGERS,chloe.segers@post.example,1,+32499556622,1,3000,Leuven,Flanders,NL,Newsletter,Taxes,Yes,2024-07-18,2024-07,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0726,Amélie,COLLIN,amelie.collin@mail.example,1,+32499558552,1,1348,Louvain-la-Neuve,Wallonia,FR,Newsletter,Investing,No,2024-09-04,2024-09,2024 Q3,,,4 Never contacted,7,0,5 Do not contact
+CL-0727,Daan,LAMBERT,daan.lambert@mail.example,1,+32499550721,1,8500,Kortrijk,Flanders,NL,Website form,Investing,Yes,2022-03-05,2022-03,2022 Q1,2024-11-01,4,1 Under 6 months,8,0,1 Email ready
+CL-0729,Nathan,MICHIELS,nathan.michiels@inbox.example,1,+32499558952,1,4800,Verviers,Wallonia,EN,Webinar,Getting started,No,2024-07-17,2024-07,2024 Q3,2024-12-23,3,1 Under 6 months,8,0,5 Do not contact
+CL-0730,Fatima,DE CLERCQ,fatima.declercq@courrier.example,1,+32499552820,1,1300,Wavre,Wallonia,EN,Webinar,Security and scams,Yes,2022-02-26,2022-02,2022 Q1,2024-10-22,5,1 Under 6 months,8,0,1 Email ready
+CL-0731,Arthur,HENRY,arthur.henry@webmail.example,1,+32499554077,1,1190,Forest,Brussels,FR,Phone line,Taxes,No,2022-05-27,2022-05,2022 Q2,2023-03-20,24,3 Over 12 months,8,0,5 Do not contact
+CL-0732,David,FONTAINE,david.fontaine@post.example,1,+32499555751,1,1180,Uccle,Brussels,FR,Newsletter,Security and scams,Unknown,2024-07-21,2024-07,2024 Q3,2024-07-25,8,2 6 to 12 months,7,0,2 Ask for consent
+CL-0733,Laura,LEROY,laura.leroy@mail.example,1,+32499558131,1,1300,Wavre,Wallonia,FR,Phone line,Security and scams,Yes,2024-11-19,2024-11,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0734,Aya,BENALI,aya.benali@courrier.example,1,+32499551092,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Investing,Unknown,,,,,,4 Never contacted,5,0,2 Ask for consent
+CL-0735,Nathan,SMETS,nathan.smets@webmail.example,1,+32499554991,1,2800,Mechelen,Flanders,NL,Website form,Investing,Yes,2024-01-22,2024-01,2024 Q1,2024-03-27,12,3 Over 12 months,8,0,1 Email ready
+CL-0736,Aline,WOUTERS,aline.wouters@post.example,1,+32499556409,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Taxes,Unknown,2023-07-11,2023-07,2023 Q3,2024-09-23,6,2 6 to 12 months,7,1,2 Ask for consent
+CL-0737,Romain,HENRY,romain.henry@mail.example,1,+32499555511,1,1190,Forest,Brussels,FR,Webinar,Taxes,Yes,2024-09-21,2024-09,2024 Q3,2025-03-24,0,1 Under 6 months,8,0,1 Email ready
+CL-0738,Thomas,LEMAIRE,thomas.lemaire@inbox.example,1,+32499559358,1,1300,Wavre,Wallonia,FR,Website form,Security and scams,Unknown,2024-05-31,2024-05,2024 Q2,2024-06-28,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0740,Arthur,EVRARD,arthur.evrard@mail.example,1,+32499557318,1,7500,Tournai,Wallonia,FR,Newsletter,Getting started,Yes,2023-06-15,2023-06,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0741,Elise,BERTRAND,,0,+32499553027,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Phone line,Getting started,Yes,2022-10-29,2022-10,2022 Q4,2023-06-11,21,3 Over 12 months,7,0,3 Phone follow-up
+CL-0742,Camille,SMETS,camille.smets@mail.example,1,+32499551949,1,7000,Mons,Wallonia,FR,Newsletter,Investing,Unknown,2024-02-09,2024-02,2024 Q1,2024-06-19,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0744,Emma,HUBERT,emma.hubert@webmail.example,1,,0,1000,Bruxelles,Brussels,FR,Webinar,Getting started,Yes,2023-12-03,2023-12,2023 Q4,2024-12-31,2,1 Under 6 months,7,0,1 Email ready
+CL-0745,Amélie,NOËL,amelie.noel@courrier.example,1,+32499554414,1,5000,Namur,Wallonia,FR,Phone line,Getting started,Unknown,2023-08-16,2023-08,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0746,Camille,MARTIN,camille.martin@webmail.example,1,+32499552446,1,9000,Gent,Flanders,NL,Event,Investing,No,2023-08-13,2023-08,2023 Q3,,,4 Never contacted,7,0,5 Do not contact
+CL-0747,Femke,NGUYEN,femke.nguyen@post.example,1,+32499557482,1,1300,Wavre,Wallonia,FR,Webinar,Investing,Yes,2024-02-17,2024-02,2024 Q1,,,4 Never contacted,7,2,1 Email ready
+CL-0750,Charlotte,JADOT,charlotte.jadot@post.example,1,+32499559746,1,1070,Anderlecht,Brussels,FR,Website form,Getting started,Unknown,2023-08-16,2023-08,2023 Q3,2024-05-26,10,2 6 to 12 months,7,0,2 Ask for consent
+CL-0751,Eva,NOËL,eva.noel@inbox.example,1,+32499550526,1,3000,Leuven,Flanders,NL,Webinar,Unknown,Yes,2022-10-02,2022-10,2022 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0752,Marie,BENALI,marie.benali@inbox.example,1,+32499558383,1,9300,Aalst,Flanders,NL,Newsletter,Getting started,Yes,2023-04-25,2023-04,2023 Q2,2024-12-31,2,1 Under 6 months,8,1,1 Email ready
+CL-0753,Lucas,PEETERS,lucas.peeters2@mail.example,1,+32499555142,1,1180,Uccle,Brussels,FR,Newsletter,Getting started,Unknown,2023-01-12,2023-01,2023 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0754,Aya,AERTS,aya.aerts@courrier.example,1,+32499552823,1,1348,Louvain-la-Neuve,Wallonia,FR,Newsletter,Security and scams,Yes,,,,2024-10-16,5,1 Under 6 months,7,2,1 Email ready
+CL-0755,Nora,DUBOIS,nora.dubois@post.example,1,+32499556036,1,1190,Forest,Brussels,FR,Webinar,Security and scams,Unknown,2023-03-12,2023-03,2023 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0756,Emma,HADDAD,emma.haddad@post.example,1,,0,2000,Antwerpen,Flanders,NL,Webinar,Taxes,Yes,2025-03-11,2025-03,2025 Q1,,,4 Never contacted,6,0,1 Email ready
+CL-0757,Léa,PEETERS,lea.peeters@courrier.example,1,+32499559948,1,7000,Mons,Wallonia,FR,Webinar,Getting started,Unknown,2023-07-19,2023-07,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0758,Emma,DENIS,emma.denis@mail.example,1,+32499559885,1,1500,Halle,Flanders,NL,Webinar,Taxes,Yes,2022-02-28,2022-02,2022 Q1,2023-10-05,17,3 Over 12 months,8,1,1 Email ready
+CL-0759,Manon,NOËL,manon.noel@inbox.example,1,+32499551784,1,1200,Woluwe-Saint-Lambert,Brussels,NL,Newsletter,Security and scams,Unknown,2023-11-22,2023-11,2023 Q4,2024-03-11,12,3 Over 12 months,7,0,2 Ask for consent
+CL-0760,Camille,LEMAIRE,camille.lemaire@post.example,1,+32499552951,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Newsletter,Security and scams,Yes,2024-08-18,2024-08,2024 Q3,2024-09-23,6,2 6 to 12 months,8,0,1 Email ready
+CL-0761,Pieter,MARCHAL,pieter.marchal@courrier.example,1,,0,1000,Bruxelles,Brussels,EN,Newsletter,Getting started,Yes,2025-01-07,2025-01,2025 Q1,2025-02-09,1,1 Under 6 months,7,0,1 Email ready
+CL-0762,Karim,MICHIELS,,0,+32499559621,1,6700,Arlon,Wallonia,FR,Phone line,Taxes,Unknown,2022-02-14,2022-02,2022 Q1,,,4 Never contacted,5,0,3 Phone follow-up
+CL-0764,Laura,GOOSSENS,,0,+32499557297,1,1348,Louvain-la-Neuve,Wallonia,FR,Newsletter,Getting started,Yes,2023-12-20,2023-12,2023 Q4,2025-03-10,0,1 Under 6 months,7,0,3 Phone follow-up
+CL-0765,Emma,DUMONT,emma.dumont@courrier.example,1,+32499553881,1,1800,Vilvoorde,Flanders,NL,Phone line,Taxes,Unknown,2023-10-15,2023-10,2023 Q4,2024-08-21,7,2 6 to 12 months,7,0,2 Ask for consent
+CL-0766,Simon,NGUYEN,simon.nguyen@inbox.example,1,+32499550986,1,2000,Antwerpen,Flanders,NL,Website form,Security and scams,Unknown,2024-03-17,2024-03,2024 Q1,2024-12-16,3,1 Under 6 months,7,0,2 Ask for consent
+CL-0768,Thomas,DELVAUX,thomas.delvaux2@mail.example,1,+32499555034,1,1800,Vilvoorde,Flanders,NL,Website form,Security and scams,Yes,2024-01-09,2024-01,2024 Q1,2025-02-13,1,1 Under 6 months,8,0,1 Email ready
+CL-0769,Antoine,JANSSENS,antoine.janssens@post.example,1,,0,1040,Etterbeek,Brussels,EN,Website form,Getting started,Yes,2025-02-22,2025-02,2025 Q1,,,4 Never contacted,6,0,1 Email ready
+CL-0770,Laura,HADDAD,laura.haddad@inbox.example,1,+32499550672,1,1050,Ixelles,Brussels,FR,Event,Security and scams,Yes,2023-11-02,2023-11,2023 Q4,,,4 Never contacted,7,1,1 Email ready
+CL-0771,Chloé,FONTAINE,,0,+32499558229,1,1300,Wavre,Wallonia,FR,Website form,Investing,Unknown,2023-11-15,2023-11,2023 Q4,2024-02-18,13,3 Over 12 months,6,0,3 Phone follow-up
+CL-0772,Benoît,EVRARD,benoit.evrard@mail.example,1,,0,1300,Wavre,Wallonia,FR,Website form,Getting started,Yes,2022-12-28,2022-12,2022 Q4,,,4 Never contacted,6,1,1 Email ready
+CL-0774,Pierre,VAN DAMME,pierre.vandamme@inbox.example,1,,0,5000,Namur,Wallonia,FR,Phone line,Investing,Yes,2025-01-17,2025-01,2025 Q1,2025-02-14,1,1 Under 6 months,7,0,1 Email ready
+CL-0775,Karim,DENIS,karim.denis@webmail.example,1,+32499551332,1,1300,Wavre,Wallonia,FR,Webinar,Taxes,Yes,2023-05-09,2023-05,2023 Q2,2024-02-13,13,3 Over 12 months,8,0,1 Email ready
+CL-0776,Julie,ADAM,julie.adam@inbox.example,1,+32499554437,1,7000,Mons,Wallonia,FR,Newsletter,Security and scams,Yes,2023-08-26,2023-08,2023 Q3,2025-01-02,2,1 Under 6 months,8,0,1 Email ready
+CL-0777,Julien,NOËL,julien.noel@webmail.example,1,+32499557347,1,8500,Kortrijk,Flanders,NL,Website form,Taxes,Unknown,2024-12-21,2024-12,2024 Q4,2025-02-25,1,1 Under 6 months,7,0,2 Ask for consent
+CL-0778,Koen,GILSON,koen.gilson@mail.example,1,+32499552832,1,1060,Saint-Gilles,Brussels,EN,Website form,Security and scams,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-0779,Wout,MERTENS,wout.mertens@courrier.example,1,+32499557728,1,1070,Anderlecht,Brussels,NL,Webinar,Getting started,Yes,2022-08-31,2022-08,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0780,Julien,DENIS,julien.denis@post.example,1,+32499554008,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Security and scams,Unknown,2024-06-19,2024-06,2024 Q2,2024-06-24,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-0781,Nathan,FONTAINE,nathan.fontaine@webmail.example,1,+32499557384,1,1030,Schaerbeek,Brussels,EN,Webinar,Security and scams,No,2023-09-28,2023-09,2023 Q3,2023-11-11,16,3 Over 12 months,8,0,5 Do not contact
+CL-0782,Eva,EL AMRANI,eva.elamrani@webmail.example,1,,0,1190,Forest,Brussels,EN,Phone line,Security and scams,Yes,2025-01-02,2025-01,2025 Q1,2025-02-15,1,1 Under 6 months,7,2,1 Email ready
+CL-0784,Julie,KAYA,julie.kaya@mail.example,1,+32499555594,1,4000,Liège,Wallonia,FR,Website form,Getting started,Yes,2023-11-11,2023-11,2023 Q4,2024-06-04,9,2 6 to 12 months,8,0,1 Email ready
+CL-0785,Sarah,DUBOIS,sarah.dubois@webmail.example,1,,0,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Unknown,Yes,2024-03-08,2024-03,2024 Q1,,,4 Never contacted,5,0,1 Email ready
+CL-0787,Lies,CARLIER,lies.carlier@mail.example,1,+32499550085,1,2000,Antwerpen,Flanders,NL,Webinar,Getting started,No,2024-05-08,2024-05,2024 Q2,2024-08-15,7,2 6 to 12 months,8,0,5 Do not contact
+CL-0789,Chloé,PETIT,chloe.petit@courrier.example,1,,0,1300,Wavre,Wallonia,FR,Phone line,Taxes,Yes,2024-04-19,2024-04,2024 Q2,2025-02-24,1,1 Under 6 months,7,0,1 Email ready
+CL-0790,Sanne,LEJEUNE,sanne.lejeune@mail.example,1,+32499551776,1,1190,Forest,Brussels,FR,Phone line,Security and scams,Yes,2024-02-29,2024-02,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0791,Femke,MERTENS,femke.mertens@webmail.example,1,+32499558084,1,9000,Gent,Flanders,NL,Webinar,Getting started,Yes,2024-09-05,2024-09,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0792,Benoît,CHARLIER,benoit.charlier@webmail.example,1,+32499557805,1,4000,Liège,Wallonia,FR,Newsletter,Getting started,Yes,2023-10-17,2023-10,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0793,Jef,THIRY,jef.thiry@post.example,1,+32499552655,1,1180,Uccle,Brussels,FR,Event,Getting started,Unknown,2024-08-04,2024-08,2024 Q3,2025-02-11,1,1 Under 6 months,7,0,2 Ask for consent
+CL-0794,Chloé,JACOBS,chloe.jacobs@mail.example,1,+32499557972,1,1800,Vilvoorde,Flanders,NL,Event,Getting started,Yes,2023-06-17,2023-06,2023 Q2,2023-10-13,17,3 Over 12 months,8,0,1 Email ready
+CL-0795,Tom,MARCHAL,,0,+32499556270,1,1050,Ixelles,Brussels,EN,Event,Unknown,No,2024-08-03,2024-08,2024 Q3,,,4 Never contacted,5,0,5 Do not contact
+CL-0797,Bram,MARTIN,bram.martin@inbox.example,1,+32499554870,1,1030,Schaerbeek,Brussels,NL,Newsletter,Taxes,Unknown,2022-11-28,2022-11,2022 Q4,2023-07-28,20,3 Over 12 months,7,0,2 Ask for consent
+CL-0799,Pieter,MASSART,pieter.massart@inbox.example,1,+32499555479,1,1300,Wavre,Wallonia,FR,Webinar,Getting started,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-0800,Yassine,LECOMTE,yassine.lecomte@mail.example,1,+32499554599,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Investing,Yes,2023-12-25,2023-12,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0801,Karim,WOUTERS,karim.wouters@post.example,1,+32499552114,1,2800,Mechelen,Flanders,NL,Website form,Getting started,Yes,2024-10-25,2024-10,2024 Q4,2025-02-09,1,1 Under 6 months,8,0,1 Email ready
+CL-0802,Jef,LEROY,jef.leroy@webmail.example,1,+32499552003,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Investing,No,2022-08-09,2022-08,2022 Q3,,,4 Never contacted,7,0,5 Do not contact
+CL-0803,Eva,JACOBS,eva.jacobs@webmail.example,1,+32499555783,1,3000,Leuven,Flanders,FR,Website form,Investing,Yes,2022-09-12,2022-09,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0804,Julie,LECOMTE,julie.lecomte@courrier.example,1,+32499553142,1,6000,Charleroi,Wallonia,FR,Event,Getting started,Unknown,2022-07-17,2022-07,2022 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0806,Femke,DUMONT,femke.dumont@post.example,1,+32499554754,1,2000,Antwerpen,Flanders,NL,Newsletter,Investing,Unknown,2023-12-18,2023-12,2023 Q4,2024-08-05,7,2 6 to 12 months,7,0,2 Ask for consent
+CL-0807,Olivier,ADAM,olivier.adam@mail.example,1,+32499551944,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Security and scams,Yes,2023-03-28,2023-03,2023 Q1,2025-03-28,0,1 Under 6 months,8,0,1 Email ready
+CL-0809,Manon,DENIS,,0,,0,1190,Forest,Brussels,FR,Webinar,Investing,No,2024-09-09,2024-09,2024 Q3,2025-03-01,0,1 Under 6 months,6,0,5 Do not contact
+CL-0810,Nathan,LEROY,nathan.leroy@post.example,1,+32499554903,1,1070,Anderlecht,Brussels,FR,Website form,Getting started,Unknown,2024-08-22,2024-08,2024 Q3,2024-09-27,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0811,Manon,DELVAUX,manon.delvaux@post.example,1,+32499554654,1,8500,Kortrijk,Flanders,NL,Newsletter,Security and scams,Unknown,2024-03-21,2024-03,2024 Q1,2024-12-11,3,1 Under 6 months,7,0,2 Ask for consent
+CL-0812,Nathan,DE SMET,nathan.desmet@post.example,1,+32499552751,1,8000,Brugge,Flanders,NL,Phone line,Investing,Unknown,2024-12-20,2024-12,2024 Q4,2025-02-22,1,1 Under 6 months,7,0,2 Ask for consent
+CL-0813,Léa,LEMAIRE,lea.lemaire@post.example,1,,0,6000,Charleroi,Wallonia,Unknown,Webinar,Taxes,No,2024-07-27,2024-07,2024 Q3,,,4 Never contacted,5,0,5 Do not contact
+CL-0814,Olivier,RENARD,olivier.renard@webmail.example,1,+32499556146,1,1070,Anderlecht,Brussels,FR,Webinar,Security and scams,Yes,2025-02-27,2025-02,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0815,Simon,MARTIN,simon.martin@inbox.example,1,+32499559561,1,1050,Ixelles,Brussels,FR,Newsletter,Investing,No,2024-05-05,2024-05,2024 Q2,2024-07-12,8,2 6 to 12 months,8,0,5 Do not contact
+CL-0816,Clara,PEETERS,clara.peeters@post.example,1,+32499557190,1,1050,Ixelles,Brussels,FR,Phone line,Getting started,Unknown,2023-03-30,2023-03,2023 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0817,Aya,LAMBERT,aya.lambert@inbox.example,1,,0,1080,Molenbeek-Saint-Jean,Brussels,FR,Newsletter,Getting started,Yes,2023-11-15,2023-11,2023 Q4,2023-12-13,15,3 Over 12 months,7,0,1 Email ready
+CL-0818,Eva,BERTRAND,eva.bertrand@mail.example,1,+32499556466,1,1030,Schaerbeek,Brussels,FR,Event,Security and scams,Unknown,2023-11-25,2023-11,2023 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0819,Pieter,DENIS,pieter.denis@courrier.example,1,+32499554969,1,1060,Saint-Gilles,Brussels,FR,Phone line,Getting started,Unknown,2022-07-23,2022-07,2022 Q3,2025-01-31,1,1 Under 6 months,7,0,2 Ask for consent
+CL-0820,Julie,HUBERT,,0,+32499551956,1,1050,Ixelles,Brussels,EN,Phone line,Taxes,Yes,2024-12-13,2024-12,2024 Q4,2025-01-05,2,1 Under 6 months,7,1,3 Phone follow-up
+CL-0821,Simon,LAMBERT,simon.lambert@courrier.example,1,+32499551233,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Newsletter,Getting started,Unknown,2024-05-05,2024-05,2024 Q2,,,4 Never contacted,6,1,2 Ask for consent
+CL-0822,Jef,SMETS,jef.smets@post.example,1,,0,1080,Molenbeek-Saint-Jean,Brussels,EN,Website form,Investing,Unknown,2024-03-24,2024-03,2024 Q1,2024-06-19,9,2 6 to 12 months,6,0,2 Ask for consent
+CL-0823,Laura,PAUWELS,laura.pauwels@inbox.example,1,+32499550618,1,9000,Gent,Flanders,FR,Webinar,Investing,Yes,2024-01-09,2024-01,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0824,Hugo,YILMAZ,hugo.yilmaz@courrier.example,1,+32499557942,1,1300,Wavre,Wallonia,FR,Webinar,Security and scams,Unknown,2023-10-19,2023-10,2023 Q4,2024-11-07,4,1 Under 6 months,7,0,2 Ask for consent
+CL-0825,Pieter,AERTS,pieter.aerts@courrier.example,1,+32499552414,1,6700,Arlon,Wallonia,FR,Website form,Security and scams,No,2023-06-13,2023-06,2023 Q2,2023-12-31,14,3 Over 12 months,8,0,5 Do not contact
+CL-0826,Aya,PAUWELS,aya.pauwels@post.example,1,+32499558812,1,7500,Tournai,Wallonia,FR,Webinar,Security and scams,Yes,2022-06-21,2022-06,2022 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0827,Yassine,EVRARD,yassine.evrard@post.example,1,+32499555324,1,1030,Schaerbeek,Brussels,FR,Website form,Investing,No,2024-12-29,2024-12,2024 Q4,,,4 Never contacted,7,1,5 Do not contact
+CL-0828,Pieter,FONTAINE,pieter.fontaine@post.example,1,+32499550200,1,1050,Ixelles,Brussels,FR,Newsletter,Getting started,Yes,2025-01-22,2025-01,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0829,Camille,PAUWELS,camille.pauwels@post.example,1,+32499558707,1,1000,Bruxelles,Brussels,NL,Event,Getting started,Unknown,2024-06-12,2024-06,2024 Q2,2025-01-10,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0831,Léa,LECOMTE,lea.lecomte@inbox.example,1,+32499552100,1,1030,Schaerbeek,Brussels,FR,Webinar,Getting started,Yes,2025-03-16,2025-03,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0832,Marie,YILMAZ,marie.yilmaz@mail.example,1,+32499554607,1,2000,Antwerpen,Flanders,EN,Newsletter,Getting started,Yes,2025-03-08,2025-03,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0833,Noor,GÉRARD,noor.gerard@inbox.example,1,+32499551386,1,8000,Brugge,Flanders,NL,Event,Getting started,Unknown,2024-05-03,2024-05,2024 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-0834,Mehdi,HADDAD,mehdi.haddad@inbox.example,1,+32499552141,1,6700,Arlon,Wallonia,FR,Website form,Security and scams,Unknown,2022-02-18,2022-02,2022 Q1,2022-05-10,34,3 Over 12 months,7,0,2 Ask for consent
+CL-0835,Manon,DENIS,manon.denis@inbox.example,1,+32499556152,1,7500,Tournai,Wallonia,EN,Newsletter,Security and scams,Yes,2024-10-14,2024-10,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0836,Eva,DUMONT,eva.dumont@inbox.example,1,+32499552432,1,1060,Saint-Gilles,Brussels,FR,Webinar,Security and scams,Yes,2024-02-20,2024-02,2024 Q1,2024-06-07,9,2 6 to 12 months,8,0,1 Email ready
+CL-0837,Ines,BENALI,ines.benali2@post.example,1,+32499558598,1,6700,Arlon,Wallonia,FR,Webinar,Getting started,Yes,2023-12-03,2023-12,2023 Q4,2024-08-03,7,2 6 to 12 months,8,0,1 Email ready
+CL-0838,Inès,HUBERT,ines.hubert@post.example,1,+32499558118,1,1180,Uccle,Brussels,NL,Event,Security and scams,Unknown,2023-01-03,2023-01,2023 Q1,2023-03-20,24,3 Over 12 months,7,1,2 Ask for consent
+CL-0839,Jef,VERMEULEN,jef.vermeulen@inbox.example,1,+32499553423,1,6000,Charleroi,Wallonia,EN,Webinar,Security and scams,Yes,2022-11-26,2022-11,2022 Q4,2023-11-07,16,3 Over 12 months,8,0,1 Email ready
+CL-0841,Jef,MARCHAL,,0,,0,1190,Forest,Brussels,FR,Website form,Investing,Yes,2022-11-18,2022-11,2022 Q4,,,4 Never contacted,5,0,4 To complete
+CL-0842,Aline,THIRY,aline.thiry@mail.example,1,+32499551497,1,1040,Etterbeek,Brussels,FR,Website form,Investing,Unknown,2023-12-29,2023-12,2023 Q4,2025-01-12,2,1 Under 6 months,7,1,2 Ask for consent
+CL-0843,Fatima,EL AMRANI,fatima.elamrani@mail.example,1,+32499555945,1,1030,Schaerbeek,Brussels,EN,Phone line,Getting started,Yes,2023-12-16,2023-12,2023 Q4,2024-10-14,5,1 Under 6 months,8,0,1 Email ready
+CL-0844,Julie,COLLIN,julie.collin@inbox.example,1,+32499559792,1,4800,Verviers,Wallonia,EN,Website form,Getting started,Yes,2023-02-04,2023-02,2023 Q1,2024-05-08,10,2 6 to 12 months,8,0,1 Email ready
+CL-0845,Karim,JADOT,karim.jadot@webmail.example,1,+32499559130,1,1040,Etterbeek,Brussels,FR,Website form,Taxes,Yes,2024-11-05,2024-11,2024 Q4,2025-01-27,2,1 Under 6 months,8,0,1 Email ready
+CL-0846,Emma,MERTENS,,0,+32499555474,1,4000,Liège,Wallonia,FR,Newsletter,Security and scams,Yes,2023-02-16,2023-02,2023 Q1,2023-03-27,24,3 Over 12 months,7,0,3 Phone follow-up
+CL-0847,Eva,DE SMET,eva.desmet@post.example,1,+32499555618,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Webinar,Getting started,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-0848,Nicolas,BENALI,nicolas.benali@webmail.example,1,+32499550717,1,5000,Namur,Wallonia,FR,Webinar,Security and scams,Yes,2023-06-25,2023-06,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0849,Camille,HADDAD,,0,+32499552735,1,7000,Mons,Wallonia,FR,Webinar,Getting started,Yes,2023-04-09,2023-04,2023 Q2,2023-08-24,19,3 Over 12 months,7,0,3 Phone follow-up
+CL-0850,Ines,THIRY,ines.thiry@inbox.example,1,+32499557062,1,7500,Tournai,Wallonia,FR,Newsletter,Investing,Unknown,2022-11-05,2022-11,2022 Q4,2024-11-28,4,1 Under 6 months,7,0,2 Ask for consent
+CL-0851,Antoine,JACOBS,antoine.jacobs@post.example,1,+32499555738,1,2800,Mechelen,Flanders,NL,Webinar,Getting started,Yes,2023-02-21,2023-02,2023 Q1,2024-12-07,3,1 Under 6 months,8,0,1 Email ready
+CL-0852,Lotte,LAMBERT,lotte.lambert@inbox.example,1,+32499555827,1,1060,Saint-Gilles,Brussels,EN,Event,Taxes,Yes,2022-11-13,2022-11,2022 Q4,2024-02-24,13,3 Over 12 months,8,0,1 Email ready
+CL-0853,Benoît,SEGERS,benoit.segers@mail.example,1,+32499555989,1,1300,Wavre,Wallonia,FR,Newsletter,Investing,No,2023-03-14,2023-03,2023 Q1,2023-06-17,21,3 Over 12 months,8,0,5 Do not contact
+CL-0855,Emma,MARCHAL,emma.marchal@webmail.example,1,+32499553591,1,1190,Forest,Brussels,EN,Newsletter,Getting started,Yes,,,,2022-08-26,31,3 Over 12 months,7,0,1 Email ready
+CL-0856,Léa,DUPONT,,0,+32499556678,1,1030,Schaerbeek,Brussels,FR,Website form,Investing,Unknown,2023-01-31,2023-01,2023 Q1,2024-06-21,9,2 6 to 12 months,6,0,3 Phone follow-up
+CL-0857,Mehdi,NGUYEN,mehdi.nguyen@post.example,1,+32499559084,1,1300,Wavre,Wallonia,FR,Newsletter,Getting started,Yes,2024-05-03,2024-05,2024 Q2,2024-08-12,7,2 6 to 12 months,8,0,1 Email ready
+CL-0858,Aline,VAN DAMME,aline.vandamme@webmail.example,1,+32499559055,1,1070,Anderlecht,Brussels,FR,Phone line,Security and scams,Yes,2024-09-16,2024-09,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0859,Thomas,JANSSENS,,0,+32499554816,1,2800,Mechelen,Flanders,Unknown,Website form,Taxes,Yes,2023-10-15,2023-10,2023 Q4,,,4 Never contacted,5,0,3 Phone follow-up
+CL-0860,Nathan,MAES,nathan.maes@mail.example,1,+32499552968,1,9300,Aalst,Flanders,NL,Webinar,Getting started,Unknown,2023-07-03,2023-07,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0861,Clara,DUPONT,clara.dupont@courrier.example,1,+32499554226,1,1060,Saint-Gilles,Brussels,FR,Phone line,Getting started,Unknown,2024-01-22,2024-01,2024 Q1,2024-04-22,11,2 6 to 12 months,7,0,2 Ask for consent
+CL-0862,Pauline,ADAM,pauline.adam@mail.example,1,+32499552884,1,1348,Louvain-la-Neuve,Wallonia,FR,Webinar,Taxes,Unknown,,,,,,4 Never contacted,5,0,2 Ask for consent
+CL-0863,Emma,MARCHAL,emma.marchal@mail.example,1,+32499552181,1,6000,Charleroi,Wallonia,FR,Newsletter,Security and scams,Unknown,2024-10-22,2024-10,2024 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-0866,Inès,GÉRARD,ines.gerard@webmail.example,1,+32499554941,1,1190,Forest,Brussels,FR,Website form,Unknown,Yes,2023-09-20,2023-09,2023 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-0867,Chloé,WILLEMS,chloe.willems@webmail.example,1,+32499550769,1,1030,Schaerbeek,Brussels,FR,Webinar,Getting started,Yes,2024-04-08,2024-04,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0868,Simon,LEMAIRE,simon.lemaire@mail.example,1,+32499559779,1,7000,Mons,Wallonia,FR,Newsletter,Getting started,No,2024-12-30,2024-12,2024 Q4,,,4 Never contacted,7,0,5 Do not contact
+CL-0869,Marie,MASSART,marie.massart@webmail.example,1,+32499557955,1,1400,Nivelles,Wallonia,FR,Newsletter,Investing,Yes,2023-11-19,2023-11,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0870,Jonas,DENIS,jonas.denis@mail.example,1,,0,4000,Liège,Wallonia,FR,Website form,Taxes,Unknown,2024-08-23,2024-08,2024 Q3,,,4 Never contacted,5,0,2 Ask for consent
+CL-0872,Jonas,HADDAD,jonas.haddad@courrier.example,1,+32499559717,1,8500,Kortrijk,Flanders,NL,Webinar,Getting started,Yes,2023-04-12,2023-04,2023 Q2,2025-01-09,2,1 Under 6 months,8,1,1 Email ready
+CL-0873,Wout,LEMAIRE,wout.lemaire@mail.example,1,+32499554772,1,1030,Schaerbeek,Brussels,FR,Webinar,Investing,Yes,2023-12-15,2023-12,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0874,Tom,EVRARD,tom.evrard@mail.example,1,+32499552819,1,1000,Bruxelles,Brussels,FR,Newsletter,Getting started,No,2022-06-14,2022-06,2022 Q2,2022-06-15,33,3 Over 12 months,8,1,5 Do not contact
+CL-0875,Mehdi,MASSART,mehdi.massart@post.example,1,+32499559623,1,1050,Ixelles,Brussels,NL,Newsletter,Security and scams,Yes,2024-11-12,2024-11,2024 Q4,2025-02-09,1,1 Under 6 months,8,0,1 Email ready
+CL-0876,Lies,LAMBERT,lies.lambert@webmail.example,1,+32499552147,1,1348,Louvain-la-Neuve,Wallonia,FR,Webinar,Getting started,Yes,2023-02-21,2023-02,2023 Q1,2024-05-06,10,2 6 to 12 months,8,0,1 Email ready
+CL-0877,Emma,LAMBERT,emma.lambert@post.example,1,+32499554129,1,7500,Tournai,Wallonia,FR,Newsletter,Unknown,Yes,2023-06-30,2023-06,2023 Q2,2023-10-31,16,3 Over 12 months,7,0,1 Email ready
+CL-0878,Julie,HERMANS,,0,+32499552349,1,1190,Forest,Brussels,FR,Webinar,Getting started,Yes,2022-02-11,2022-02,2022 Q1,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0879,Sanne,EL AMRANI,sanne.elamrani@webmail.example,1,+32499556406,1,7500,Tournai,Wallonia,FR,Website form,Investing,Yes,2024-11-17,2024-11,2024 Q4,2025-02-17,1,1 Under 6 months,8,0,1 Email ready
+CL-0880,Chloé,HENRY,chloe.henry@mail.example,1,,0,1190,Forest,Brussels,FR,Phone line,Getting started,Yes,2024-05-07,2024-05,2024 Q2,2024-06-29,9,2 6 to 12 months,7,0,1 Email ready
+CL-0882,Jef,ADAM,jef.adam@inbox.example,1,+32499552067,1,1180,Uccle,Brussels,EN,Website form,Security and scams,Yes,2023-05-24,2023-05,2023 Q2,2023-11-28,16,3 Over 12 months,8,0,1 Email ready
+CL-0883,Pieter,HUBERT,pieter.hubert@post.example,1,+32499550163,1,6700,Arlon,Wallonia,FR,Website form,Security and scams,Yes,2023-10-04,2023-10,2023 Q4,,,4 Never contacted,7,1,1 Email ready
+CL-0884,Aline,LECOMTE,aline.lecomte@post.example,1,+32499550652,1,9300,Aalst,Flanders,FR,Website form,Taxes,Yes,2024-01-14,2024-01,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0885,Clara,DUPONT,clara.dupont@inbox.example,1,+32499559474,1,1300,Wavre,Wallonia,FR,Newsletter,Getting started,Yes,2023-12-23,2023-12,2023 Q4,2024-12-22,3,1 Under 6 months,8,0,1 Email ready
+CL-0886,Lotte,DELVAUX,lotte.delvaux@post.example,1,+32499555984,1,1500,Halle,Flanders,NL,Webinar,Security and scams,Yes,2024-04-10,2024-04,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0888,Arthur,JACOBS,arthur.jacobs@courrier.example,1,+32499556114,1,1400,Nivelles,Wallonia,FR,Webinar,Investing,Unknown,2023-01-15,2023-01,2023 Q1,2023-12-16,15,3 Over 12 months,7,0,2 Ask for consent
+CL-0890,Eva,HUBERT,eva.hubert@inbox.example,1,+32499553173,1,1190,Forest,Brussels,FR,Webinar,Getting started,No,2023-11-23,2023-11,2023 Q4,2024-10-27,5,1 Under 6 months,8,0,5 Do not contact
+CL-0891,Emma,GOOSSENS,emma.goossens@courrier.example,1,+32499553985,1,1050,Ixelles,Brussels,NL,Newsletter,Security and scams,Unknown,,,,2024-03-17,12,3 Over 12 months,6,0,2 Ask for consent
+CL-0892,Mathieu,JADOT,mathieu.jadot@webmail.example,1,+32499554139,1,1000,Bruxelles,Brussels,FR,Webinar,Security and scams,Unknown,2022-04-20,2022-04,2022 Q2,2023-11-20,16,3 Over 12 months,7,0,2 Ask for consent
+CL-0893,Karim,PEETERS,karim.peeters@post.example,1,,0,8500,Kortrijk,Flanders,NL,Webinar,Security and scams,Yes,2023-12-25,2023-12,2023 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0894,Inès,YILMAZ,ines.yilmaz@inbox.example,1,+32499555192,1,7500,Tournai,Wallonia,FR,Webinar,Security and scams,Unknown,2023-04-21,2023-04,2023 Q2,2023-05-03,22,3 Over 12 months,7,0,2 Ask for consent
+CL-0895,Quentin,MAES,,0,,0,4800,Verviers,Wallonia,FR,Event,Investing,Yes,2023-09-22,2023-09,2023 Q3,2024-04-03,11,2 6 to 12 months,6,0,4 To complete
+CL-0896,Maxime,DUMONT,maxime.dumont@mail.example,1,+32499556170,1,1000,Bruxelles,Brussels,FR,Event,Investing,Unknown,2024-07-13,2024-07,2024 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0897,Jonas,THIRY,jonas.thiry@webmail.example,1,,0,1180,Uccle,Brussels,FR,Newsletter,Security and scams,Unknown,2025-03-16,2025-03,2025 Q1,2025-03-18,0,1 Under 6 months,6,0,2 Ask for consent
+CL-0898,Pierre,FRANÇOIS,pierre.francois@inbox.example,1,+32499552676,1,1190,Forest,Brussels,EN,Webinar,Investing,Yes,2024-06-29,2024-06,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0900,Pierre,JACOBS,pierre.jacobs@courrier.example,1,+32499558771,1,1800,Vilvoorde,Flanders,NL,Website form,Getting started,Yes,2024-03-25,2024-03,2024 Q1,2024-10-20,5,1 Under 6 months,8,0,1 Email ready
+CL-0901,Nathan,FONTAINE,nathan.fontaine@post.example,1,+32499552120,1,7500,Tournai,Wallonia,FR,Webinar,Taxes,Unknown,2025-03-01,2025-03,2025 Q1,2025-03-23,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0902,Manon,NOËL,manon.noel@post.example,1,+32499552404,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Getting started,Unknown,2023-04-29,2023-04,2023 Q2,2024-10-17,5,1 Under 6 months,7,0,2 Ask for consent
+CL-0903,Pauline,ADAM,pauline.adam@webmail.example,1,+32499557120,1,1060,Saint-Gilles,Brussels,FR,Webinar,Getting started,Yes,2023-04-29,2023-04,2023 Q2,2024-12-20,3,1 Under 6 months,8,0,1 Email ready
+CL-0904,Sanne,WOUTERS,sanne.wouters@webmail.example,1,+32499559051,1,1800,Vilvoorde,Flanders,NL,Webinar,Investing,Unknown,2024-02-26,2024-02,2024 Q1,2024-03-21,12,3 Over 12 months,7,0,2 Ask for consent
+CL-0905,Mehdi,YILMAZ,mehdi.yilmaz@webmail.example,1,,0,1190,Forest,Brussels,Unknown,Newsletter,Getting started,No,2023-05-10,2023-05,2023 Q2,2024-10-07,5,1 Under 6 months,6,0,5 Do not contact
+CL-0906,Sarah,DELVAUX,sarah.delvaux@webmail.example,1,+32499559219,1,1348,Louvain-la-Neuve,Wallonia,FR,Webinar,Taxes,No,2024-08-30,2024-08,2024 Q3,,,4 Never contacted,7,0,5 Do not contact
+CL-0907,Nicolas,FONTAINE,nicolas.fontaine@webmail.example,1,+32499552077,1,9300,Aalst,Flanders,NL,Webinar,Investing,Unknown,2023-11-05,2023-11,2023 Q4,2025-01-20,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0908,Léa,MARCHAL,lea.marchal@inbox.example,1,+32499556495,1,6000,Charleroi,Wallonia,FR,Website form,Security and scams,Yes,2025-01-20,2025-01,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0909,Karim,LAURENT,karim.laurent@inbox.example,1,+32499555919,1,1300,Wavre,Wallonia,FR,Newsletter,Getting started,Yes,2024-02-22,2024-02,2024 Q1,2024-12-31,2,1 Under 6 months,8,1,1 Email ready
+CL-0910,Louis,VERMEULEN,louis.vermeulen@inbox.example,1,,0,5000,Namur,Wallonia,FR,Webinar,Getting started,Yes,2024-12-28,2024-12,2024 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0911,Mehdi,JACOBS,mehdi.jacobs@webmail.example,1,+32499556801,1,8000,Brugge,Flanders,NL,Newsletter,Getting started,Yes,2024-10-12,2024-10,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0912,Julien,GÉRARD,,0,+32499557790,1,1400,Nivelles,Wallonia,FR,Phone line,Getting started,Yes,2024-12-12,2024-12,2024 Q4,2025-02-25,1,1 Under 6 months,7,1,3 Phone follow-up
+CL-0913,Charlotte,JACOBS,charlotte.jacobs@inbox.example,1,+32499556542,1,1040,Etterbeek,Brussels,FR,Webinar,Investing,Unknown,2022-01-23,2022-01,2022 Q1,2024-05-16,10,2 6 to 12 months,7,0,2 Ask for consent
+CL-0914,Simon,COLLIN,simon.collin@inbox.example,1,+32499559605,1,4800,Verviers,Wallonia,FR,Newsletter,Investing,Yes,2023-08-10,2023-08,2023 Q3,2024-03-27,12,3 Over 12 months,8,0,1 Email ready
+CL-0915,Manon,MERTENS,manon.mertens@mail.example,1,+32499551396,1,1190,Forest,Brussels,FR,Newsletter,Taxes,Yes,2025-03-11,2025-03,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0916,Tom,MAES,tom.maes@webmail.example,1,,0,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Getting started,Yes,2024-01-23,2024-01,2024 Q1,2024-07-01,8,2 6 to 12 months,7,0,1 Email ready
+CL-0917,An,FRANÇOIS,an.francois@post.example,1,,0,1400,Nivelles,Wallonia,FR,Webinar,Getting started,Yes,2022-12-20,2022-12,2022 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0918,Thomas,SIMON,thomas.simon@post.example,1,+32499552996,1,1348,Louvain-la-Neuve,Wallonia,FR,Event,Investing,No,2023-01-17,2023-01,2023 Q1,2024-02-18,13,3 Over 12 months,8,0,5 Do not contact
+CL-0919,Lucas,PEETERS,lucas.peeters@post.example,1,+32499559824,1,1000,Bruxelles,Brussels,FR,Webinar,Getting started,Yes,2025-02-05,2025-02,2025 Q1,2025-02-26,1,1 Under 6 months,8,0,1 Email ready
+CL-0920,Lies,DE CLERCQ,lies.declercq@courrier.example,1,+32499558977,1,1500,Halle,Flanders,NL,Website form,Getting started,Unknown,2023-06-13,2023-06,2023 Q2,2023-11-06,16,3 Over 12 months,7,0,2 Ask for consent
+CL-0921,Clara,PAUWELS,clara.pauwels@post.example,1,+32499553837,1,6000,Charleroi,Wallonia,FR,Phone line,Getting started,Yes,2023-11-12,2023-11,2023 Q4,2024-12-29,3,1 Under 6 months,8,0,1 Email ready
+CL-0922,Jonas,SEGERS,jonas.segers@inbox.example,1,,0,5000,Namur,Wallonia,FR,Webinar,Getting started,Yes,2025-02-09,2025-02,2025 Q1,2025-03-17,0,1 Under 6 months,7,0,1 Email ready
+CL-0923,Femke,MAES,femke.maes@inbox.example,1,,0,7500,Tournai,Wallonia,FR,Event,Security and scams,Yes,2024-02-18,2024-02,2024 Q1,2025-01-29,2,1 Under 6 months,7,0,1 Email ready
+CL-0924,Maxime,DE CLERCQ,maxime.declercq@inbox.example,1,+32499552550,1,1030,Schaerbeek,Brussels,Unknown,Webinar,Getting started,Unknown,2022-05-13,2022-05,2022 Q2,2024-12-31,2,1 Under 6 months,6,0,2 Ask for consent
+CL-0925,Noor,CHARLIER,noor.charlier@mail.example,1,+32499551901,1,4000,Liège,Wallonia,FR,Webinar,Security and scams,Yes,2024-07-08,2024-07,2024 Q3,,,4 Never contacted,7,1,1 Email ready
+CL-0926,Laura,LEMAIRE,laura.lemaire@inbox.example,1,+32499555113,1,4000,Liège,Wallonia,Unknown,Webinar,Security and scams,Yes,2022-06-14,2022-06,2022 Q2,,,4 Never contacted,6,0,1 Email ready
+CL-0927,Lies,CLAES,lies.claes@post.example,1,+32499552344,1,4800,Verviers,Wallonia,FR,Website form,Getting started,Yes,2024-11-17,2024-11,2024 Q4,2024-12-04,3,1 Under 6 months,8,0,1 Email ready
+CL-0928,Marie,VAN DAMME,marie.vandamme@post.example,1,+32499552233,1,3000,Leuven,Flanders,EN,Phone line,Investing,Yes,2023-10-09,2023-10,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-0930,Sanne,HADDAD,sanne.haddad@courrier.example,1,+32499554547,1,1060,Saint-Gilles,Brussels,FR,Event,Getting started,Unknown,2022-08-08,2022-08,2022 Q3,2023-09-15,18,3 Over 12 months,7,1,2 Ask for consent
+CL-0931,Pauline,EL AMRANI,,0,+32499559097,1,1060,Saint-Gilles,Brussels,FR,Webinar,Security and scams,Yes,2023-11-13,2023-11,2023 Q4,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0932,Olivier,NGUYEN,olivier.nguyen@post.example,1,+32499550623,1,1200,Woluwe-Saint-Lambert,Brussels,NL,Website form,Unknown,Yes,2023-08-15,2023-08,2023 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-0933,Jef,CHARLIER,jef.charlier@inbox.example,1,+32499557149,1,1500,Halle,Flanders,FR,Website form,Security and scams,Unknown,2025-02-16,2025-02,2025 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0934,Chloé,LAMBERT,chloe.lambert@webmail.example,1,+32499557074,1,1040,Etterbeek,Brussels,FR,Webinar,Taxes,Unknown,2023-03-21,2023-03,2023 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0935,Quentin,GÉRARD,quentin.gerard@webmail.example,1,+32499559232,1,7000,Mons,Wallonia,FR,Phone line,Security and scams,Yes,2024-05-26,2024-05,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0936,Jef,JACOBS,jef.jacobs@mail.example,1,+32499555804,1,1060,Saint-Gilles,Brussels,FR,Website form,Investing,Yes,2024-09-24,2024-09,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0937,Emma,EVRARD,emma.evrard@inbox.example,1,+32499556286,1,8500,Kortrijk,Flanders,NL,Webinar,Taxes,Unknown,2022-10-19,2022-10,2022 Q4,,,4 Never contacted,6,1,2 Ask for consent
+CL-0938,Daan,MASSART,daan.massart@post.example,1,+32499554337,1,1070,Anderlecht,Brussels,FR,Website form,Security and scams,Yes,2023-12-10,2023-12,2023 Q4,2025-03-14,0,1 Under 6 months,8,0,1 Email ready
+CL-0939,Aline,PETIT,aline.petit@inbox.example,1,+32499559692,1,1030,Schaerbeek,Brussels,FR,Webinar,Getting started,Unknown,2022-09-27,2022-09,2022 Q3,2025-01-25,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0940,Karim,MARCHAL,karim.marchal@courrier.example,1,+32499559049,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Investing,Unknown,2023-03-10,2023-03,2023 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-0941,Pieter,MAES,pieter.maes@courrier.example,1,+32499556867,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Investing,Unknown,2024-08-25,2024-08,2024 Q3,2025-03-05,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0942,Emma,VAN DAMME,emma.vandamme@courrier.example,1,+32499554749,1,1070,Anderlecht,Brussels,FR,Webinar,Getting started,No,2024-11-30,2024-11,2024 Q4,2025-01-06,2,1 Under 6 months,8,1,5 Do not contact
+CL-0943,Nora,DUMONT,nora.dumont@inbox.example,1,+32499553046,1,1000,Bruxelles,Brussels,EN,Webinar,Investing,Yes,2025-02-12,2025-02,2025 Q1,2025-03-05,0,1 Under 6 months,8,0,1 Email ready
+CL-0944,Camille,LEMAIRE,camille.lemaire@webmail.example,1,+32499558277,1,4800,Verviers,Wallonia,FR,Website form,Security and scams,Yes,2025-03-04,2025-03,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0945,Mehdi,SIMON,mehdi.simon@inbox.example,1,+32499556744,1,1040,Etterbeek,Brussels,EN,Phone line,Investing,Yes,2024-09-06,2024-09,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-0946,Léa,MARTIN,lea.martin@courrier.example,1,+32499556383,1,1180,Uccle,Brussels,FR,Webinar,Getting started,Unknown,2022-09-09,2022-09,2022 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-0947,Amélie,LEMAIRE,amelie.lemaire@courrier.example,1,+32499550118,1,1000,Bruxelles,Brussels,FR,Website form,Unknown,No,2024-11-18,2024-11,2024 Q4,,,4 Never contacted,6,0,5 Do not contact
+CL-0948,Inès,LAMBERT,ines.lambert@webmail.example,1,+32499557829,1,1070,Anderlecht,Brussels,FR,Phone line,Getting started,Yes,2023-04-09,2023-04,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0949,Julie,DUBOIS,julie.dubois@webmail.example,1,+32499551269,1,6700,Arlon,Wallonia,FR,Newsletter,Security and scams,No,2022-05-01,2022-05,2022 Q2,2024-10-18,5,1 Under 6 months,8,0,5 Do not contact
+CL-0950,Lucas,FONTAINE,,0,,0,5000,Namur,Wallonia,FR,Phone line,Getting started,Yes,2025-03-13,2025-03,2025 Q1,,,4 Never contacted,5,0,4 To complete
+CL-0952,Aline,DUMONT,aline.dumont@webmail.example,1,+32499555374,1,1348,Louvain-la-Neuve,Wallonia,FR,Phone line,Getting started,Yes,2024-04-17,2024-04,2024 Q2,2024-05-16,10,2 6 to 12 months,8,0,1 Email ready
+CL-0953,Elise,RENARD,elise.renard@courrier.example,1,+32499551831,1,1060,Saint-Gilles,Brussels,Unknown,Event,Investing,No,2023-02-06,2023-02,2023 Q1,2024-10-15,5,1 Under 6 months,7,0,5 Do not contact
+CL-0954,Fatima,HENRY,fatima.henry@mail.example,1,+32499554917,1,7000,Mons,Wallonia,FR,Webinar,Getting started,Yes,2023-04-14,2023-04,2023 Q2,2024-09-04,6,2 6 to 12 months,8,0,1 Email ready
+CL-0955,Ines,WOUTERS,ines.wouters@mail.example,1,+32499558455,1,8500,Kortrijk,Flanders,NL,Website form,Taxes,Unknown,2024-07-25,2024-07,2024 Q3,2025-03-13,0,1 Under 6 months,7,0,2 Ask for consent
+CL-0956,Antoine,CARLIER,antoine.carlier@mail.example,1,+32499555429,1,1180,Uccle,Brussels,FR,Website form,Getting started,Yes,2024-02-17,2024-02,2024 Q1,2025-01-11,2,1 Under 6 months,8,0,1 Email ready
+CL-0957,Benoît,PETIT,benoit.petit@post.example,1,+32499550842,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Newsletter,Getting started,Yes,2024-03-12,2024-03,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-0959,Pieter,GILSON,pieter.gilson@post.example,1,+32499554058,1,,,Unknown,FR,Newsletter,Getting started,Yes,2023-07-14,2023-07,2023 Q3,2024-12-19,3,1 Under 6 months,7,1,1 Email ready
+CL-0960,Pauline,JANSSENS,pauline.janssens@post.example,1,+32499559089,1,1500,Halle,Flanders,NL,Webinar,Taxes,Unknown,2023-12-14,2023-12,2023 Q4,2024-09-05,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0961,Amélie,CARLIER,amelie.carlier@mail.example,1,+32499551627,1,2000,Antwerpen,Flanders,NL,Newsletter,Security and scams,Yes,2024-09-08,2024-09,2024 Q3,2025-03-14,0,1 Under 6 months,8,0,1 Email ready
+CL-0962,Pieter,GOOSSENS,pieter.goossens@webmail.example,1,+32499551726,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Getting started,No,2024-03-11,2024-03,2024 Q1,,,4 Never contacted,7,0,5 Do not contact
+CL-0963,Ines,WILLEMS,ines.willems@post.example,1,+32499557899,1,1070,Anderlecht,Brussels,NL,Newsletter,Getting started,Yes,2024-03-09,2024-03,2024 Q1,2024-07-27,8,2 6 to 12 months,8,0,1 Email ready
+CL-0964,Elise,ADAM,elise.adam@inbox.example,1,+32499555408,1,1030,Schaerbeek,Brussels,FR,Webinar,Getting started,Yes,2022-08-10,2022-08,2022 Q3,2023-12-29,15,3 Over 12 months,8,0,1 Email ready
+CL-0965,Louis,MARTIN,louis.martin@courrier.example,1,+32499559170,1,1070,Anderlecht,Brussels,FR,Website form,Getting started,Unknown,2023-08-28,2023-08,2023 Q3,2025-01-20,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0966,Koen,BOGAERT,koen.bogaert@mail.example,1,+32499555017,1,5000,Namur,Wallonia,EN,Webinar,Getting started,Yes,2024-12-15,2024-12,2024 Q4,2025-03-22,0,1 Under 6 months,8,0,1 Email ready
+CL-0967,Chloé,WOUTERS,chloe.wouters@courrier.example,1,+32499557546,1,1200,Woluwe-Saint-Lambert,Brussels,Unknown,Webinar,Taxes,Yes,2023-11-05,2023-11,2023 Q4,,,4 Never contacted,6,0,1 Email ready
+CL-0968,Inès,MASSART,ines.massart@webmail.example,1,+32499559844,1,1800,Vilvoorde,Flanders,EN,Event,Security and scams,Yes,2025-03-15,2025-03,2025 Q1,2025-03-29,0,1 Under 6 months,8,0,1 Email ready
+CL-0969,Louis,JADOT,louis.jadot@mail.example,1,+32499555112,1,4800,Verviers,Wallonia,FR,Webinar,Investing,Unknown,2024-11-20,2024-11,2024 Q4,2025-01-25,2,1 Under 6 months,7,0,2 Ask for consent
+CL-0970,Noor,CHARLIER,,0,+32499558310,1,1180,Uccle,Brussels,FR,Website form,Getting started,Yes,2024-01-14,2024-01,2024 Q1,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0971,Wout,FRANÇOIS,wout.francois@inbox.example,1,+32499553521,1,2000,Antwerpen,Flanders,NL,Webinar,Investing,Yes,2024-08-29,2024-08,2024 Q3,2025-02-18,1,1 Under 6 months,8,1,1 Email ready
+CL-0972,Quentin,DUBOIS,quentin.dubois@post.example,1,+32499557478,1,4800,Verviers,Wallonia,Unknown,Event,Investing,Yes,2024-05-10,2024-05,2024 Q2,2024-12-16,3,1 Under 6 months,7,0,1 Email ready
+CL-0973,Chloé,VERMEULEN,chloe.vermeulen@inbox.example,1,+32499553793,1,1400,Nivelles,Wallonia,FR,Newsletter,Getting started,Unknown,2024-05-08,2024-05,2024 Q2,2024-09-21,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0974,Sarah,WILLEMS,sarah.willems@post.example,1,,0,1200,Woluwe-Saint-Lambert,Brussels,FR,Website form,Getting started,Yes,2022-05-19,2022-05,2022 Q2,2023-01-13,26,3 Over 12 months,7,0,1 Email ready
+CL-0976,Simon,LEJEUNE,simon.lejeune@inbox.example,1,+32499552275,1,8500,Kortrijk,Flanders,NL,Webinar,Taxes,Yes,,,,2023-10-05,17,3 Over 12 months,7,0,1 Email ready
+CL-0977,Sophie,GILSON,sophie.gilson@inbox.example,1,+32499551077,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Phone line,Getting started,Yes,2022-06-20,2022-06,2022 Q2,2023-01-18,26,3 Over 12 months,8,0,1 Email ready
+CL-0978,Lotte,LECOMTE,lotte.lecomte@post.example,1,+32499556089,1,6000,Charleroi,Wallonia,FR,Event,Security and scams,No,2024-07-16,2024-07,2024 Q3,2024-10-13,5,1 Under 6 months,8,0,5 Do not contact
+CL-0980,Pierre,MASSART,pierre.massart@post.example,1,+32499556570,1,1070,Anderlecht,Brussels,NL,Event,Security and scams,Yes,2023-04-09,2023-04,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-0981,Tom,CARLIER,tom.carlier@webmail.example,1,+32499550917,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Event,Taxes,No,2025-02-14,2025-02,2025 Q1,,,4 Never contacted,7,0,5 Do not contact
+CL-0982,Pauline,PEETERS,pauline.peeters@post.example,1,,0,1060,Saint-Gilles,Brussels,FR,Website form,Security and scams,No,2022-10-29,2022-10,2022 Q4,2023-08-25,19,3 Over 12 months,7,0,5 Do not contact
+CL-0983,Maxime,DELVAUX,maxime.delvaux@inbox.example,1,,0,5000,Namur,Wallonia,FR,Event,Taxes,Yes,2024-05-11,2024-05,2024 Q2,,,4 Never contacted,6,0,1 Email ready
+CL-0984,Aya,LECOMTE,aya.lecomte@webmail.example,1,+32499558874,1,1000,Bruxelles,Brussels,FR,Event,Investing,No,2023-09-05,2023-09,2023 Q3,2024-11-26,4,1 Under 6 months,8,0,5 Do not contact
+CL-0985,Simon,KAYA,simon.kaya@inbox.example,1,,0,1040,Etterbeek,Brussels,FR,Phone line,Security and scams,Unknown,2024-01-23,2024-01,2024 Q1,2024-10-14,5,1 Under 6 months,6,0,2 Ask for consent
+CL-0987,Chloé,DUMONT,chloe.dumont@webmail.example,1,+32499553466,1,7000,Mons,Wallonia,FR,Webinar,Getting started,Unknown,2023-09-04,2023-09,2023 Q3,2023-11-27,16,3 Over 12 months,7,0,2 Ask for consent
+CL-0988,Lies,FRANÇOIS,lies.francois@post.example,1,+32499553843,1,8500,Kortrijk,Flanders,NL,Newsletter,Getting started,Unknown,2023-06-10,2023-06,2023 Q2,2024-09-07,6,2 6 to 12 months,7,0,2 Ask for consent
+CL-0990,An,CARLIER,an.carlier@inbox.example,1,+32499554200,1,1190,Forest,Brussels,FR,Event,Security and scams,No,2023-04-05,2023-04,2023 Q2,2024-12-10,3,1 Under 6 months,8,0,5 Do not contact
+CL-0993,Manon,THIRY,manon.thiry@mail.example,1,+32499553024,1,1000,Bruxelles,Brussels,FR,Phone line,Getting started,Unknown,2023-04-03,2023-04,2023 Q2,2023-06-30,21,3 Over 12 months,7,0,2 Ask for consent
+CL-0994,Benoît,PETIT,benoit.petit@webmail.example,1,+32499558461,1,1348,Louvain-la-Neuve,Wallonia,FR,Website form,Getting started,Unknown,2025-01-22,2025-01,2025 Q1,,,4 Never contacted,6,1,2 Ask for consent
+CL-0995,Amélie,CHARLIER,,0,+32499553876,1,6000,Charleroi,Wallonia,FR,Event,Taxes,Yes,2024-12-18,2024-12,2024 Q4,,,4 Never contacted,6,0,3 Phone follow-up
+CL-0996,Mathieu,COLLIN,mathieu.collin@post.example,1,+32499555246,1,1000,Bruxelles,Brussels,FR,Webinar,Investing,Yes,2024-06-29,2024-06,2024 Q2,2024-11-17,4,1 Under 6 months,8,0,1 Email ready
+CL-0997,Femke,JADOT,femke.jadot@webmail.example,1,+32499556609,1,4000,Liège,Wallonia,FR,Phone line,Getting started,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-0998,David,MASSART,david.massart@webmail.example,1,+32499556233,1,1080,Molenbeek-Saint-Jean,Brussels,Unknown,Newsletter,Taxes,No,2022-04-05,2022-04,2022 Q2,2023-12-17,15,3 Over 12 months,7,0,5 Do not contact
+CL-0999,Camille,KAYA,,0,,0,1190,Forest,Brussels,FR,Newsletter,Investing,Unknown,2024-08-11,2024-08,2024 Q3,2025-03-16,0,1 Under 6 months,5,0,4 To complete
+CL-1000,Sanne,PAUWELS,sanne.pauwels@courrier.example,1,+32499551856,1,7000,Mons,Wallonia,FR,Event,Getting started,Yes,2024-12-17,2024-12,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-1001,Chloé,GÉRARD,chloe.gerard@webmail.example,1,,0,1348,Louvain-la-Neuve,Wallonia,FR,Event,Investing,Yes,2022-11-18,2022-11,2022 Q4,2024-06-07,9,2 6 to 12 months,7,0,1 Email ready
+CL-1002,Nathan,AERTS,nathan.aerts@courrier.example,1,+32499552644,1,6700,Arlon,Wallonia,FR,Website form,Security and scams,Unknown,2024-05-31,2024-05,2024 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-1003,Romain,JADOT,romain.jadot@post.example,1,+32499558485,1,1190,Forest,Brussels,Unknown,Website form,Security and scams,Yes,2024-04-11,2024-04,2024 Q2,2025-01-13,2,1 Under 6 months,7,0,1 Email ready
+CL-1004,Benoît,JANSSENS,benoit.janssens@post.example,1,+32499557598,1,1500,Halle,Flanders,NL,Newsletter,Getting started,Unknown,2023-08-15,2023-08,2023 Q3,2024-04-28,11,2 6 to 12 months,7,0,2 Ask for consent
+CL-1005,Emma,AERTS,emma.aerts@webmail.example,1,+32499550401,1,4000,Liège,Wallonia,FR,Newsletter,Investing,Yes,2024-02-11,2024-02,2024 Q1,2024-06-02,9,2 6 to 12 months,8,0,1 Email ready
+CL-1006,Yassine,COLLIN,yassine.collin@webmail.example,1,+32499553182,1,1190,Forest,Brussels,EN,Newsletter,Getting started,Unknown,2023-02-25,2023-02,2023 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-1007,Aya,FONTAINE,aya.fontaine@post.example,1,,0,1500,Halle,Flanders,NL,Event,Getting started,No,2024-07-28,2024-07,2024 Q3,,,4 Never contacted,6,0,5 Do not contact
+CL-1008,Noor,ADAM,noor.adam@mail.example,1,+32499553956,1,1070,Anderlecht,Brussels,NL,Event,Taxes,Yes,2023-02-04,2023-02,2023 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-1009,Fatima,DUPONT,fatima.dupont@courrier.example,1,+32499559733,1,4800,Verviers,Wallonia,FR,Website form,Getting started,Yes,2024-05-01,2024-05,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-1010,Julien,JANSSENS,julien.janssens@courrier.example,1,+32499550073,1,4000,Liège,Wallonia,FR,Webinar,Investing,No,2023-01-27,2023-01,2023 Q1,2024-03-15,12,3 Over 12 months,8,0,5 Do not contact
+CL-1011,Hugo,SIMON,hugo.simon@inbox.example,1,,0,1060,Saint-Gilles,Brussels,FR,Website form,Security and scams,Unknown,2023-04-05,2023-04,2023 Q2,2024-01-27,14,3 Over 12 months,6,0,2 Ask for consent
+CL-1012,Simon,BENALI,simon.benali@webmail.example,1,+32499559122,1,6000,Charleroi,Wallonia,FR,Event,Security and scams,Unknown,2025-02-03,2025-02,2025 Q1,2025-02-07,1,1 Under 6 months,7,0,2 Ask for consent
+CL-1013,An,ADAM,an.adam@mail.example,1,+32499550245,1,9000,Gent,Flanders,NL,Website form,Security and scams,Yes,2023-01-25,2023-01,2023 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-1014,Ines,BOGAERT,,0,+32499559281,1,7500,Tournai,Wallonia,Unknown,Webinar,Security and scams,Unknown,2022-04-02,2022-04,2022 Q2,2023-05-28,22,3 Over 12 months,5,0,3 Phone follow-up
+CL-1015,Charlotte,LAURENT,charlotte.laurent@inbox.example,1,+32499553980,1,1000,Bruxelles,Brussels,FR,Newsletter,Taxes,No,2022-11-21,2022-11,2022 Q4,2023-04-21,23,3 Over 12 months,8,0,5 Do not contact
+CL-1017,Sarah,DENIS,sarah.denis@inbox.example,1,+32499551173,1,1030,Schaerbeek,Brussels,FR,Website form,Investing,Yes,,,,,,4 Never contacted,6,0,1 Email ready
+CL-1018,Maxime,LECOMTE,maxime.lecomte@inbox.example,1,+32499558057,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Getting started,Yes,2022-11-01,2022-11,2022 Q4,2024-01-07,14,3 Over 12 months,8,0,1 Email ready
+CL-1019,Yassine,PETIT,yassine.petit@courrier.example,1,,0,5000,Namur,Wallonia,FR,Webinar,Taxes,Yes,2023-06-27,2023-06,2023 Q2,2023-10-27,17,3 Over 12 months,7,0,1 Email ready
+CL-1020,Jonas,LAURENT,jonas.laurent@post.example,1,+32499553299,1,8000,Brugge,Flanders,NL,Newsletter,Getting started,Yes,2024-06-27,2024-06,2024 Q2,2025-01-09,2,1 Under 6 months,8,0,1 Email ready
+CL-1021,Charlotte,DELVAUX,,0,+32499554618,1,1200,Woluwe-Saint-Lambert,Brussels,Unknown,Phone line,Taxes,Yes,2022-10-20,2022-10,2022 Q4,2023-01-01,26,3 Over 12 months,6,0,3 Phone follow-up
+CL-1022,Chloé,GOOSSENS,chloe.goossens@webmail.example,1,+32499553245,1,1050,Ixelles,Brussels,FR,Website form,Getting started,Unknown,2025-03-16,2025-03,2025 Q1,2025-03-29,0,1 Under 6 months,7,0,2 Ask for consent
+CL-1024,Femke,DESMET,femke.desmet@post.example,1,+32499551202,1,1070,Anderlecht,Brussels,EN,Newsletter,Getting started,Yes,2024-10-14,2024-10,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-1025,Elise,GOOSSENS,elise.goossens@webmail.example,1,+32499553976,1,1000,Bruxelles,Brussels,FR,Newsletter,Getting started,Yes,2025-02-16,2025-02,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-1026,Julien,BENALI,julien.benali@inbox.example,1,,0,1070,Anderlecht,Brussels,NL,Phone line,Investing,Unknown,2025-03-09,2025-03,2025 Q1,,,4 Never contacted,5,0,2 Ask for consent
+CL-1027,Clara,VERMEULEN,clara.vermeulen@webmail.example,1,+32499551164,1,1040,Etterbeek,Brussels,FR,Website form,Getting started,Yes,2024-08-26,2024-08,2024 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-1028,Camille,JANSSENS,camille.janssens@inbox.example,1,+32499554893,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Getting started,Yes,2025-01-15,2025-01,2025 Q1,2025-03-19,0,1 Under 6 months,8,0,1 Email ready
+CL-1030,Lies,DENIS,lies.denis@post.example,1,+32499550002,1,9000,Gent,Flanders,EN,Webinar,Getting started,Yes,2024-12-04,2024-12,2024 Q4,2025-03-16,0,1 Under 6 months,8,0,1 Email ready
+CL-1031,Lotte,LECOMTE,lotte.lecomte@mail.example,1,+32499558113,1,7500,Tournai,Wallonia,FR,Webinar,Security and scams,Unknown,2023-01-05,2023-01,2023 Q1,2023-01-31,25,3 Over 12 months,7,0,2 Ask for consent
+CL-1032,Inès,GOOSSENS,ines.goossens@mail.example,1,,0,1040,Etterbeek,Brussels,FR,Webinar,Investing,Unknown,2022-09-27,2022-09,2022 Q3,,,4 Never contacted,5,0,2 Ask for consent
+CL-1033,Aya,PEETERS,aya.peeters@post.example,1,+32499553335,1,1030,Schaerbeek,Brussels,NL,Website form,Getting started,Yes,2024-03-24,2024-03,2024 Q1,2024-04-27,11,2 6 to 12 months,8,0,1 Email ready
+CL-1034,An,HENRY,an.henry@inbox.example,1,+32499551548,1,1040,Etterbeek,Brussels,FR,Webinar,Getting started,Yes,2024-02-27,2024-02,2024 Q1,2024-06-06,9,2 6 to 12 months,8,0,1 Email ready
+CL-1035,Karim,HENRY,karim.henry@mail.example,1,+32499555541,1,1180,Uccle,Brussels,FR,Webinar,Taxes,No,2023-10-26,2023-10,2023 Q4,2024-04-25,11,2 6 to 12 months,8,0,5 Do not contact
+CL-1036,Sarah,HENRY,,0,+32499550669,1,1030,Schaerbeek,Brussels,FR,Newsletter,Getting started,Yes,2025-01-10,2025-01,2025 Q1,2025-03-25,0,1 Under 6 months,7,0,3 Phone follow-up
+CL-1037,Nicolas,JACOBS,nicolas.jacobs@inbox.example,1,+32499553102,1,1050,Ixelles,Brussels,FR,Webinar,Investing,Yes,2024-11-20,2024-11,2024 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-1038,Wout,MASSART,wout.massart@inbox.example,1,+32499555308,1,4800,Verviers,Wallonia,FR,Website form,Getting started,Yes,2025-01-30,2025-01,2025 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-1040,Hugo,DUPONT,hugo.dupont@webmail.example,1,+32499558653,1,6700,Arlon,Wallonia,FR,Phone line,Security and scams,Yes,2023-12-10,2023-12,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-1041,Maxime,RENARD,maxime.renard@mail.example,1,+32499556905,1,1180,Uccle,Brussels,EN,Phone line,Getting started,Yes,2023-02-23,2023-02,2023 Q1,2024-05-09,10,2 6 to 12 months,8,0,1 Email ready
+CL-1042,Hugo,BOGAERT,hugo.bogaert@inbox.example,1,+32499553484,1,1060,Saint-Gilles,Brussels,FR,Newsletter,Getting started,No,2024-07-31,2024-07,2024 Q3,,,4 Never contacted,7,0,5 Do not contact
+CL-1043,Simon,LECOMTE,,0,+32499551710,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Phone line,Getting started,Unknown,2023-10-18,2023-10,2023 Q4,2024-11-14,4,1 Under 6 months,6,0,3 Phone follow-up
+CL-1044,Céline,SMETS,celine.smets@post.example,1,,0,8000,Brugge,Flanders,Unknown,Website form,Taxes,Unknown,2023-09-08,2023-09,2023 Q3,2024-02-15,13,3 Over 12 months,5,0,2 Ask for consent
+CL-1045,Nora,ADAM,nora.adam@inbox.example,1,+32499550802,1,1070,Anderlecht,Brussels,FR,Event,Taxes,Unknown,2025-02-11,2025-02,2025 Q1,,,4 Never contacted,6,1,2 Ask for consent
+CL-1046,Clara,JADOT,clara.jadot@mail.example,1,+32499553831,1,1070,Anderlecht,Brussels,FR,Webinar,Security and scams,Unknown,2022-11-04,2022-11,2022 Q4,,,4 Never contacted,6,2,2 Ask for consent
+CL-1047,Emma,GÉRARD,emma.gerard@courrier.example,1,,0,7000,Mons,Wallonia,FR,Website form,Taxes,No,2023-05-10,2023-05,2023 Q2,2025-02-04,1,1 Under 6 months,7,0,5 Do not contact
+CL-1048,Fatima,HUBERT,fatima.hubert@courrier.example,1,+32499551964,1,4000,Liège,Wallonia,FR,Phone line,Investing,Unknown,2025-03-15,2025-03,2025 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-1050,David,JADOT,david.jadot@post.example,1,+32499556863,1,1060,Saint-Gilles,Brussels,FR,Webinar,Getting started,Yes,2024-02-23,2024-02,2024 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-1052,Chloé,LEROY,chloe.leroy@post.example,1,+32499555547,1,9000,Gent,Flanders,NL,Website form,Unknown,Yes,2024-11-16,2024-11,2024 Q4,2024-12-13,3,1 Under 6 months,7,0,1 Email ready
+CL-1053,Fatima,DELVAUX,,0,+32499554867,1,1070,Anderlecht,Brussels,FR,Website form,Security and scams,Yes,2022-11-19,2022-11,2022 Q4,2025-01-26,2,1 Under 6 months,7,0,3 Phone follow-up
+CL-1054,Marie,PAUWELS,,0,+32499551998,1,1040,Etterbeek,Brussels,NL,Newsletter,Getting started,Yes,2024-09-09,2024-09,2024 Q3,2024-12-25,3,1 Under 6 months,7,0,3 Phone follow-up
+CL-1055,Chloé,AERTS,chloe.aerts@post.example,1,+32499557096,1,8500,Kortrijk,Flanders,NL,Event,Investing,Unknown,2022-10-10,2022-10,2022 Q4,2023-10-24,17,3 Over 12 months,7,0,2 Ask for consent
+CL-1057,Nicolas,JANSSENS,nicolas.janssens@inbox.example,1,+32499554912,1,1060,Saint-Gilles,Brussels,EN,Webinar,Security and scams,Unknown,2022-05-23,2022-05,2022 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-1058,Mehdi,DESMET,mehdi.desmet@webmail.example,1,+32499550070,1,1060,Saint-Gilles,Brussels,Unknown,Phone line,Security and scams,No,2023-07-20,2023-07,2023 Q3,2024-08-11,7,2 6 to 12 months,7,0,5 Do not contact
+CL-1059,Aline,MERTENS,aline.mertens@mail.example,1,+32499554716,1,8000,Brugge,Flanders,NL,Webinar,Taxes,Yes,2022-06-02,2022-06,2022 Q2,2022-10-15,29,3 Over 12 months,8,0,1 Email ready
+CL-1060,Bram,EVRARD,bram.evrard@inbox.example,1,+32499555743,1,1030,Schaerbeek,Brussels,FR,Newsletter,Security and scams,Unknown,,,,2025-02-25,1,1 Under 6 months,6,0,2 Ask for consent
+CL-1061,David,MARTIN,david.martin@inbox.example,1,,0,1060,Saint-Gilles,Brussels,NL,Event,Security and scams,Unknown,2023-01-20,2023-01,2023 Q1,2024-04-13,11,2 6 to 12 months,6,0,2 Ask for consent
+CL-1062,Jonas,DUMONT,jonas.dumont@post.example,1,+32499555257,1,1300,Wavre,Wallonia,FR,Website form,Investing,Yes,2024-05-20,2024-05,2024 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-1063,Inès,MARCHAL,,0,+32499550661,1,1080,Molenbeek-Saint-Jean,Brussels,NL,Website form,Security and scams,Yes,2022-06-18,2022-06,2022 Q2,2022-12-26,27,3 Over 12 months,7,0,3 Phone follow-up
+CL-1066,Chloé,AERTS,,0,,0,1400,Nivelles,Wallonia,FR,Phone line,Getting started,Yes,2025-02-07,2025-02,2025 Q1,2025-02-18,1,1 Under 6 months,6,0,4 To complete
+CL-1067,Marie,KAYA,marie.kaya@webmail.example,1,+32499550573,1,1040,Etterbeek,Brussels,FR,Event,Getting started,Unknown,2024-09-24,2024-09,2024 Q3,2025-02-28,1,1 Under 6 months,7,0,2 Ask for consent
+CL-1068,Karim,MARTIN,,0,+32499557800,1,1348,Louvain-la-Neuve,Wallonia,FR,Webinar,Investing,No,2023-06-04,2023-06,2023 Q2,2023-06-05,21,3 Over 12 months,7,0,5 Do not contact
+CL-1069,Tom,HENRY,tom.henry@courrier.example,1,+32499551667,1,5000,Namur,Wallonia,FR,Webinar,Getting started,Yes,2024-11-07,2024-11,2024 Q4,2025-03-04,0,1 Under 6 months,8,0,1 Email ready
+CL-1070,Pauline,EVRARD,pauline.evrard@webmail.example,1,+32499558979,1,1190,Forest,Brussels,EN,Newsletter,Getting started,Unknown,2024-03-01,2024-03,2024 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-1071,Daan,LAMBERT,,0,+32499550007,1,5000,Namur,Wallonia,FR,Website form,Taxes,No,2023-07-18,2023-07,2023 Q3,2024-10-10,5,1 Under 6 months,7,0,5 Do not contact
+CL-1072,Julie,GOOSSENS,julie.goossens@mail.example,1,+32499556789,1,1190,Forest,Brussels,FR,Event,Taxes,Yes,2022-11-17,2022-11,2022 Q4,2023-05-29,22,3 Over 12 months,8,0,1 Email ready
+CL-1073,An,PEETERS,an.peeters@webmail.example,1,+32499553370,1,7000,Mons,Wallonia,FR,Newsletter,Getting started,Yes,2022-11-19,2022-11,2022 Q4,2024-12-04,3,1 Under 6 months,8,0,1 Email ready
+CL-1074,Hugo,BENALI,hugo.benali@mail.example,1,+32499552510,1,1400,Nivelles,Wallonia,FR,Event,Getting started,Unknown,2025-03-07,2025-03,2025 Q1,2025-03-13,0,1 Under 6 months,7,0,2 Ask for consent
+CL-1075,Sarah,DE CLERCQ,sarah.declercq@mail.example,1,+32499554400,1,2800,Mechelen,Flanders,NL,Newsletter,Security and scams,Yes,2024-08-27,2024-08,2024 Q3,2024-10-16,5,1 Under 6 months,8,0,1 Email ready
+CL-1076,Amélie,DUBOIS,amelie.dubois@webmail.example,1,+32499558926,1,1050,Ixelles,Brussels,Unknown,Event,Investing,Yes,2024-11-09,2024-11,2024 Q4,2025-03-01,0,1 Under 6 months,7,0,1 Email ready
+CL-1077,Benoît,VERMEULEN,benoit.vermeulen@mail.example,1,,0,1800,Vilvoorde,Flanders,NL,Webinar,Investing,Yes,2023-05-28,2023-05,2023 Q2,2025-03-04,0,1 Under 6 months,7,0,1 Email ready
+CL-1078,Lies,MARTIN,,0,+32499557259,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Website form,Security and scams,Yes,2024-07-13,2024-07,2024 Q3,2024-10-31,4,1 Under 6 months,7,0,3 Phone follow-up
+CL-1079,Céline,MARCHAL,celine.marchal@courrier.example,1,+32499551913,1,1180,Uccle,Brussels,EN,Webinar,Investing,Yes,2022-02-25,2022-02,2022 Q1,2023-02-15,25,3 Over 12 months,8,0,1 Email ready
+CL-1080,Sarah,JANSSENS,sarah.janssens@post.example,1,+32499559896,1,1348,Louvain-la-Neuve,Wallonia,FR,Phone line,Security and scams,Yes,2023-07-23,2023-07,2023 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-1082,Emma,KAYA,emma.kaya@post.example,1,+32499554826,1,1060,Saint-Gilles,Brussels,FR,Website form,Security and scams,Unknown,2024-06-22,2024-06,2024 Q2,2024-08-14,7,2 6 to 12 months,7,0,2 Ask for consent
+CL-1083,Olivier,WILLEMS,olivier.willems@inbox.example,1,,0,1050,Ixelles,Brussels,FR,Newsletter,Unknown,Unknown,2024-06-14,2024-06,2024 Q2,,,4 Never contacted,4,0,2 Ask for consent
+CL-1084,Femke,KAYA,femke.kaya@post.example,1,+32499556877,1,8000,Brugge,Flanders,NL,Phone line,Investing,Yes,2023-10-26,2023-10,2023 Q4,2024-10-30,4,1 Under 6 months,8,0,1 Email ready
+CL-1085,Marie,VERMEULEN,marie.vermeulen@inbox.example,1,+32499558515,1,4800,Verviers,Wallonia,FR,Webinar,Security and scams,Yes,2023-06-24,2023-06,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-1086,David,YILMAZ,david.yilmaz@mail.example,1,,0,6700,Arlon,Wallonia,Unknown,Webinar,Security and scams,Yes,2022-11-19,2022-11,2022 Q4,2024-10-19,5,1 Under 6 months,6,0,1 Email ready
+CL-1087,Hugo,JACOBS,hugo.jacobs@webmail.example,1,+32499556733,1,7000,Mons,Wallonia,FR,Website form,Taxes,Yes,2023-05-31,2023-05,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-1088,Nora,VERMEULEN,nora.vermeulen@post.example,1,+32499558086,1,6700,Arlon,Wallonia,FR,Newsletter,Getting started,Yes,2023-05-25,2023-05,2023 Q2,,,4 Never contacted,7,0,1 Email ready
+CL-1089,Lies,JADOT,lies.jadot@post.example,1,+32499556475,1,4800,Verviers,Wallonia,FR,Webinar,Security and scams,Yes,2022-10-08,2022-10,2022 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-1090,Emma,BERTRAND,emma.bertrand@post.example,1,,0,2800,Mechelen,Flanders,EN,Website form,Security and scams,Unknown,2023-11-20,2023-11,2023 Q4,,,4 Never contacted,5,0,2 Ask for consent
+CL-1091,Thomas,CHARLIER,thomas.charlier@webmail.example,1,+32499552427,1,2800,Mechelen,Flanders,NL,Website form,Getting started,Yes,2022-02-11,2022-02,2022 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-1092,Antoine,LEROY,,0,,0,1070,Anderlecht,Brussels,NL,Website form,Security and scams,Unknown,2023-06-20,2023-06,2023 Q2,2025-01-19,2,1 Under 6 months,5,0,4 To complete
+CL-1093,Benoît,LEMAIRE,benoit.lemaire@mail.example,1,+32499558709,1,1180,Uccle,Brussels,FR,Website form,Security and scams,Yes,2022-09-25,2022-09,2022 Q3,2024-06-03,9,2 6 to 12 months,8,0,1 Email ready
+CL-1095,Hugo,GOOSSENS,hugo.goossens@mail.example,1,+32499557984,1,5000,Namur,Wallonia,Unknown,Website form,Getting started,Yes,2023-07-19,2023-07,2023 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-1096,Manon,JADOT,,0,+32499553825,1,1400,Nivelles,Wallonia,FR,Newsletter,Getting started,Yes,2024-12-10,2024-12,2024 Q4,,,4 Never contacted,6,0,3 Phone follow-up
+CL-1097,Benoît,HERMANS,benoit.hermans@post.example,1,+32499554034,1,1000,Bruxelles,Brussels,FR,Webinar,Investing,Yes,2023-05-01,2023-05,2023 Q2,2025-03-20,0,1 Under 6 months,8,0,1 Email ready
+CL-1098,Kevin,THIRY,,0,+32499556740,1,1070,Anderlecht,Brussels,FR,Website form,Getting started,Yes,2023-09-10,2023-09,2023 Q3,2024-07-13,8,2 6 to 12 months,7,0,3 Phone follow-up
+CL-1099,Emma,EL AMRANI,emma.elamrani@post.example,1,+32499558732,1,6700,Arlon,Wallonia,FR,Event,Getting started,Yes,2023-07-22,2023-07,2023 Q3,2024-04-30,11,2 6 to 12 months,8,0,1 Email ready
+CL-1100,Fatima,ADAM,fatima.adam@courrier.example,1,+32499554676,1,1000,Bruxelles,Brussels,NL,Webinar,Security and scams,Yes,2023-03-12,2023-03,2023 Q1,2024-11-29,4,1 Under 6 months,8,0,1 Email ready
+CL-1101,Nora,LECOMTE,nora.lecomte@courrier.example,1,+32499557324,1,1190,Forest,Brussels,Unknown,Newsletter,Unknown,Yes,2022-09-07,2022-09,2022 Q3,2024-05-17,10,2 6 to 12 months,6,0,1 Email ready
+CL-1103,Emma,BOGAERT,emma.bogaert@post.example,1,+32499559634,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Website form,Getting started,Unknown,2024-06-16,2024-06,2024 Q2,2024-08-09,7,2 6 to 12 months,7,0,2 Ask for consent
+CL-1104,Clara,MARTIN,clara.martin@inbox.example,1,+32499551597,1,1050,Ixelles,Brussels,EN,Webinar,Getting started,Unknown,2023-12-15,2023-12,2023 Q4,,,4 Never contacted,6,0,2 Ask for consent
+CL-1105,Lies,WOUTERS,lies.wouters@post.example,1,+32499553941,1,1060,Saint-Gilles,Brussels,EN,Event,Security and scams,Yes,2023-08-25,2023-08,2023 Q3,2024-08-04,7,2 6 to 12 months,8,0,1 Email ready
+CL-1109,David,CLAES,david.claes@mail.example,1,+32499557505,1,1080,Molenbeek-Saint-Jean,Brussels,FR,Webinar,Investing,Unknown,,,,2024-12-30,2,1 Under 6 months,6,0,2 Ask for consent
+CL-1111,Lotte,MASSART,lotte.massart@post.example,1,+32499554967,1,2000,Antwerpen,Flanders,NL,Website form,Investing,Yes,2022-06-24,2022-06,2022 Q2,2024-10-10,5,1 Under 6 months,8,0,1 Email ready
+CL-1113,Daan,CHARLIER,daan.charlier@inbox.example,1,+32499557777,1,1040,Etterbeek,Brussels,FR,Phone line,Getting started,Yes,,,,2025-03-07,0,1 Under 6 months,7,0,1 Email ready
+CL-1114,Hugo,DESMET,hugo.desmet@courrier.example,1,+32499557797,1,7000,Mons,Wallonia,FR,Newsletter,Security and scams,Yes,2022-10-23,2022-10,2022 Q4,2025-01-10,2,1 Under 6 months,8,0,1 Email ready
+CL-1115,Sanne,DESMET,sanne.desmet@post.example,1,+32499554268,1,5000,Namur,Wallonia,FR,Event,Getting started,Yes,2023-02-07,2023-02,2023 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-1116,Manon,RENARD,manon.renard2@post.example,1,+32499556844,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Security and scams,Yes,2023-05-08,2023-05,2023 Q2,2024-11-29,4,1 Under 6 months,8,0,1 Email ready
+CL-1117,Emma,LEJEUNE,emma.lejeune@webmail.example,1,,0,1800,Vilvoorde,Flanders,NL,Webinar,Getting started,Yes,2024-05-20,2024-05,2024 Q2,,,4 Never contacted,6,0,1 Email ready
+CL-1118,An,AERTS,an.aerts@post.example,1,+32499559199,1,1000,Bruxelles,Brussels,NL,Phone line,Getting started,Yes,2022-09-23,2022-09,2022 Q3,,,4 Never contacted,7,0,1 Email ready
+CL-1119,Maxime,LEJEUNE,maxime.lejeune@webmail.example,1,,0,1348,Louvain-la-Neuve,Wallonia,FR,Webinar,Taxes,Yes,2025-03-16,2025-03,2025 Q1,,,4 Never contacted,6,1,1 Email ready
+CL-1120,Nora,PETIT,nora.petit@mail.example,1,,0,1040,Etterbeek,Brussels,FR,Website form,Investing,Yes,2025-02-10,2025-02,2025 Q1,,,4 Never contacted,6,0,1 Email ready
+CL-1121,Daan,KAYA,daan.kaya@mail.example,1,+32499557551,1,5000,Namur,Wallonia,FR,Webinar,Investing,Yes,2023-11-10,2023-11,2023 Q4,2024-04-11,11,2 6 to 12 months,8,0,1 Email ready
+CL-1122,Aya,LEMAIRE,aya.lemaire@webmail.example,1,+32499554408,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Event,Getting started,Unknown,2023-10-17,2023-10,2023 Q4,2023-10-19,17,3 Over 12 months,7,0,2 Ask for consent
+CL-1123,Hugo,GOOSSENS,hugo.goossens@post.example,1,+32499558402,1,1200,Woluwe-Saint-Lambert,Brussels,NL,Event,Security and scams,Unknown,2024-10-19,2024-10,2024 Q4,2025-02-22,1,1 Under 6 months,7,0,2 Ask for consent
+CL-1125,Laura,BOGAERT,laura.bogaert@mail.example,1,+32499555217,1,7500,Tournai,Wallonia,FR,Webinar,Getting started,Yes,2025-01-22,2025-01,2025 Q1,2025-03-21,0,1 Under 6 months,8,0,1 Email ready
+CL-1127,Eva,JADOT,eva.jadot@post.example,1,+32499558029,1,4000,Liège,Wallonia,FR,Phone line,Investing,Unknown,2024-06-11,2024-06,2024 Q2,,,4 Never contacted,6,0,2 Ask for consent
+CL-1128,Jef,DELVAUX,jef.delvaux@inbox.example,1,+32499554824,1,9000,Gent,Flanders,NL,Webinar,Investing,Yes,2023-12-16,2023-12,2023 Q4,,,4 Never contacted,7,0,1 Email ready
+CL-1129,Benoît,DENIS,benoit.denis@courrier.example,1,+32499556799,1,1500,Halle,Flanders,NL,Website form,Security and scams,Unknown,2022-09-30,2022-09,2022 Q3,2022-10-12,29,3 Over 12 months,7,1,2 Ask for consent
+CL-1131,Wout,LEROY,wout.leroy@mail.example,1,+32499558132,1,1000,Bruxelles,Brussels,EN,Website form,Taxes,Yes,2022-03-08,2022-03,2022 Q1,,,4 Never contacted,7,0,1 Email ready
+CL-1132,Benoît,SIMON,benoit.simon@courrier.example,1,+32499553020,1,1300,Wavre,Wallonia,FR,Event,Getting started,Unknown,2025-02-01,2025-02,2025 Q1,,,4 Never contacted,6,0,2 Ask for consent
+CL-1133,Charlotte,MICHIELS,charlotte.michiels@mail.example,1,,0,1050,Ixelles,Brussels,FR,Webinar,Getting started,Yes,,,,2024-02-11,13,3 Over 12 months,6,0,1 Email ready
+CL-1134,Mehdi,JACOBS,,0,+32499559501,1,7000,Mons,Wallonia,FR,Phone line,Security and scams,Yes,2024-04-25,2024-04,2024 Q2,,,4 Never contacted,6,0,3 Phone follow-up
+CL-1135,Nathan,FONTAINE,nathan.fontaine@mail.example,1,+32499550982,1,9000,Gent,Flanders,NL,Webinar,Security and scams,No,2024-06-28,2024-06,2024 Q2,2024-08-11,7,2 6 to 12 months,8,0,5 Do not contact
+CL-1137,Nathan,VERMEULEN,nathan.vermeulen@courrier.example,1,,0,8000,Brugge,Flanders,NL,Event,Unknown,Yes,2025-01-10,2025-01,2025 Q1,2025-02-16,1,1 Under 6 months,6,0,1 Email ready
+CL-1138,Ines,AERTS,ines.aerts@webmail.example,1,+32499557025,1,5000,Namur,Wallonia,FR,Event,Investing,Yes,2023-03-21,2023-03,2023 Q1,2023-09-25,18,3 Over 12 months,8,0,1 Email ready
+CL-1139,Mehdi,LEROY,mehdi.leroy@webmail.example,1,+32499556861,1,1080,Molenbeek-Saint-Jean,Brussels,EN,Newsletter,Security and scams,No,2024-03-02,2024-03,2024 Q1,2025-02-16,1,1 Under 6 months,8,0,5 Do not contact
+CL-1140,Pieter,JADOT,pieter.jadot@inbox.example,1,,0,1500,Halle,Flanders,NL,Webinar,Security and scams,Unknown,2023-11-21,2023-11,2023 Q4,,,4 Never contacted,5,0,2 Ask for consent
+CL-1141,Julien,JANSSENS,julien.janssens@mail.example,1,+32499550806,1,9000,Gent,Flanders,Unknown,Website form,Investing,Yes,,,,2024-02-21,13,3 Over 12 months,6,0,1 Email ready
+CL-1145,Quentin,WOUTERS,quentin.wouters@webmail.example,1,+32499557519,1,7500,Tournai,Wallonia,EN,Newsletter,Security and scams,Unknown,2023-01-16,2023-01,2023 Q1,2024-05-17,10,2 6 to 12 months,7,0,2 Ask for consent
+CL-1147,Emma,THIRY,emma.thiry2@mail.example,1,+32499554779,1,1200,Woluwe-Saint-Lambert,Brussels,FR,Webinar,Investing,Yes,2024-05-26,2024-05,2024 Q2,2024-07-10,8,2 6 to 12 months,8,0,1 Email ready
+CL-1149,Camille,MAES,camille.maes@inbox.example,1,+32499551723,1,1180,Uccle,Brussels,FR,Website form,Unknown,Yes,2024-08-05,2024-08,2024 Q3,,,4 Never contacted,6,0,1 Email ready
+CL-1150,Aya,PEETERS,aya.peeters@courrier.example,1,+32499559572,1,1400,Nivelles,Wallonia,FR,Webinar,Unknown,Unknown,2023-04-09,2023-04,2023 Q2,,,4 Never contacted,5,0,2 Ask for consent
+CL-1151,Femke,YILMAZ,femke.yilmaz@inbox.example,1,+32499555129,1,3500,Hasselt,Flanders,FR,Webinar,Security and scams,Unknown,2023-07-12,2023-07,2023 Q3,,,4 Never contacted,6,0,2 Ask for consent
+CL-1153,Charlotte,VAN DAMME,charlotte.vandamme@courrier.example,1,+32499554814,1,1060,Saint-Gilles,Brussels,EN,Event,Investing,Unknown,2023-01-06,2023-01,2023 Q1,2024-06-16,9,2 6 to 12 months,7,0,2 Ask for consent
+CL-1154,Léa,MARCHAL,lea.marchal@mail.example,1,+32499550071,1,1190,Forest,Brussels,EN,Phone line,Taxes,No,2022-05-04,2022-05,2022 Q2,,,4 Never contacted,7,0,5 Do not contact
+CL-1155,Noor,HENRY,noor.henry@post.example,1,+32499559242,1,1190,Forest,Brussels,FR,Website form,Getting started,No,2024-05-01,2024-05,2024 Q2,,,4 Never contacted,7,0,5 Do not contact

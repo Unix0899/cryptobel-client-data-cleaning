@@ -1,0 +1,218 @@
+table Clients
+	lineageTag: 41711801-2785-5a39-a4a8-8090f677cca4
+
+	/// One line per client after cleaning.
+	measure 'Clients' = COUNTROWS ( Clients )
+		formatString: "#,0"
+		displayFolder: 1 Base
+		lineageTag: 7316fc45-bab8-54f6-b6f7-565979a8444e
+
+	/// Share of clients with an e-mail address that can be used.
+	measure 'Email Usable %' = DIVIDE ( SUM ( Clients[email_valid] ), [Clients] )
+		formatString: "0%"
+		displayFolder: 1 Base
+		lineageTag: cd6bbfe4-bb1d-5f9c-8ef1-967baa3673ef
+
+	/// Share of clients with a phone number that can be used.
+	measure 'Phone Usable %' = DIVIDE ( SUM ( Clients[phone_valid] ), [Clients] )
+		formatString: "0%"
+		displayFolder: 1 Base
+		lineageTag: e7c5965f-99d6-5c09-90cf-b3ee50de6e4d
+
+	/// Out of the eight useful fields.
+	measure 'Avg Fields Filled' = AVERAGE ( Clients[filled_fields] )
+		formatString: "0.0"
+		displayFolder: 1 Base
+		lineageTag: f57d3c17-0113-5e36-9165-4b60d8dddde1
+
+	/// Clients with a known sign-up date.
+	measure 'Sign-ups' = CALCULATE ( [Clients], NOT ISBLANK ( Clients[signup_date] ) )
+		formatString: "#,0"
+		displayFolder: 1 Base
+		lineageTag: a0ce13dc-775a-549a-9a37-fbf264319aa2
+
+	/// Valid e-mail address and consent given.
+	measure 'Email Ready' = CALCULATE ( [Clients], Clients[segment] = "1 Email ready" ) + 0
+		formatString: "#,0"
+		displayFolder: 2 Marketing
+		lineageTag: f2d5ed96-69c0-5a50-91bd-0879f77b34eb
+
+	measure 'Email Ready %' = DIVIDE ( [Email Ready], [Clients] )
+		formatString: "0%"
+		displayFolder: 2 Marketing
+		lineageTag: f9ef7e90-a098-58a7-95df-f7df4a5432c6
+
+	/// Valid e-mail address, consent not recorded.
+	measure 'Ask for Consent' = CALCULATE ( [Clients], Clients[segment] = "2 Ask for consent" ) + 0
+		formatString: "#,0"
+		displayFolder: 2 Marketing
+		lineageTag: 133edf79-5468-5040-a318-aec1efa36997
+
+	/// No usable e-mail address, usable phone number.
+	measure 'Phone Follow-up' = CALCULATE ( [Clients], Clients[segment] = "3 Phone follow-up" ) + 0
+		formatString: "#,0"
+		displayFolder: 2 Marketing
+		lineageTag: ffd90994-3c74-5882-a91a-3869507fc992
+
+	/// Consent refused.
+	measure 'Do Not Contact' = CALCULATE ( [Clients], Clients[segment] = "5 Do not contact" ) + 0
+		formatString: "#,0"
+		displayFolder: 2 Marketing
+		lineageTag: cbf07512-1902-5672-9ce1-227ed1c2785e
+
+	/// E-mail ready and not contacted for a year, or never.
+	measure 'To Relaunch First' = CALCULATE ( [Email Ready], Clients[contact_recency] IN { "3 Over 12 months", "4 Never contacted" } ) + 0
+		formatString: "#,0"
+		displayFolder: 2 Marketing
+		lineageTag: 9f60209a-3b44-54e7-9c77-2ca11c14ad9e
+
+	column client_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: client_id
+		lineageTag: 7c9cfc70-b231-5f7d-81f1-6e4bec95c892
+
+	column first_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: first_name
+		lineageTag: d08f553a-74d6-55bf-83c5-28ae5d21cca6
+
+	column last_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: last_name
+		lineageTag: 418d718c-aa1a-5b6d-b1d6-5dc326c2211c
+
+	column email
+		dataType: string
+		summarizeBy: none
+		sourceColumn: email
+		lineageTag: 12f2afde-9288-5a1b-8a06-156bd4944a21
+
+	column email_valid
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: email_valid
+		lineageTag: 6c3f6a03-9b9d-5338-b1f7-9ec61fe0265f
+
+	column phone
+		dataType: string
+		summarizeBy: none
+		sourceColumn: phone
+		lineageTag: 8e4d8ae6-4a44-5e84-8f33-0b38b6fb1e10
+
+	column phone_valid
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: phone_valid
+		lineageTag: 12ea0d16-15c3-5997-a8fd-682f71208b88
+
+	column postcode
+		dataType: string
+		summarizeBy: none
+		sourceColumn: postcode
+		lineageTag: d030fe6c-ce59-5645-a23a-9f10c051c328
+
+	column city
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city
+		lineageTag: d4a6ef1d-e794-5a20-b4c1-da24dc1ec533
+
+	column region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: region
+		lineageTag: 70d3b258-4ff8-56c8-9c5f-ab07e052608a
+
+	column language
+		dataType: string
+		summarizeBy: none
+		sourceColumn: language
+		lineageTag: 41a9cdb7-06db-53c2-b19e-6a9d56c32c2a
+
+	column source
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source
+		lineageTag: ee327f24-abb3-5d25-9f28-863bc7cd9a2f
+
+	column interest
+		dataType: string
+		summarizeBy: none
+		sourceColumn: interest
+		lineageTag: 1e0390a8-f5ee-55e1-be4c-87409620b971
+
+	column consent
+		dataType: string
+		summarizeBy: none
+		sourceColumn: consent
+		lineageTag: 24912670-3722-57e6-b90a-e6353fb53bd1
+
+	column signup_date
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: signup_date
+		lineageTag: 2e20fedc-98e7-5ad0-9252-53cbf3188ae7
+
+	column signup_month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: signup_month
+		lineageTag: b0308317-69cf-5a22-a638-660b99854f63
+
+	column signup_quarter
+		dataType: string
+		summarizeBy: none
+		sourceColumn: signup_quarter
+		lineageTag: 2fd6b0b0-5594-5d80-9035-6fdb640ffb91
+
+	column last_contact_date
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: last_contact_date
+		lineageTag: b4bf7c2f-8887-52d6-babd-56f2b2843b51
+
+	column months_since_contact
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: months_since_contact
+		lineageTag: a6a6fd80-676c-56f4-bbd5-16c55404d452
+
+	column contact_recency
+		dataType: string
+		summarizeBy: none
+		sourceColumn: contact_recency
+		lineageTag: 5bff8c76-d9e5-572b-9b3a-e24d3b5cfde4
+
+	column filled_fields
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: filled_fields
+		lineageTag: ad2becf6-96cf-5c11-ad41-91541c6d4e3a
+
+	column duplicate_lines_merged
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: duplicate_lines_merged
+		lineageTag: daa18deb-2df4-5555-b1e8-7959802da28f
+
+	column segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: segment
+		lineageTag: 2734d535-3c0d-54dc-ad9f-0b8124825858
+
+	partition Clients = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Clients.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    EmptyToNull = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"client_id", type text}, {"first_name", type text}, {"last_name", type text}, {"email", type text}, {"email_valid", Int64.Type}, {"phone", type text}, {"phone_valid", Int64.Type}, {"postcode", type text}, {"city", type text}, {"region", type text}, {"language", type text}, {"source", type text}, {"interest", type text}, {"consent", type text}, {"signup_date", type date}, {"signup_month", type text}, {"signup_quarter", type text}, {"last_contact_date", type date}, {"months_since_contact", Int64.Type}, {"contact_recency", type text}, {"filled_fields", Int64.Type}, {"duplicate_lines_merged", Int64.Type}, {"segment", type text}}, "en-US")
+				in
+				    Typed

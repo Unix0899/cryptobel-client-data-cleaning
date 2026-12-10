@@ -1,0 +1,49 @@
+table QualityChecks
+	lineageTag: 35c818eb-a1eb-5b9a-afcb-894e479c5914
+
+	/// Lines failing a control before cleaning.
+	measure 'Defects in Raw Export' = SUM ( QualityChecks[raw_lines] )
+		formatString: "#,0"
+		displayFolder: 3 Cleaning
+		lineageTag: 1ebbec34-fa85-502a-8219-648af905b627
+
+	/// Must stay at 0.
+	measure 'Defects After Cleaning' = SUM ( QualityChecks[clean_lines] ) + 0
+		formatString: "#,0"
+		displayFolder: 3 Cleaning
+		lineageTag: 4b78c10d-b57f-56b9-b4f4-f03d34f55d95
+
+	column check_no
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: check_no
+		lineageTag: de8bc31f-bc32-5d5e-9d44-0c71eff96b50
+
+	column check_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: check_name
+		lineageTag: a456a5f1-d501-5d72-acfc-49fe964ad2d8
+
+	column raw_lines
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: raw_lines
+		lineageTag: 5f0d96f7-de57-5d73-aa7b-9834f9a089d7
+
+	column clean_lines
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: clean_lines
+		lineageTag: 76c0b816-9b5f-5a26-8324-4c56883ecbc3
+
+	partition QualityChecks = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "QualityChecks.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    EmptyToNull = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"check_no", Int64.Type}, {"check_name", type text}, {"raw_lines", Int64.Type}, {"clean_lines", Int64.Type}}, "en-US")
+				in
+				    Typed

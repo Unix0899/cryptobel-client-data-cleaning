@@ -1,0 +1,13 @@
+check_no,check_name,raw_lines,clean_lines
+1,Duplicate lines,118,0
+2,Test or empty lines,19,0
+3,E-mail: capitals or spaces,233,0
+4,E-mail: unusable,36,0
+5,Phone: mixed formats,816,0
+6,Date: mixed formats,773,0
+7,Sign-up date in the future,6,0
+8,Language: label variants,872,0
+9,Source: label variants,998,0
+10,Consent: label variants,645,0
+11,City: spelling variants,509,0
+12,Name: capitals or spaces,1043,0

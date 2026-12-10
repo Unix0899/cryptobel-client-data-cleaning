@@ -1,0 +1,66 @@
+field,raw_label,clean_label
+language,fr,FR
+language,francais,FR
+language,franÇais,FR
+language,français,FR
+language,french,FR
+language,dutch,NL
+language,nederlands,NL
+language,nl,NL
+language,nÉerlandais,NL
+language,néerlandais,NL
+language,anglais,EN
+language,en,EN
+language,english,EN
+source,web-conf,Webinar
+source,webinaire,Webinar
+source,webinar,Webinar
+source,evenement,Event
+source,event,Event
+source,salon,Event
+source,ÉvÈnement,Event
+source,Évènement,Event
+source,ligne tÉlÉphonique,Phone line
+source,ligne téléphonique,Phone line
+source,phone,Phone line
+source,phone line,Phone line
+source,tel,Phone line
+source,tÉlÉphone,Phone line
+source,téléphone,Phone line
+source,formulaire,Website form
+source,site,Website form
+source,site web,Website form
+source,web form,Website form
+source,website,Website form
+source,lettre d'info,Newsletter
+source,newsletter,Newsletter
+source,nl sign-up,Newsletter
+interest,bases,Getting started
+interest,beginner guide,Getting started
+interest,debuter,Getting started
+interest,dÉbuter,Getting started
+interest,débuter,Getting started
+interest,getting started,Getting started
+interest,arnaques,Security and scams
+interest,scams,Security and scams
+interest,securite,Security and scams
+interest,security,Security and scams
+interest,sÉcuritÉ,Security and scams
+interest,sécurité,Security and scams
+interest,fiscalite,Taxes
+interest,fiscalitÉ,Taxes
+interest,fiscalité,Taxes
+interest,tax,Taxes
+interest,taxes,Taxes
+interest,investing,Investing
+interest,investir,Investing
+interest,investissement,Investing
+consent,1,Yes
+consent,ok,Yes
+consent,oui,Yes
+consent,y,Yes
+consent,yes,Yes
+consent,0,No
+consent,n,No
+consent,no,No
+consent,non,No

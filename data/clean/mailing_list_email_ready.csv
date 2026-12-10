@@ -1,0 +1,532 @@
+client_id,first_name,last_name,email,language,region,interest,last_contact_date,contact_recency
+CL-0966,Koen,BOGAERT,koen.bogaert@mail.example,EN,Wallonia,Getting started,2025-03-22,1 Under 6 months
+CL-0620,Benoît,CHARLIER,benoit.charlier2@courrier.example,EN,Wallonia,Getting started,2025-01-02,1 Under 6 months
+CL-0844,Julie,COLLIN,julie.collin@inbox.example,EN,Wallonia,Getting started,2024-05-08,2 6 to 12 months
+CL-0664,Inès,DE SMET,ines.desmet@mail.example,EN,Brussels,Getting started,,4 Never contacted
+CL-1030,Lies,DENIS,lies.denis@post.example,EN,Flanders,Getting started,2025-03-16,1 Under 6 months
+CL-1024,Femke,DESMET,femke.desmet@post.example,EN,Brussels,Getting started,,4 Never contacted
+CL-0490,Daan,DUPONT,daan.dupont@post.example,EN,Flanders,Getting started,2025-03-14,1 Under 6 months
+CL-0843,Fatima,EL AMRANI,fatima.elamrani@mail.example,EN,Brussels,Getting started,2024-10-14,1 Under 6 months
+CL-0222,Fatima,FONTAINE,fatima.fontaine@mail.example,EN,Brussels,Getting started,2024-10-16,1 Under 6 months
+CL-0295,Manon,GÉRARD,manon.gerard@post.example,EN,Wallonia,Getting started,2024-07-06,2 6 to 12 months
+CL-0518,Amélie,HADDAD,amelie.haddad@mail.example,EN,Brussels,Getting started,,4 Never contacted
+CL-0009,Femke,HUBERT,femke.hubert@mail.example,EN,Flanders,Getting started,,4 Never contacted
+CL-0316,Julien,HUBERT,julien.hubert@inbox.example,EN,Brussels,Getting started,,4 Never contacted
+CL-0486,Quentin,JACOBS,quentin.jacobs@courrier.example,EN,Brussels,Getting started,,4 Never contacted
+CL-0769,Antoine,JANSSENS,antoine.janssens@post.example,EN,Brussels,Getting started,,4 Never contacted
+CL-0855,Emma,MARCHAL,emma.marchal@webmail.example,EN,Brussels,Getting started,2022-08-26,3 Over 12 months
+CL-0761,Pieter,MARCHAL,pieter.marchal@courrier.example,EN,Brussels,Getting started,2025-02-09,1 Under 6 months
+CL-0069,Julien,MASSART,julien.massart@mail.example,EN,Brussels,Getting started,2025-02-25,1 Under 6 months
+CL-0561,Ines,PAUWELS,ines.pauwels@webmail.example,EN,Brussels,Getting started,2024-04-07,2 6 to 12 months
+CL-1041,Maxime,RENARD,maxime.renard@mail.example,EN,Brussels,Getting started,2024-05-09,2 6 to 12 months
+CL-0360,Kevin,SEGERS,kevin.segers@webmail.example,EN,Wallonia,Getting started,2024-07-27,2 6 to 12 months
+CL-0112,Noor,SEGERS,noor.segers@post.example,EN,Brussels,Getting started,2024-10-25,1 Under 6 months
+CL-0832,Marie,YILMAZ,marie.yilmaz@mail.example,EN,Flanders,Getting started,,4 Never contacted
+CL-0459,Hugo,DELVAUX,hugo.delvaux@post.example,EN,Brussels,Investing,2024-01-16,3 Over 12 months
+CL-0647,Koen,DELVAUX,koen.delvaux@webmail.example,EN,Brussels,Investing,2024-10-28,1 Under 6 months
+CL-0548,Thomas,DELVAUX,thomas.delvaux@webmail.example,EN,Brussels,Investing,2022-09-27,3 Over 12 months
+CL-0577,Yassine,DUBOIS,yassine.dubois@webmail.example,EN,Brussels,Investing,2024-04-18,2 6 to 12 months
+CL-0450,Bram,DUMONT,bram.dumont@post.example,EN,Brussels,Investing,2025-02-23,1 Under 6 months
+CL-0188,Lucas,DUMONT,lucas.dumont@inbox.example,EN,Brussels,Investing,2025-01-24,1 Under 6 months
+CL-0943,Nora,DUMONT,nora.dumont@inbox.example,EN,Brussels,Investing,2025-03-05,1 Under 6 months
+CL-0898,Pierre,FRANÇOIS,pierre.francois@inbox.example,EN,Brussels,Investing,,4 Never contacted
+CL-0656,Kevin,LAMBERT,kevin.lambert@inbox.example,EN,Wallonia,Investing,2024-06-11,2 6 to 12 months
+CL-0199,Jonas,LEROY,jonas.leroy@inbox.example,EN,Brussels,Investing,2024-12-31,1 Under 6 months
+CL-1079,Céline,MARCHAL,celine.marchal@courrier.example,EN,Brussels,Investing,2023-02-15,3 Over 12 months
+CL-0945,Mehdi,SIMON,mehdi.simon@inbox.example,EN,Brussels,Investing,,4 Never contacted
+CL-0928,Marie,VAN DAMME,marie.vandamme@post.example,EN,Flanders,Investing,,4 Never contacted
+CL-0882,Jef,ADAM,jef.adam@inbox.example,EN,Brussels,Security and scams,2023-11-28,3 Over 12 months
+CL-0440,Pierre,CARLIER,pierre.carlier@inbox.example,EN,Wallonia,Security and scams,,4 Never contacted
+CL-0002,Chloé,CLAES,chloe.claes@courrier.example,EN,Wallonia,Security and scams,2024-07-17,2 6 to 12 months
+CL-0730,Fatima,DE CLERCQ,fatima.declercq@courrier.example,EN,Wallonia,Security and scams,2024-10-22,1 Under 6 months
+CL-0434,Inès,DELVAUX,ines.delvaux@courrier.example,EN,Brussels,Security and scams,2025-03-03,1 Under 6 months
+CL-0609,Arthur,DENIS,arthur.denis@post.example,EN,Flanders,Security and scams,2024-01-27,3 Over 12 months
+CL-0835,Manon,DENIS,manon.denis@inbox.example,EN,Wallonia,Security and scams,,4 Never contacted
+CL-0142,Thomas,DESMET,thomas.desmet@post.example,EN,Brussels,Security and scams,2023-03-22,3 Over 12 months
+CL-0605,Inès,DUBOIS,ines.dubois@webmail.example,EN,Brussels,Security and scams,2024-12-14,1 Under 6 months
+CL-0782,Eva,EL AMRANI,eva.elamrani@webmail.example,EN,Brussels,Security and scams,2025-02-15,1 Under 6 months
+CL-0778,Koen,GILSON,koen.gilson@mail.example,EN,Brussels,Security and scams,,4 Never contacted
+CL-0137,Eva,KAYA,eva.kaya@mail.example,EN,Wallonia,Security and scams,2025-02-18,1 Under 6 months
+CL-0634,Koen,LEMAIRE,koen.lemaire@inbox.example,EN,Brussels,Security and scams,,4 Never contacted
+CL-0968,Inès,MASSART,ines.massart@webmail.example,EN,Flanders,Security and scams,2025-03-29,1 Under 6 months
+CL-0105,Léa,PEETERS,lea.peeters@webmail.example,EN,Brussels,Security and scams,2023-12-21,3 Over 12 months
+CL-0341,Romain,RENARD,romain.renard@webmail.example,EN,Brussels,Security and scams,2024-11-20,1 Under 6 months
+CL-0144,Pierre,VAN DAMME,pierre.vandamme2@webmail.example,EN,Wallonia,Security and scams,2024-07-20,2 6 to 12 months
+CL-0839,Jef,VERMEULEN,jef.vermeulen@inbox.example,EN,Wallonia,Security and scams,2023-11-07,3 Over 12 months
+CL-0280,David,WILLEMS,david.willems@courrier.example,EN,Flanders,Security and scams,2022-07-07,3 Over 12 months
+CL-1105,Lies,WOUTERS,lies.wouters@post.example,EN,Brussels,Security and scams,2024-08-04,2 6 to 12 months
+CL-0205,Chloé,CHARLIER,chloe.charlier@courrier.example,EN,Brussels,Taxes,,4 Never contacted
+CL-0141,Fatima,KAYA,fatima.kaya2@inbox.example,EN,Brussels,Taxes,,4 Never contacted
+CL-0852,Lotte,LAMBERT,lotte.lambert@inbox.example,EN,Brussels,Taxes,2024-02-24,3 Over 12 months
+CL-1131,Wout,LEROY,wout.leroy@mail.example,EN,Brussels,Taxes,,4 Never contacted
+CL-0060,Jef,CARLIER,jef.carlier@courrier.example,EN,Brussels,Unknown,2024-12-08,1 Under 6 months
+CL-0700,Antoine,MICHIELS,antoine.michiels@courrier.example,EN,Flanders,Unknown,2022-09-19,3 Over 12 months
+CL-0228,Benoît,ADAM,benoit.adam@mail.example,FR,Brussels,Getting started,2025-02-01,1 Under 6 months
+CL-0964,Elise,ADAM,elise.adam@inbox.example,FR,Brussels,Getting started,2023-12-29,3 Over 12 months
+CL-0102,Eva,ADAM,eva.adam@inbox.example,FR,Wallonia,Getting started,2025-03-19,1 Under 6 months
+CL-0903,Pauline,ADAM,pauline.adam@webmail.example,FR,Brussels,Getting started,2024-12-20,1 Under 6 months
+CL-0837,Ines,BENALI,ines.benali2@post.example,FR,Wallonia,Getting started,2024-08-03,2 6 to 12 months
+CL-0211,Benoît,BERTRAND,benoit.bertrand@webmail.example,FR,Brussels,Getting started,2025-02-13,1 Under 6 months
+CL-0470,Jonas,BERTRAND,jonas.bertrand@mail.example,FR,Brussels,Getting started,2024-08-31,2 6 to 12 months
+CL-1125,Laura,BOGAERT,laura.bogaert@mail.example,FR,Wallonia,Getting started,2025-03-21,1 Under 6 months
+CL-0956,Antoine,CARLIER,antoine.carlier@mail.example,FR,Brussels,Getting started,2025-01-11,1 Under 6 months
+CL-0792,Benoît,CHARLIER,benoit.charlier@webmail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0566,Clara,CHARLIER,clara.charlier@post.example,FR,Brussels,Getting started,2023-10-04,3 Over 12 months
+CL-1113,Daan,CHARLIER,daan.charlier@inbox.example,FR,Brussels,Getting started,2025-03-07,1 Under 6 months
+CL-0632,Marie,CHARLIER,marie.charlier@courrier.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0390,Elise,CLAES,elise.claes@mail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0927,Lies,CLAES,lies.claes@post.example,FR,Wallonia,Getting started,2024-12-04,1 Under 6 months
+CL-0377,Sophie,COLLIN,sophie.collin@courrier.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0270,Nathan,DE CLERCQ,nathan.declercq@inbox.example,FR,Brussels,Getting started,2023-06-24,3 Over 12 months
+CL-0619,Noor,DE CLERCQ,noor.declercq@mail.example,FR,Brussels,Getting started,2024-08-20,2 6 to 12 months
+CL-0581,Chloé,DE SMET,chloe.desmet@webmail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0281,Daan,DELVAUX,daan.delvaux@inbox.example,FR,Wallonia,Getting started,2024-06-08,2 6 to 12 months
+CL-0156,Karim,DESMET,karim.desmet@inbox.example,FR,Brussels,Getting started,2024-09-19,2 6 to 12 months
+CL-0551,Koen,DESMET,koen.desmet@courrier.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-1115,Sanne,DESMET,sanne.desmet@post.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0686,Jonas,DUBOIS,jonas.dubois@post.example,FR,Brussels,Getting started,2023-07-19,3 Over 12 months
+CL-0197,Mathieu,DUBOIS,mathieu.dubois@mail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0952,Aline,DUMONT,aline.dumont@webmail.example,FR,Wallonia,Getting started,2024-05-16,2 6 to 12 months
+CL-0673,Thomas,DUMONT,thomas.dumont@courrier.example,FR,Brussels,Getting started,2024-08-10,2 6 to 12 months
+CL-0885,Clara,DUPONT,clara.dupont@inbox.example,FR,Wallonia,Getting started,2024-12-22,1 Under 6 months
+CL-1009,Fatima,DUPONT,fatima.dupont@courrier.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0172,Pierre,DUPONT,pierre.dupont@mail.example,FR,Brussels,Getting started,,4 Never contacted
+CL-1099,Emma,EL AMRANI,emma.elamrani@post.example,FR,Wallonia,Getting started,2024-04-30,2 6 to 12 months
+CL-0500,Femke,EL AMRANI,femke.elamrani@courrier.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0139,Julie,EL AMRANI,julie.elamrani@post.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0740,Arthur,EVRARD,arthur.evrard@mail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0772,Benoît,EVRARD,benoit.evrard@mail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0828,Pieter,FONTAINE,pieter.fontaine@post.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0917,An,FRANÇOIS,an.francois@post.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0489,Pieter,FRANÇOIS,pieter.francois@webmail.example,FR,Brussels,Getting started,2024-08-18,2 6 to 12 months
+CL-0406,Antoine,GILSON,antoine.gilson@post.example,FR,Brussels,Getting started,2023-09-14,3 Over 12 months
+CL-0959,Pieter,GILSON,pieter.gilson@post.example,FR,Unknown,Getting started,2024-12-19,1 Under 6 months
+CL-0977,Sophie,GILSON,sophie.gilson@inbox.example,FR,Brussels,Getting started,2023-01-18,3 Over 12 months
+CL-1025,Elise,GOOSSENS,elise.goossens@webmail.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0540,Nora,GÉRARD,nora.gerard@post.example,FR,Wallonia,Getting started,2024-08-19,2 6 to 12 months
+CL-0616,Aya,HADDAD,aya.haddad@inbox.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0689,Benoît,HADDAD,benoit.haddad@post.example,FR,Brussels,Getting started,2025-03-27,1 Under 6 months
+CL-0649,Clara,HADDAD,clara.haddad@mail.example,FR,Wallonia,Getting started,2024-11-19,1 Under 6 months
+CL-0294,Aline,HENRY,aline.henry@inbox.example,FR,Wallonia,Getting started,2024-02-23,3 Over 12 months
+CL-1034,An,HENRY,an.henry@inbox.example,FR,Brussels,Getting started,2024-06-06,2 6 to 12 months
+CL-0880,Chloé,HENRY,chloe.henry@mail.example,FR,Brussels,Getting started,2024-06-29,2 6 to 12 months
+CL-0954,Fatima,HENRY,fatima.henry@mail.example,FR,Wallonia,Getting started,2024-09-04,2 6 to 12 months
+CL-1069,Tom,HENRY,tom.henry@courrier.example,FR,Wallonia,Getting started,2025-03-04,1 Under 6 months
+CL-0744,Emma,HUBERT,emma.hubert@webmail.example,FR,Brussels,Getting started,2024-12-31,1 Under 6 months
+CL-0462,Lucas,HUBERT,lucas.hubert@post.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0203,Quentin,HUBERT,quentin.hubert@post.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0327,Sarah,JACOBS,sarah.jacobs@mail.example,FR,Brussels,Getting started,2025-01-31,1 Under 6 months
+CL-1050,David,JADOT,david.jadot@post.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0997,Femke,JADOT,femke.jadot@webmail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-1028,Camille,JANSSENS,camille.janssens@inbox.example,FR,Brussels,Getting started,2025-03-19,1 Under 6 months
+CL-0476,Bram,KAYA,bram.kaya@post.example,FR,Wallonia,Getting started,2023-02-23,3 Over 12 months
+CL-0784,Julie,KAYA,julie.kaya@mail.example,FR,Wallonia,Getting started,2024-06-04,2 6 to 12 months
+CL-0682,Lucas,KAYA,lucas.kaya@inbox.example,FR,Wallonia,Getting started,2024-12-18,1 Under 6 months
+CL-0817,Aya,LAMBERT,aya.lambert@inbox.example,FR,Brussels,Getting started,2023-12-13,3 Over 12 months
+CL-0451,Ines,LAMBERT,ines.lambert@mail.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0948,Inès,LAMBERT,ines.lambert@webmail.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0876,Lies,LAMBERT,lies.lambert@webmail.example,FR,Wallonia,Getting started,2024-05-06,2 6 to 12 months
+CL-0071,Olivier,LAMBERT,olivier.lambert@post.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0909,Karim,LAURENT,karim.laurent@inbox.example,FR,Wallonia,Getting started,2024-12-31,1 Under 6 months
+CL-0504,Tom,LAURENT,tom.laurent@inbox.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0080,Eva,LECOMTE,eva.lecomte@webmail.example,FR,Wallonia,Getting started,2024-12-06,1 Under 6 months
+CL-0831,Léa,LECOMTE,lea.lecomte@inbox.example,FR,Brussels,Getting started,,4 Never contacted
+CL-1018,Maxime,LECOMTE,maxime.lecomte@inbox.example,FR,Brussels,Getting started,2024-01-07,3 Over 12 months
+CL-0286,Simon,LECOMTE,simon.lecomte@webmail.example,FR,Brussels,Getting started,2025-01-24,1 Under 6 months
+CL-0193,Tom,LECOMTE,tom.lecomte@post.example,FR,Flanders,Getting started,2025-01-13,1 Under 6 months
+CL-0084,Elise,LEJEUNE,elise.lejeune@inbox.example,FR,Wallonia,Getting started,2025-03-15,1 Under 6 months
+CL-0261,Thomas,LEROY,thomas.leroy@webmail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0452,Yassine,LEROY,yassine.leroy@inbox.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0473,Bram,MAES,bram.maes@inbox.example,FR,Brussels,Getting started,2022-08-20,3 Over 12 months
+CL-0127,Nicolas,MAES,nicolas.maes@post.example,FR,Wallonia,Getting started,2024-11-29,1 Under 6 months
+CL-0916,Tom,MAES,tom.maes@webmail.example,FR,Brussels,Getting started,2024-07-01,2 6 to 12 months
+CL-0093,Julie,MARCHAL,julie.marchal@inbox.example,FR,Brussels,Getting started,2025-02-12,1 Under 6 months
+CL-0164,Kevin,MARCHAL,kevin.marchal@webmail.example,FR,Wallonia,Getting started,2025-03-26,1 Under 6 months
+CL-0308,Amélie,MASSART,amelie.massart@webmail.example,FR,Wallonia,Getting started,2025-03-22,1 Under 6 months
+CL-0799,Pieter,MASSART,pieter.massart@inbox.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-1038,Wout,MASSART,wout.massart@inbox.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-1133,Charlotte,MICHIELS,charlotte.michiels@mail.example,FR,Brussels,Getting started,2024-02-11,3 Over 12 months
+CL-0631,Lies,MICHIELS,lies.michiels@courrier.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0857,Mehdi,NGUYEN,mehdi.nguyen@post.example,FR,Wallonia,Getting started,2024-08-12,2 6 to 12 months
+CL-0501,Emma,NOËL,emma.noel@courrier.example,FR,Brussels,Getting started,2024-11-18,1 Under 6 months
+CL-0520,Pieter,NOËL,pieter.noel@post.example,FR,Brussels,Getting started,2024-10-05,1 Under 6 months
+CL-0185,Amélie,PAUWELS,amelie.pauwels@mail.example,FR,Brussels,Getting started,2025-02-24,1 Under 6 months
+CL-0921,Clara,PAUWELS,clara.pauwels@post.example,FR,Wallonia,Getting started,2024-12-29,1 Under 6 months
+CL-1000,Sanne,PAUWELS,sanne.pauwels@courrier.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-1073,An,PEETERS,an.peeters@webmail.example,FR,Wallonia,Getting started,2024-12-04,1 Under 6 months
+CL-0919,Lucas,PEETERS,lucas.peeters@post.example,FR,Brussels,Getting started,2025-02-26,1 Under 6 months
+CL-0693,Pauline,PEETERS,pauline.peeters@courrier.example,FR,Brussels,Getting started,2024-01-11,3 Over 12 months
+CL-0220,Emma,PETIT,emma.petit@inbox.example,FR,Wallonia,Getting started,2023-12-08,3 Over 12 months
+CL-0387,Yassine,PETIT,yassine.petit@webmail.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0663,Charlotte,RENARD,charlotte.renard@inbox.example,FR,Wallonia,Getting started,2024-05-23,2 6 to 12 months
+CL-0340,Manon,RENARD,manon.renard@webmail.example,FR,Brussels,Getting started,2025-01-30,1 Under 6 months
+CL-0268,Pierre,RENARD,pierre.renard@mail.example,FR,Brussels,Getting started,2023-01-21,3 Over 12 months
+CL-0922,Jonas,SEGERS,jonas.segers@inbox.example,FR,Wallonia,Getting started,2025-03-17,1 Under 6 months
+CL-0586,An,SIMON,an.simon@inbox.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0591,Céline,SMETS,celine.smets@webmail.example,FR,Brussels,Getting started,2025-01-08,1 Under 6 months
+CL-0161,Fatima,THIRY,fatima.thiry@mail.example,FR,Brussels,Getting started,2024-11-08,1 Under 6 months
+CL-0629,Jonas,THIRY,jonas.thiry@courrier.example,FR,Wallonia,Getting started,2024-08-28,2 6 to 12 months
+CL-0331,An,VAN DAMME,an.vandamme@post.example,FR,Wallonia,Getting started,2024-06-14,2 6 to 12 months
+CL-0698,Charlotte,VERMEULEN,charlotte.vermeulen@post.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-1027,Clara,VERMEULEN,clara.vermeulen@webmail.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0910,Louis,VERMEULEN,louis.vermeulen@inbox.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-1088,Nora,VERMEULEN,nora.vermeulen@post.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0867,Chloé,WILLEMS,chloe.willems@webmail.example,FR,Brussels,Getting started,,4 Never contacted
+CL-0062,Nora,WILLEMS,nora.willems@courrier.example,FR,Wallonia,Getting started,,4 Never contacted
+CL-0974,Sarah,WILLEMS,sarah.willems@post.example,FR,Brussels,Getting started,2023-01-13,3 Over 12 months
+CL-0707,Charlotte,WOUTERS,charlotte.wouters@post.example,FR,Brussels,Getting started,2024-12-31,1 Under 6 months
+CL-0537,Eva,WOUTERS,eva.wouters@courrier.example,FR,Brussels,Getting started,2024-07-24,2 6 to 12 months
+CL-0168,Jef,WOUTERS,jef.wouters@courrier.example,FR,Wallonia,Getting started,2025-01-28,1 Under 6 months
+CL-0022,Mehdi,WOUTERS,mehdi.wouters@post.example,FR,Brussels,Getting started,2023-07-24,3 Over 12 months
+CL-0517,Benoît,YILMAZ,benoit.yilmaz@courrier.example,FR,Brussels,Getting started,2024-09-12,2 6 to 12 months
+CL-0192,Sanne,ADAM,sanne.adam@courrier.example,FR,Wallonia,Investing,2024-11-22,1 Under 6 months
+CL-0053,Bram,AERTS,bram.aerts@courrier.example,FR,Wallonia,Investing,,4 Never contacted
+CL-1005,Emma,AERTS,emma.aerts@webmail.example,FR,Wallonia,Investing,2024-06-02,2 6 to 12 months
+CL-1138,Ines,AERTS,ines.aerts@webmail.example,FR,Wallonia,Investing,2023-09-25,3 Over 12 months
+CL-0131,An,BENALI,an.benali@courrier.example,FR,Brussels,Investing,2025-01-09,1 Under 6 months
+CL-0675,Sanne,BENALI,sanne.benali@webmail.example,FR,Brussels,Investing,2023-08-22,3 Over 12 months
+CL-0374,Mehdi,BOGAERT,mehdi.bogaert@webmail.example,FR,Brussels,Investing,2023-10-14,3 Over 12 months
+CL-0204,Noor,BOGAERT,noor.bogaert@inbox.example,FR,Brussels,Investing,2025-02-05,1 Under 6 months
+CL-0186,Pierre,BOGAERT,pierre.bogaert@mail.example,FR,Wallonia,Investing,2023-08-07,3 Over 12 months
+CL-0996,Mathieu,COLLIN,mathieu.collin@post.example,FR,Brussels,Investing,2024-11-17,1 Under 6 months
+CL-0363,Mathieu,COLLIN,mathieu.collin@webmail.example,FR,Brussels,Investing,2023-09-02,3 Over 12 months
+CL-0914,Simon,COLLIN,simon.collin@inbox.example,FR,Wallonia,Investing,2024-03-27,3 Over 12 months
+CL-0227,Nathan,DE CLERCQ,nathan.declercq@mail.example,FR,Wallonia,Investing,2024-05-06,2 6 to 12 months
+CL-0627,Amélie,DELVAUX,amelie.delvaux@mail.example,FR,Flanders,Investing,2024-09-16,2 6 to 12 months
+CL-0034,Thomas,DELVAUX,thomas.delvaux@inbox.example,FR,Wallonia,Investing,2023-09-01,3 Over 12 months
+CL-1017,Sarah,DENIS,sarah.denis@inbox.example,FR,Brussels,Investing,,4 Never contacted
+CL-0099,Wout,DESMET,wout.desmet@mail.example,FR,Wallonia,Investing,2024-12-06,1 Under 6 months
+CL-0592,Amélie,DUMONT,amelie.dumont@courrier.example,FR,Brussels,Investing,2024-12-27,1 Under 6 months
+CL-1062,Jonas,DUMONT,jonas.dumont@post.example,FR,Wallonia,Investing,,4 Never contacted
+CL-0391,Noor,EL AMRANI,noor.elamrani@post.example,FR,Wallonia,Investing,,4 Never contacted
+CL-0879,Sanne,EL AMRANI,sanne.elamrani@webmail.example,FR,Wallonia,Investing,2025-02-17,1 Under 6 months
+CL-1001,Chloé,GÉRARD,chloe.gerard@webmail.example,FR,Wallonia,Investing,2024-06-07,2 6 to 12 months
+CL-0049,Simon,GÉRARD,simon.gerard@inbox.example,FR,Wallonia,Investing,2024-08-29,2 6 to 12 months
+CL-0110,Emma,HADDAD,emma.haddad@courrier.example,FR,Wallonia,Investing,,4 Never contacted
+CL-0717,Elise,HENRY,elise.henry@courrier.example,FR,Brussels,Investing,,4 Never contacted
+CL-0103,Aya,HERMANS,aya.hermans@inbox.example,FR,Brussels,Investing,2024-06-20,2 6 to 12 months
+CL-1097,Benoît,HERMANS,benoit.hermans@post.example,FR,Brussels,Investing,2025-03-20,1 Under 6 months
+CL-0532,Lucas,HERMANS,lucas.hermans@inbox.example,FR,Brussels,Investing,2025-01-28,1 Under 6 months
+CL-0803,Eva,JACOBS,eva.jacobs@webmail.example,FR,Flanders,Investing,,4 Never contacted
+CL-0936,Jef,JACOBS,jef.jacobs@mail.example,FR,Brussels,Investing,,4 Never contacted
+CL-1037,Nicolas,JACOBS,nicolas.jacobs@inbox.example,FR,Brussels,Investing,,4 Never contacted
+CL-0214,Charlotte,KAYA,charlotte.kaya@inbox.example,FR,Wallonia,Investing,,4 Never contacted
+CL-1121,Daan,KAYA,daan.kaya@mail.example,FR,Wallonia,Investing,2024-04-11,2 6 to 12 months
+CL-0622,Pierre,KAYA,pierre.kaya@inbox.example,FR,Brussels,Investing,,4 Never contacted
+CL-0318,Manon,LECOMTE,manon.lecomte@mail.example,FR,Brussels,Investing,2024-10-26,1 Under 6 months
+CL-0563,Mathieu,LECOMTE,mathieu.lecomte@mail.example,FR,Brussels,Investing,2025-02-15,1 Under 6 months
+CL-0800,Yassine,LECOMTE,yassine.lecomte@mail.example,FR,Wallonia,Investing,,4 Never contacted
+CL-0008,Marie,LEMAIRE,marie.lemaire@courrier.example,FR,Brussels,Investing,2024-10-07,1 Under 6 months
+CL-0873,Wout,LEMAIRE,wout.lemaire@mail.example,FR,Brussels,Investing,,4 Never contacted
+CL-0588,Céline,LEROY,celine.leroy@mail.example,FR,Brussels,Investing,2025-03-21,1 Under 6 months
+CL-0533,Camille,MAES,camille.maes@post.example,FR,Wallonia,Investing,2024-03-12,3 Over 12 months
+CL-0691,Lotte,MAES,lotte.maes@webmail.example,FR,Brussels,Investing,,4 Never contacted
+CL-0466,Manon,MAES,manon.maes@post.example,FR,Wallonia,Investing,2024-10-30,1 Under 6 months
+CL-0869,Marie,MASSART,marie.massart@webmail.example,FR,Wallonia,Investing,,4 Never contacted
+CL-0368,Mehdi,MERTENS,mehdi.mertens@webmail.example,FR,Wallonia,Investing,2024-09-14,2 6 to 12 months
+CL-0595,Noor,MERTENS,noor.mertens@mail.example,FR,Brussels,Investing,,4 Never contacted
+CL-0042,Céline,NGUYEN,celine.nguyen@post.example,FR,Wallonia,Investing,2025-02-15,1 Under 6 months
+CL-0747,Femke,NGUYEN,femke.nguyen@post.example,FR,Wallonia,Investing,,4 Never contacted
+CL-0508,Koen,NGUYEN,koen.nguyen@mail.example,FR,Wallonia,Investing,2025-03-24,1 Under 6 months
+CL-0823,Laura,PAUWELS,laura.pauwels@inbox.example,FR,Flanders,Investing,,4 Never contacted
+CL-0430,Kevin,PEETERS,kevin.peeters@mail.example,FR,Wallonia,Investing,,4 Never contacted
+CL-0514,Jef,PETIT,jef.petit@webmail.example,FR,Wallonia,Investing,2024-12-17,1 Under 6 months
+CL-1120,Nora,PETIT,nora.petit@mail.example,FR,Brussels,Investing,,4 Never contacted
+CL-0040,Koen,RENARD,koen.renard@mail.example,FR,Brussels,Investing,2024-02-22,3 Over 12 months
+CL-0597,Amélie,SEGERS,amelie.segers@courrier.example,FR,Wallonia,Investing,,4 Never contacted
+CL-0433,Koen,SIMON,koen.simon@courrier.example,FR,Brussels,Investing,2023-09-22,3 Over 12 months
+CL-0324,Lotte,SIMON,lotte.simon@post.example,FR,Brussels,Investing,2025-03-13,1 Under 6 months
+CL-0059,David,THIRY,david.thiry@webmail.example,FR,Brussels,Investing,,4 Never contacted
+CL-1147,Emma,THIRY,emma.thiry2@mail.example,FR,Brussels,Investing,2024-07-10,2 6 to 12 months
+CL-0027,Jonas,VAN DAMME,jonas.vandamme@inbox.example,FR,Wallonia,Investing,2025-03-01,1 Under 6 months
+CL-0438,Lies,VAN DAMME,lies.vandamme@webmail.example,FR,Brussels,Investing,2025-01-10,1 Under 6 months
+CL-0774,Pierre,VAN DAMME,pierre.vandamme@inbox.example,FR,Wallonia,Investing,2025-02-14,1 Under 6 months
+CL-0082,Charlotte,VERMEULEN,charlotte.vermeulen@courrier.example,FR,Brussels,Investing,,4 Never contacted
+CL-0253,Céline,YILMAZ,celine.yilmaz@mail.example,FR,Brussels,Investing,,4 Never contacted
+CL-0134,Amélie,ADAM,amelie.adam@post.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0776,Julie,ADAM,julie.adam@inbox.example,FR,Wallonia,Security and scams,2025-01-02,1 Under 6 months
+CL-0807,Olivier,ADAM,olivier.adam@mail.example,FR,Brussels,Security and scams,2025-03-28,1 Under 6 months
+CL-0703,Quentin,ADAM,quentin.adam@courrier.example,FR,Wallonia,Security and scams,2023-04-20,3 Over 12 months
+CL-0090,Quentin,ADAM,quentin.adam@webmail.example,FR,Wallonia,Security and scams,2023-11-17,3 Over 12 months
+CL-0754,Aya,AERTS,aya.aerts@courrier.example,FR,Wallonia,Security and scams,2024-10-16,1 Under 6 months
+CL-0136,Nicolas,AERTS,nicolas.aerts@post.example,FR,Wallonia,Security and scams,2024-11-18,1 Under 6 months
+CL-0074,Wout,AERTS,wout.aerts2@courrier.example,FR,Brussels,Security and scams,2025-01-22,1 Under 6 months
+CL-0848,Nicolas,BENALI,nicolas.benali@webmail.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0442,Olivier,BENALI,olivier.benali@post.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0091,Fatima,BERTRAND,fatima.bertrand@courrier.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0181,Mathieu,BERTRAND,mathieu.bertrand@inbox.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0219,Chloé,CARLIER,chloe.carlier@inbox.example,FR,Brussels,Security and scams,2022-12-05,3 Over 12 months
+CL-0237,Léa,CARLIER,lea.carlier@post.example,FR,Flanders,Security and scams,2024-12-08,1 Under 6 months
+CL-0925,Noor,CHARLIER,noor.charlier@mail.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0173,Julien,CLAES,julien.claes@post.example,FR,Brussels,Security and scams,2022-12-09,3 Over 12 months
+CL-0418,Julien,COLLIN,julien.collin@inbox.example,FR,Brussels,Security and scams,2024-02-22,3 Over 12 months
+CL-0226,Nora,DE SMET,nora.desmet@inbox.example,FR,Flanders,Security and scams,,4 Never contacted
+CL-0163,Aya,DESMET,aya.desmet@post.example,FR,Brussels,Security and scams,2025-03-03,1 Under 6 months
+CL-1114,Hugo,DESMET,hugo.desmet@courrier.example,FR,Wallonia,Security and scams,2025-01-10,1 Under 6 months
+CL-0170,Koen,DESMET,koen.desmet@inbox.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0098,Wout,DESMET,wout.desmet@courrier.example,FR,Brussels,Security and scams,2024-11-10,1 Under 6 months
+CL-0836,Eva,DUMONT,eva.dumont@inbox.example,FR,Brussels,Security and scams,2024-06-07,2 6 to 12 months
+CL-0147,Lotte,DUMONT,lotte.dumont@post.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-1040,Hugo,DUPONT,hugo.dupont@webmail.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0635,Léa,DUPONT,lea.dupont@courrier.example,FR,Flanders,Security and scams,2025-03-23,1 Under 6 months
+CL-0487,Lotte,DUPONT,lotte.dupont@mail.example,FR,Wallonia,Security and scams,2024-12-25,1 Under 6 months
+CL-0194,Pierre,DUPONT,pierre.dupont@webmail.example,FR,Brussels,Security and scams,2024-12-22,1 Under 6 months
+CL-0238,Sophie,DUPONT,sophie.dupont@inbox.example,FR,Wallonia,Security and scams,2025-01-31,1 Under 6 months
+CL-0694,Jonas,EVRARD,jonas.evrard@webmail.example,FR,Wallonia,Security and scams,2023-10-14,3 Over 12 months
+CL-0715,Laura,EVRARD,laura.evrard@webmail.example,FR,Wallonia,Security and scams,2024-09-20,2 6 to 12 months
+CL-0190,Louis,EVRARD,louis.evrard@courrier.example,FR,Brussels,Security and scams,2025-02-20,1 Under 6 months
+CL-0572,Romain,FONTAINE,romain.fontaine@inbox.example,FR,Wallonia,Security and scams,2024-10-03,1 Under 6 months
+CL-0502,Aline,FRANÇOIS,aline.francois@courrier.example,FR,Wallonia,Security and scams,2025-03-20,1 Under 6 months
+CL-0209,Manon,FRANÇOIS,manon.francois@mail.example,FR,Flanders,Security and scams,2025-02-22,1 Under 6 months
+CL-0426,Eva,GILSON,eva.gilson@inbox.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0180,Antoine,GOOSSENS,antoine.goossens@post.example,FR,Brussels,Security and scams,2024-10-27,1 Under 6 months
+CL-0521,Tom,GOOSSENS,tom.goossens@mail.example,FR,Flanders,Security and scams,2024-05-22,2 6 to 12 months
+CL-0437,Eva,GÉRARD,eva.gerard@inbox.example,FR,Wallonia,Security and scams,2024-05-10,2 6 to 12 months
+CL-0171,Olivier,GÉRARD,olivier.gerard@webmail.example,FR,Brussels,Security and scams,2024-11-03,1 Under 6 months
+CL-0935,Quentin,GÉRARD,quentin.gerard@webmail.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0298,Fatima,HADDAD,fatima.haddad@post.example,FR,Wallonia,Security and scams,2022-11-08,3 Over 12 months
+CL-0770,Laura,HADDAD,laura.haddad@inbox.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0457,Nicolas,HADDAD,nicolas.haddad@post.example,FR,Brussels,Security and scams,2024-03-06,3 Over 12 months
+CL-0001,Manon,HERMANS,manon.hermans@courrier.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0478,Sanne,HERMANS,sanne.hermans@post.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0249,Jonas,HUBERT,jonas.hubert@inbox.example,FR,Brussels,Security and scams,2024-07-15,2 6 to 12 months
+CL-0213,Nathan,HUBERT,nathan.hubert@mail.example,FR,Brussels,Security and scams,2024-03-24,3 Over 12 months
+CL-0883,Pieter,HUBERT,pieter.hubert@post.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0562,Koen,JACOBS,koen.jacobs@post.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0166,Olivier,JACOBS,olivier.jacobs@inbox.example,FR,Brussels,Security and scams,2025-01-09,1 Under 6 months
+CL-0626,Simon,JACOBS,simon.jacobs@inbox.example,FR,Brussels,Security and scams,2023-08-07,3 Over 12 months
+CL-1089,Lies,JADOT,lies.jadot@post.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-1080,Sarah,JANSSENS,sarah.janssens@post.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0558,Fatima,KAYA,fatima.kaya@webmail.example,FR,Wallonia,Security and scams,2024-09-27,2 6 to 12 months
+CL-0601,Bram,LAMBERT,bram.lambert@mail.example,FR,Brussels,Security and scams,2025-03-17,1 Under 6 months
+CL-0097,Chloé,LAURENT,chloe.laurent@mail.example,FR,Brussels,Security and scams,2025-02-14,1 Under 6 months
+CL-0038,Mathieu,LECOMTE,mathieu.lecomte@post.example,FR,Brussels,Security and scams,2023-10-06,3 Over 12 months
+CL-0425,Pauline,LECOMTE,pauline.lecomte@webmail.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0718,Bram,LEJEUNE,bram.lejeune@mail.example,FR,Wallonia,Security and scams,2023-11-15,3 Over 12 months
+CL-0790,Sanne,LEJEUNE,sanne.lejeune@mail.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-1093,Benoît,LEMAIRE,benoit.lemaire@mail.example,FR,Brussels,Security and scams,2024-06-03,2 6 to 12 months
+CL-0760,Camille,LEMAIRE,camille.lemaire@post.example,FR,Brussels,Security and scams,2024-09-23,2 6 to 12 months
+CL-0944,Camille,LEMAIRE,camille.lemaire@webmail.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0733,Laura,LEROY,laura.leroy@mail.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0101,Yassine,LEROY,yassine.leroy@courrier.example,FR,Brussels,Security and scams,2025-03-31,1 Under 6 months
+CL-0248,Clara,MAES,clara.maes@courrier.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0923,Femke,MAES,femke.maes@inbox.example,FR,Wallonia,Security and scams,2025-01-29,1 Under 6 months
+CL-0407,Louis,MAES,louis.maes@courrier.example,FR,Wallonia,Security and scams,2025-02-17,1 Under 6 months
+CL-0644,Mathieu,MAES,mathieu.maes@post.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0908,Léa,MARCHAL,lea.marchal@inbox.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0938,Daan,MASSART,daan.massart@post.example,FR,Brussels,Security and scams,2025-03-14,1 Under 6 months
+CL-0549,Kevin,MICHIELS,kevin.michiels@inbox.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0633,Lies,NGUYEN,lies.nguyen@inbox.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0247,Charlotte,NOËL,charlotte.noel@inbox.example,FR,Wallonia,Security and scams,2024-05-03,2 6 to 12 months
+CL-0826,Aya,PAUWELS,aya.pauwels@post.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0078,Fatima,PAUWELS,fatima.pauwels@mail.example,FR,Flanders,Security and scams,2025-01-27,1 Under 6 months
+CL-0662,Ines,PAUWELS,ines.pauwels@inbox.example,FR,Brussels,Security and scams,2025-02-22,1 Under 6 months
+CL-0150,Léa,PAUWELS,lea.pauwels@webmail.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-1116,Manon,RENARD,manon.renard2@post.example,FR,Brussels,Security and scams,2024-11-29,1 Under 6 months
+CL-0814,Olivier,RENARD,olivier.renard@webmail.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0613,Thomas,SEGERS,thomas.segers@mail.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0373,Tom,SMETS,tom.smets@courrier.example,FR,Wallonia,Security and scams,2025-03-08,1 Under 6 months
+CL-0858,Aline,VAN DAMME,aline.vandamme@webmail.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0536,Yassine,VAN DAMME,yassine.vandamme@courrier.example,FR,Flanders,Security and scams,2022-12-04,3 Over 12 months
+CL-1085,Marie,VERMEULEN,marie.vermeulen@inbox.example,FR,Wallonia,Security and scams,,4 Never contacted
+CL-0397,Pauline,VERMEULEN,pauline.vermeulen@mail.example,FR,Brussels,Security and scams,2024-04-07,2 6 to 12 months
+CL-0417,Thomas,VERMEULEN,thomas.vermeulen@mail.example,FR,Brussels,Security and scams,2024-11-06,1 Under 6 months
+CL-0670,Sarah,YILMAZ,sarah.yilmaz@courrier.example,FR,Brussels,Security and scams,,4 Never contacted
+CL-0701,Maxime,ADAM,maxime.adam@mail.example,FR,Brussels,Taxes,2024-08-05,2 6 to 12 months
+CL-0427,Léa,AERTS,lea.aerts@inbox.example,FR,Wallonia,Taxes,,4 Never contacted
+CL-0183,Sanne,BERTRAND,sanne.bertrand@inbox.example,FR,Brussels,Taxes,2024-08-02,2 6 to 12 months
+CL-0578,Aya,CARLIER,aya.carlier@inbox.example,FR,Brussels,Taxes,2023-04-15,3 Over 12 months
+CL-0376,Daan,CARLIER,daan.carlier@courrier.example,FR,Brussels,Taxes,,4 Never contacted
+CL-0661,Pieter,CHARLIER,pieter.charlier@webmail.example,FR,Wallonia,Taxes,2024-05-11,2 6 to 12 months
+CL-0292,Maxime,COLLIN,maxime.collin@inbox.example,FR,Brussels,Taxes,2024-10-29,1 Under 6 months
+CL-0983,Maxime,DELVAUX,maxime.delvaux@inbox.example,FR,Wallonia,Taxes,,4 Never contacted
+CL-0775,Karim,DENIS,karim.denis@webmail.example,FR,Wallonia,Taxes,2024-02-13,3 Over 12 months
+CL-0575,Aya,DESMET,aya.desmet2@mail.example,FR,Brussels,Taxes,2024-01-14,3 Over 12 months
+CL-0014,David,DUPONT,david.dupont@mail.example,FR,Brussels,Taxes,,4 Never contacted
+CL-0666,Daan,EL AMRANI,daan.elamrani@inbox.example,FR,Brussels,Taxes,2023-09-20,3 Over 12 months
+CL-0380,Emma,EVRARD,emma.evrard@webmail.example,FR,Wallonia,Taxes,2025-01-09,1 Under 6 months
+CL-0315,Manon,FONTAINE,manon.fontaine@webmail.example,FR,Wallonia,Taxes,2022-06-08,3 Over 12 months
+CL-0114,Mathieu,GILSON,mathieu.gilson@post.example,FR,Brussels,Taxes,,4 Never contacted
+CL-1072,Julie,GOOSSENS,julie.goossens@mail.example,FR,Brussels,Taxes,2023-05-29,3 Over 12 months
+CL-0455,Koen,GOOSSENS,koen.goossens@inbox.example,FR,Brussels,Taxes,2024-09-13,2 6 to 12 months
+CL-0255,Hugo,GÉRARD,hugo.gerard@post.example,FR,Wallonia,Taxes,2024-07-01,2 6 to 12 months
+CL-0138,Emma,HADDAD,emma.haddad@mail.example,FR,Wallonia,Taxes,2024-07-25,2 6 to 12 months
+CL-0737,Romain,HENRY,romain.henry@mail.example,FR,Brussels,Taxes,2025-03-24,1 Under 6 months
+CL-0118,Charlotte,HUBERT,charlotte.hubert@post.example,FR,Brussels,Taxes,2024-10-05,1 Under 6 months
+CL-0276,Céline,JACOBS,celine.jacobs@courrier.example,FR,Wallonia,Taxes,2024-08-14,2 6 to 12 months
+CL-1087,Hugo,JACOBS,hugo.jacobs@webmail.example,FR,Wallonia,Taxes,,4 Never contacted
+CL-0306,Nicolas,JACOBS,nicolas.jacobs@mail.example,FR,Brussels,Taxes,2023-11-03,3 Over 12 months
+CL-0845,Karim,JADOT,karim.jadot@webmail.example,FR,Brussels,Taxes,2025-01-27,1 Under 6 months
+CL-0884,Aline,LECOMTE,aline.lecomte@post.example,FR,Flanders,Taxes,,4 Never contacted
+CL-1119,Maxime,LEJEUNE,maxime.lejeune@webmail.example,FR,Wallonia,Taxes,,4 Never contacted
+CL-0702,Antoine,LEMAIRE,antoine.lemaire@inbox.example,FR,Brussels,Taxes,,4 Never contacted
+CL-0335,Jef,LEMAIRE,jef.lemaire@courrier.example,FR,Wallonia,Taxes,2025-02-07,1 Under 6 months
+CL-0285,Laura,LEROY,laura.leroy@webmail.example,FR,Wallonia,Taxes,2024-08-23,2 6 to 12 months
+CL-0915,Manon,MERTENS,manon.mertens@mail.example,FR,Brussels,Taxes,,4 Never contacted
+CL-0045,Mathieu,MICHIELS,mathieu.michiels@courrier.example,FR,Brussels,Taxes,2024-03-16,3 Over 12 months
+CL-0789,Chloé,PETIT,chloe.petit@courrier.example,FR,Wallonia,Taxes,2025-02-24,1 Under 6 months
+CL-1019,Yassine,PETIT,yassine.petit@courrier.example,FR,Wallonia,Taxes,2023-10-27,3 Over 12 months
+CL-0676,Ines,RENARD,ines.renard@post.example,FR,Wallonia,Taxes,2024-03-04,3 Over 12 months
+CL-0372,Arthur,SEGERS,arthur.segers@post.example,FR,Brussels,Taxes,,4 Never contacted
+CL-0529,Sophie,SIMON,sophie.simon@webmail.example,FR,Brussels,Taxes,2024-05-08,2 6 to 12 months
+CL-0721,Benoît,SMETS,benoit.smets@webmail.example,FR,Wallonia,Taxes,,4 Never contacted
+CL-0250,Aya,WILLEMS,aya.willems@webmail.example,FR,Wallonia,Taxes,,4 Never contacted
+CL-0630,Mathieu,YILMAZ,mathieu.yilmaz@webmail.example,FR,Brussels,Taxes,2024-12-31,1 Under 6 months
+CL-0678,Emma,CHARLIER,emma.charlier@post.example,FR,Brussels,Unknown,2024-12-12,1 Under 6 months
+CL-0485,Manon,CLAES,manon.claes@courrier.example,FR,Brussels,Unknown,,4 Never contacted
+CL-0443,Emma,DENIS,emma.denis@post.example,FR,Brussels,Unknown,,4 Never contacted
+CL-0785,Sarah,DUBOIS,sarah.dubois@webmail.example,FR,Brussels,Unknown,,4 Never contacted
+CL-0866,Inès,GÉRARD,ines.gerard@webmail.example,FR,Brussels,Unknown,,4 Never contacted
+CL-0267,Camille,HUBERT,camille.hubert@inbox.example,FR,Wallonia,Unknown,2024-10-12,1 Under 6 months
+CL-0877,Emma,LAMBERT,emma.lambert@post.example,FR,Wallonia,Unknown,2023-10-31,3 Over 12 months
+CL-0660,Jonas,LAMBERT,jonas.lambert@webmail.example,FR,Brussels,Unknown,,4 Never contacted
+CL-0124,Yassine,LEMAIRE,yassine.lemaire@courrier.example,FR,Brussels,Unknown,,4 Never contacted
+CL-1149,Camille,MAES,camille.maes@inbox.example,FR,Brussels,Unknown,,4 Never contacted
+CL-0482,Nora,MERTENS,nora.mertens@mail.example,FR,Brussels,Unknown,2024-08-04,2 6 to 12 months
+CL-0576,Lies,PAUWELS,lies.pauwels@courrier.example,FR,Brussels,Unknown,2023-10-07,3 Over 12 months
+CL-1118,An,AERTS,an.aerts@post.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0674,Julie,AERTS,julie.aerts2@webmail.example,NL,Brussels,Getting started,2024-11-23,1 Under 6 months
+CL-0423,Mathieu,AERTS,mathieu.aerts@courrier.example,NL,Flanders,Getting started,2024-05-16,2 6 to 12 months
+CL-0752,Marie,BENALI,marie.benali@inbox.example,NL,Flanders,Getting started,2024-12-31,1 Under 6 months
+CL-1091,Thomas,CHARLIER,thomas.charlier@webmail.example,NL,Flanders,Getting started,,4 Never contacted
+CL-0436,Arthur,COLLIN,arthur.collin@courrier.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0087,Tom,COLLIN,tom.collin@webmail.example,NL,Flanders,Getting started,2025-02-03,1 Under 6 months
+CL-0151,David,DE CLERCQ,david.declercq@inbox.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0847,Eva,DE SMET,eva.desmet@post.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0058,Hugo,DESMET,hugo.desmet@post.example,NL,Brussels,Getting started,2025-01-31,1 Under 6 months
+CL-0683,Thomas,DESMET,thomas.desmet@mail.example,NL,Flanders,Getting started,2025-02-02,1 Under 6 months
+CL-0642,Sanne,FONTAINE,sanne.fontaine@post.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0010,Kevin,FRANÇOIS,kevin.francois@post.example,NL,Brussels,Getting started,2024-03-22,3 Over 12 months
+CL-0051,Ines,GOOSSENS,ines.goossens2@courrier.example,NL,Flanders,Getting started,2024-02-24,3 Over 12 months
+CL-0258,Pierre,GOOSSENS,pierre.goossens@webmail.example,NL,Flanders,Getting started,2023-02-20,3 Over 12 months
+CL-0872,Jonas,HADDAD,jonas.haddad@courrier.example,NL,Flanders,Getting started,2025-01-09,1 Under 6 months
+CL-0404,Kevin,HUBERT,kevin.hubert@webmail.example,NL,Flanders,Getting started,2023-12-22,3 Over 12 months
+CL-0851,Antoine,JACOBS,antoine.jacobs@post.example,NL,Flanders,Getting started,2024-12-07,1 Under 6 months
+CL-0794,Chloé,JACOBS,chloe.jacobs@mail.example,NL,Flanders,Getting started,2023-10-13,3 Over 12 months
+CL-0911,Mehdi,JACOBS,mehdi.jacobs@webmail.example,NL,Flanders,Getting started,,4 Never contacted
+CL-0900,Pierre,JACOBS,pierre.jacobs@courrier.example,NL,Flanders,Getting started,2024-10-20,1 Under 6 months
+CL-0033,Emma,JADOT,emma.jadot@courrier.example,NL,Brussels,Getting started,2023-07-31,3 Over 12 months
+CL-0079,Olivier,LAMBERT,olivier.lambert@inbox.example,NL,Brussels,Getting started,,4 Never contacted
+CL-1020,Jonas,LAURENT,jonas.laurent@post.example,NL,Flanders,Getting started,2025-01-09,1 Under 6 months
+CL-0621,Laura,LECOMTE,laura.lecomte@courrier.example,NL,Flanders,Getting started,,4 Never contacted
+CL-1117,Emma,LEJEUNE,emma.lejeune@webmail.example,NL,Flanders,Getting started,,4 Never contacted
+CL-0251,Lotte,MARTIN,lotte.martin@courrier.example,NL,Flanders,Getting started,2024-01-07,3 Over 12 months
+CL-0441,Nora,MARTIN,nora.martin@courrier.example,NL,Brussels,Getting started,2023-02-15,3 Over 12 months
+CL-0512,Emma,MASSART,emma.massart@inbox.example,NL,Brussels,Getting started,2024-10-10,1 Under 6 months
+CL-0528,Sanne,MASSART,sanne.massart@mail.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0791,Femke,MERTENS,femke.mertens@webmail.example,NL,Flanders,Getting started,,4 Never contacted
+CL-0779,Wout,MERTENS,wout.mertens@courrier.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0614,Chloé,NOËL,chloe.noel@webmail.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0393,Hugo,NOËL,hugo.noel@inbox.example,NL,Brussels,Getting started,2023-07-06,3 Over 12 months
+CL-1033,Aya,PEETERS,aya.peeters@post.example,NL,Brussels,Getting started,2024-04-27,2 6 to 12 months
+CL-0492,Sophie,PEETERS,sophie.peeters@courrier.example,NL,Flanders,Getting started,,4 Never contacted
+CL-0957,Benoît,PETIT,benoit.petit@post.example,NL,Brussels,Getting started,,4 Never contacted
+CL-0337,Karim,SEGERS,karim.segers@post.example,NL,Flanders,Getting started,,4 Never contacted
+CL-0564,Nora,SIMON,nora.simon@inbox.example,NL,Brussels,Getting started,2025-02-07,1 Under 6 months
+CL-0154,Eva,WILLEMS,eva.willems@mail.example,NL,Flanders,Getting started,,4 Never contacted
+CL-0963,Ines,WILLEMS,ines.willems@post.example,NL,Brussels,Getting started,2024-07-27,2 6 to 12 months
+CL-0095,An,WOUTERS,an.wouters@mail.example,NL,Flanders,Getting started,2023-12-24,3 Over 12 months
+CL-0711,An,WOUTERS,an.wouters@post.example,NL,Flanders,Getting started,2024-12-10,1 Under 6 months
+CL-0801,Karim,WOUTERS,karim.wouters@post.example,NL,Flanders,Getting started,2025-02-09,1 Under 6 months
+CL-0028,Elise,CARLIER,elise.carlier@inbox.example,NL,Flanders,Investing,,4 Never contacted
+CL-0322,Aya,CLAES,aya.claes@webmail.example,NL,Flanders,Investing,,4 Never contacted
+CL-0603,Céline,DE SMET,celine.desmet@inbox.example,NL,Flanders,Investing,,4 Never contacted
+CL-1128,Jef,DELVAUX,jef.delvaux@inbox.example,NL,Flanders,Investing,,4 Never contacted
+CL-0657,Pieter,DELVAUX,pieter.delvaux@courrier.example,NL,Brussels,Investing,,4 Never contacted
+CL-0359,Koen,DUPONT,koen.dupont@post.example,NL,Flanders,Investing,2025-03-04,1 Under 6 months
+CL-0971,Wout,FRANÇOIS,wout.francois@inbox.example,NL,Flanders,Investing,2025-02-18,1 Under 6 months
+CL-0223,Simon,GOOSSENS,simon.goossens@webmail.example,NL,Flanders,Investing,2023-03-18,3 Over 12 months
+CL-0037,Julien,JANSSENS,julien.janssens@post.example,NL,Flanders,Investing,2022-12-17,3 Over 12 months
+CL-0607,Sanne,JANSSENS,sanne.janssens@post.example,NL,Brussels,Investing,2024-12-08,1 Under 6 months
+CL-1084,Femke,KAYA,femke.kaya@post.example,NL,Flanders,Investing,2024-10-30,1 Under 6 months
+CL-0727,Daan,LAMBERT,daan.lambert@mail.example,NL,Flanders,Investing,2024-11-01,1 Under 6 months
+CL-0266,Chloé,MARTIN,chloe.martin@courrier.example,NL,Brussels,Investing,,4 Never contacted
+CL-1111,Lotte,MASSART,lotte.massart@post.example,NL,Flanders,Investing,2024-10-10,1 Under 6 months
+CL-0005,Julien,NGUYEN,julien.nguyen@inbox.example,NL,Brussels,Investing,2025-03-22,1 Under 6 months
+CL-0706,Chloé,RENARD,chloe.renard@post.example,NL,Flanders,Investing,2024-08-06,2 6 to 12 months
+CL-0735,Nathan,SMETS,nathan.smets@webmail.example,NL,Flanders,Investing,2024-03-27,3 Over 12 months
+CL-1077,Benoît,VERMEULEN,benoit.vermeulen@mail.example,NL,Flanders,Investing,2025-03-04,1 Under 6 months
+CL-0015,Lies,YILMAZ,lies.yilmaz@mail.example,NL,Flanders,Investing,2025-03-21,1 Under 6 months
+CL-1013,An,ADAM,an.adam@mail.example,NL,Flanders,Security and scams,,4 Never contacted
+CL-1100,Fatima,ADAM,fatima.adam@courrier.example,NL,Brussels,Security and scams,2024-11-29,1 Under 6 months
+CL-0534,Thomas,AERTS,thomas.aerts@post.example,NL,Flanders,Security and scams,2024-01-14,3 Over 12 months
+CL-0484,Inès,BENALI,ines.benali@inbox.example,NL,Flanders,Security and scams,2024-10-12,1 Under 6 months
+CL-0961,Amélie,CARLIER,amelie.carlier@mail.example,NL,Flanders,Security and scams,2025-03-14,1 Under 6 months
+CL-0560,Amélie,CLAES,amelie.claes@webmail.example,NL,Flanders,Security and scams,,4 Never contacted
+CL-0557,Pauline,DE CLERCQ,pauline.declercq@mail.example,NL,Flanders,Security and scams,,4 Never contacted
+CL-1075,Sarah,DE CLERCQ,sarah.declercq@mail.example,NL,Flanders,Security and scams,2024-10-16,1 Under 6 months
+CL-0886,Lotte,DELVAUX,lotte.delvaux@post.example,NL,Flanders,Security and scams,,4 Never contacted
+CL-0768,Thomas,DELVAUX,thomas.delvaux2@mail.example,NL,Flanders,Security and scams,2025-02-13,1 Under 6 months
+CL-0668,Emma,GÉRARD,emma.gerard@inbox.example,NL,Brussels,Security and scams,2025-02-01,1 Under 6 months
+CL-0362,Aline,HENRY,aline.henry@mail.example,NL,Flanders,Security and scams,2024-10-18,1 Under 6 months
+CL-0264,Hugo,HENRY,hugo.henry@webmail.example,NL,Brussels,Security and scams,,4 Never contacted
+CL-0287,Léa,HENRY,lea.henry@inbox.example,NL,Flanders,Security and scams,2024-07-19,2 6 to 12 months
+CL-0385,Romain,HERMANS,romain.hermans@inbox.example,NL,Flanders,Security and scams,,4 Never contacted
+CL-0025,Léa,JADOT,lea.jadot@post.example,NL,Flanders,Security and scams,2024-12-31,1 Under 6 months
+CL-0284,Quentin,JADOT,quentin.jadot@courrier.example,NL,Flanders,Security and scams,2022-12-07,3 Over 12 months
+CL-0623,Daan,KAYA,daan.kaya2@webmail.example,NL,Flanders,Security and scams,2025-03-08,1 Under 6 months
+CL-0539,David,KAYA,david.kaya@mail.example,NL,Brussels,Security and scams,,4 Never contacted
+CL-0382,Aya,LAMBERT,aya.lambert@webmail.example,NL,Flanders,Security and scams,2025-03-20,1 Under 6 months
+CL-0875,Mehdi,MASSART,mehdi.massart@post.example,NL,Brussels,Security and scams,2025-02-09,1 Under 6 months
+CL-0980,Pierre,MASSART,pierre.massart@post.example,NL,Brussels,Security and scams,,4 Never contacted
+CL-0638,Sarah,NGUYEN,sarah.nguyen@courrier.example,NL,Brussels,Security and scams,2023-11-08,3 Over 12 months
+CL-0339,Bram,PEETERS,bram.peeters@webmail.example,NL,Brussels,Security and scams,2024-10-26,1 Under 6 months
+CL-0893,Karim,PEETERS,karim.peeters@post.example,NL,Flanders,Security and scams,,4 Never contacted
+CL-0157,Marie,SMETS,marie.smets@courrier.example,NL,Brussels,Security and scams,2024-08-16,2 6 to 12 months
+CL-0602,Aya,WOUTERS,aya.wouters@inbox.example,NL,Flanders,Security and scams,2024-12-25,1 Under 6 months
+CL-1008,Noor,ADAM,noor.adam@mail.example,NL,Brussels,Taxes,,4 Never contacted
+CL-0262,Aya,BENALI,aya.benali@webmail.example,NL,Brussels,Taxes,2025-03-07,1 Under 6 months
+CL-0234,David,DE SMET,david.desmet@inbox.example,NL,Brussels,Taxes,2025-02-14,1 Under 6 months
+CL-0758,Emma,DENIS,emma.denis@mail.example,NL,Flanders,Taxes,2023-10-05,3 Over 12 months
+CL-0083,Romain,DESMET,romain.desmet@courrier.example,NL,Flanders,Taxes,,4 Never contacted
+CL-0354,Jonas,FRANÇOIS,jonas.francois@post.example,NL,Flanders,Taxes,,4 Never contacted
+CL-0401,Nathan,GILSON,nathan.gilson@courrier.example,NL,Flanders,Taxes,,4 Never contacted
+CL-0021,Aline,GÉRARD,aline.gerard@webmail.example,NL,Flanders,Taxes,,4 Never contacted
+CL-0756,Emma,HADDAD,emma.haddad@post.example,NL,Flanders,Taxes,,4 Never contacted
+CL-0617,Jonas,HUBERT,jonas.hubert@webmail.example,NL,Flanders,Taxes,2025-02-21,1 Under 6 months
+CL-0976,Simon,LEJEUNE,simon.lejeune@inbox.example,NL,Flanders,Taxes,2023-10-05,3 Over 12 months
+CL-0343,Sarah,MAES,sarah.maes@inbox.example,NL,Brussels,Taxes,,4 Never contacted
+CL-1059,Aline,MERTENS,aline.mertens@mail.example,NL,Flanders,Taxes,2022-10-15,3 Over 12 months
+CL-0513,Eva,MERTENS,eva.mertens@webmail.example,NL,Flanders,Taxes,2025-01-25,1 Under 6 months
+CL-0072,Laura,PAUWELS,laura.pauwels@courrier.example,NL,Flanders,Taxes,2024-10-29,1 Under 6 months
+CL-0366,Léa,PAUWELS,lea.pauwels@post.example,NL,Flanders,Taxes,,4 Never contacted
+CL-0724,Chloé,SEGERS,chloe.segers@post.example,NL,Flanders,Taxes,,4 Never contacted
+CL-0351,Emma,THIRY,emma.thiry@courrier.example,NL,Flanders,Taxes,2024-11-24,1 Under 6 months
+CL-0579,Quentin,THIRY,quentin.thiry@inbox.example,NL,Brussels,Taxes,2025-03-17,1 Under 6 months
+CL-0307,Bram,VAN DAMME,bram.vandamme@webmail.example,NL,Flanders,Taxes,2025-02-13,1 Under 6 months
+CL-0530,Lotte,VAN DAMME,lotte.vandamme@inbox.example,NL,Flanders,Taxes,2024-04-11,2 6 to 12 months
+CL-0024,Charlotte,LEJEUNE,charlotte.lejeune@post.example,NL,Brussels,Unknown,,4 Never contacted
+CL-0329,Romain,LEJEUNE,romain.lejeune@inbox.example,NL,Flanders,Unknown,2023-11-20,3 Over 12 months
+CL-1052,Chloé,LEROY,chloe.leroy@post.example,NL,Flanders,Unknown,2024-12-13,1 Under 6 months
+CL-0932,Olivier,NGUYEN,olivier.nguyen@post.example,NL,Brussels,Unknown,,4 Never contacted
+CL-0751,Eva,NOËL,eva.noel@inbox.example,NL,Flanders,Unknown,,4 Never contacted
+CL-1137,Nathan,VERMEULEN,nathan.vermeulen@courrier.example,NL,Flanders,Unknown,2025-02-16,1 Under 6 months
+CL-0704,Camille,CARLIER,camille.carlier@courrier.example,Unknown,Wallonia,Getting started,2024-07-02,2 6 to 12 months
+CL-0567,Julien,COLLIN,julien.collin@webmail.example,Unknown,Brussels,Getting started,2024-12-11,1 Under 6 months
+CL-1095,Hugo,GOOSSENS,hugo.goossens@mail.example,Unknown,Wallonia,Getting started,,4 Never contacted
+CL-0030,Tom,GÉRARD,tom.gerard@post.example,Unknown,Brussels,Getting started,,4 Never contacted
+CL-0055,Laura,HERMANS,laura.hermans@mail.example,Unknown,Brussels,Getting started,,4 Never contacted
+CL-0018,Mehdi,LEJEUNE,mehdi.lejeune@post.example,Unknown,Brussels,Getting started,,4 Never contacted
+CL-0628,Quentin,PETIT,quentin.petit@inbox.example,Unknown,Flanders,Getting started,,4 Never contacted
+CL-0077,Tom,PETIT,tom.petit@inbox.example,Unknown,Wallonia,Getting started,2024-07-15,2 6 to 12 months
+CL-0538,Nora,SEGERS,nora.segers@webmail.example,Unknown,Brussels,Getting started,2023-06-05,3 Over 12 months
+CL-1076,Amélie,DUBOIS,amelie.dubois@webmail.example,Unknown,Brussels,Investing,2025-03-01,1 Under 6 months
+CL-0972,Quentin,DUBOIS,quentin.dubois@post.example,Unknown,Wallonia,Investing,2024-12-16,1 Under 6 months
+CL-0593,Léa,GÉRARD,lea.gerard@post.example,Unknown,Flanders,Investing,2023-08-19,3 Over 12 months
+CL-1141,Julien,JANSSENS,julien.janssens@mail.example,Unknown,Flanders,Investing,2024-02-21,3 Over 12 months
+CL-0600,Arthur,LAURENT,arthur.laurent@post.example,Unknown,Wallonia,Investing,,4 Never contacted
+CL-0364,Chloé,PETIT,chloe.petit@mail.example,Unknown,Brussels,Investing,2024-06-19,2 6 to 12 months
+CL-0365,Daan,SMETS,daan.smets@post.example,Unknown,Flanders,Investing,2025-01-03,1 Under 6 months
+CL-0320,Daan,VERMEULEN,daan.vermeulen@webmail.example,Unknown,Brussels,Investing,2025-03-17,1 Under 6 months
+CL-0252,Ines,BENALI,ines.benali2@courrier.example,Unknown,Flanders,Security and scams,,4 Never contacted
+CL-0200,Kevin,DE SMET,kevin.desmet@mail.example,Unknown,Wallonia,Security and scams,2024-01-01,3 Over 12 months
+CL-0232,Julien,HUBERT,julien.hubert2@webmail.example,Unknown,Flanders,Security and scams,,4 Never contacted
+CL-1003,Romain,JADOT,romain.jadot@post.example,Unknown,Brussels,Security and scams,2025-01-13,1 Under 6 months
+CL-0926,Laura,LEMAIRE,laura.lemaire@inbox.example,Unknown,Wallonia,Security and scams,,4 Never contacted
+CL-0057,David,RENARD,david.renard@courrier.example,Unknown,Brussels,Security and scams,2025-02-16,1 Under 6 months
+CL-1086,David,YILMAZ,david.yilmaz@mail.example,Unknown,Wallonia,Security and scams,2024-10-19,1 Under 6 months
+CL-0967,Chloé,WOUTERS,chloe.wouters@courrier.example,Unknown,Brussels,Taxes,,4 Never contacted
+CL-0184,Yassine,EL AMRANI,yassine.elamrani@webmail.example,Unknown,Wallonia,Unknown,2025-01-14,1 Under 6 months
+CL-1101,Nora,LECOMTE,nora.lecomte@courrier.example,Unknown,Brussels,Unknown,2024-05-17,2 6 to 12 months
+CL-0413,Chloé,MARCHAL,chloe.marchal@webmail.example,Unknown,Flanders,Unknown,2024-07-30,2 6 to 12 months
+CL-0431,Emma,NGUYEN,emma.nguyen@courrier.example,Unknown,Brussels,Unknown,2024-12-22,1 Under 6 months

@@ -1,0 +1,3 @@
+/// Folder that contains the CSV files (powerbi/data). Change it after cloning the repository.
+expression DataFolder = "C:\Users\Harry\OneDrive\PORTFOLIO\cryptobel-client-data-cleaning\powerbi\data\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 96d65a45-04eb-5443-93cc-7d39687d259f

@@ -1,0 +1,6 @@
+step_no,step,lines
+1,Lines in the raw export,1155
+2,Test entries removed,12
+3,Empty lines removed,7
+4,Duplicate lines merged,118
+5,Clients in the clean base,1018

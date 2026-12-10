@@ -1,0 +1,13 @@
+Step,Rule,Lines,Action
+1,Test entries,12,Removed
+2,Empty lines,7,Removed
+3,Duplicate lines,118,Merged into the most complete line
+4,Names,1043,"Spaces removed, one way of writing capitals"
+5,E-mail addresses,233,"Lower case, spaces removed"
+6,Unusable e-mail addresses,36,"Set aside, client flagged"
+7,Phone numbers,801,One format: +32 and nine digits
+8,Unusable phone numbers,15,"Set aside, client flagged"
+9,Dates,773,Four formats brought to yyyy-mm-dd
+10,Sign-up dates in the future,6,"Emptied, impossible value"
+11,"Language, source, interest, consent",1148,Label variants mapped to one value
+12,Cities,532,Reference city taken from the postcode

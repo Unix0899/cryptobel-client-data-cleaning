@@ -1,0 +1,47 @@
+table RowCounts
+	lineageTag: 057b0664-426d-5954-b742-a6cda91e8268
+
+	/// Lines in the raw export.
+	measure 'Raw Lines' = CALCULATE ( SUM ( RowCounts[lines] ), RowCounts[step_no] = 1 )
+		formatString: "#,0"
+		displayFolder: 3 Cleaning
+		lineageTag: df2e6787-450e-51ab-9658-6483549f5bef
+
+	measure 'Test and Empty Lines Removed' = CALCULATE ( SUM ( RowCounts[lines] ), RowCounts[step_no] IN { 2, 3 } )
+		formatString: "#,0"
+		displayFolder: 3 Cleaning
+		lineageTag: 2f837552-a56e-571a-8c3d-991505e9d60f
+
+	measure 'Duplicate Lines Merged' = CALCULATE ( SUM ( RowCounts[lines] ), RowCounts[step_no] = 4 )
+		formatString: "#,0"
+		displayFolder: 3 Cleaning
+		lineageTag: 93491597-9d86-5d61-9f8f-24c3f4485c97
+
+	column step_no
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: step_no
+		lineageTag: e18f4998-5acd-58e8-9e90-bd91ea25a378
+
+	column step
+		dataType: string
+		summarizeBy: none
+		sourceColumn: step
+		lineageTag: 5bc8a353-3ee3-5e13-9e93-5212e2395255
+
+	column lines
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: lines
+		lineageTag: 9054788e-2cf6-5c7c-beaa-6720b3ee545d
+
+	partition RowCounts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "RowCounts.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    EmptyToNull = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {{"step_no", Int64.Type}, {"step", type text}, {"lines", Int64.Type}}, "en-US")
+				in
+				    Typed
